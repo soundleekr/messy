@@ -3,114 +3,26 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
-<meta http-equiv="Pragma" content="no-cache"/>
-<meta http-equiv="Expires" content="0"/>
-<title>지역별 오늘의 소식 &amp; SNS 브리핑</title>
+<title>soundleekr · Projects</title>
 <style>
-  :root { --bg:#0b0f17; --card:#121826; --text:#f3f4f6; --muted:#9ca3af; --border:rgba(255,255,255,.09); }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif; background:var(--bg); color:var(--text); line-height:1.55; padding:24px 16px 48px; }
-  .wrap { max-width:920px; margin:0 auto; }
-  header { margin-bottom:24px; }
-  .kicker { font-size:12px; font-weight:700; letter-spacing:.06em; color:#60a5fa; text-transform:uppercase; }
-  h1 { margin:6px 0 8px; font-size:26px; letter-spacing:-.02em; }
-  .sub { margin:0; color:var(--muted); font-size:14px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; margin-top:20px; }
-  .card { display:block; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--border); border-top:3px solid var(--c); border-radius:16px; padding:16px 18px; transition:transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
-  .card:hover { transform:translateY(-2px); border-color:var(--c); box-shadow:0 10px 26px rgba(0,0,0,.35); }
-  .card-top { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; }
-  .badge { font-size:12px; font-weight:700; color:var(--c); background:rgba(255,255,255,.05); padding:4px 9px; border-radius:999px; }
-  .arrow { font-size:12px; color:var(--muted); font-weight:600; }
-  .card h2 { margin:0 0 6px; font-size:19px; }
-  .card p { margin:0; font-size:13.5px; color:var(--muted); }
-  footer { margin-top:30px; padding-top:16px; border-top:1px solid var(--border); font-size:12px; color:var(--muted); }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard",sans-serif; background:#0b0f17; color:#f3f4f6; padding:32px 16px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { margin:0 0 8px; font-size:24px; }
+  p.sub { margin:0 0 24px; color:#9ca3af; font-size:14px; }
+  .item { display:block; text-decoration:none; color:inherit; background:#121826; border:1px solid rgba(255,255,255,.1); border-left:4px solid #3b82f6; border-radius:14px; padding:18px 20px; }
+  .item:hover { border-color:#60a5fa; }
+  .item h2 { margin:0 0 6px; font-size:18px; }
+  .item p { margin:0; font-size:13.5px; color:#9ca3af; }
 </style>
-<script>
-(function(){
-  var CUR_VER = "20261205-2";
-  try {
-    var u = new URL(location.href);
-    fetch("https://soundleekr.github.io/messy/local/version.json?t=" + Date.now(), { cache: "no-store" })
-      .then(function(r){ return r.ok ? r.json() : null; })
-      .then(function(d){
-        if (d && d.version && d.version !== CUR_VER && u.searchParams.get("_cb") !== d.version) {
-          u.searchParams.set("_cb", d.version);
-          location.replace(u.toString());
-        }
-      }).catch(function(){});
-  } catch(e){}
-})();
-</script>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <div class="kicker">Local Daily Briefing · 2026-12-05 (토)</div>
-      <h1>지역별 소식 · 행사 · SNS 브리핑</h1>
-      <p class="sub">각 지역을 누르면 상단 탭 없이 해당 지역 전용 브리핑(카드형·목록형 토글, 12월 행사 달력, 지역별 출처)으로 바로 열립니다.</p>
-    </header>
-    <main class="grid">
-      <a class="card" href="https://soundleekr.github.io/messy/local/siheung.html" style="--c:#10b981">
-      <div class="card-top">
-        <span class="badge">🌿 경기 시흥</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>시흥시</h2>
-      <p>신천·신림선 용역 순조, 대야·신천 주차 개선 & 솔내홀 무료 연극·낭독극</p>
+    <h1>📂 웹 자료 모음 (messy)</h1>
+    <p class="sub">프로젝트별 하위 폴더로 관리되는 정적 웹 페이지 모음입니다.</p>
+    <a class="item" href="./local/">
+      <h2>📍 지역별 소식 · 행사 · SNS 브리핑 (/local/)</h2>
+      <p>시흥시 · 고양시 · 화성시 · 아산시 · 보령시 · 대구 방촌 · 관악구 신림 (최근 7일 누적 · 자동 캐시 무효화)</p>
     </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/goyang.html" style="--c:#ec4899">
-      <div class="card-top">
-        <span class="badge">🌷 경기 고양</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>고양시</h2>
-      <p>GTX-A 킨텍스·대곡 급행버스 신설, 장항사거리 병목 개선 & 일산 크리스마스 마켓</p>
-    </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/hwaseong.html" style="--c:#f59e0b">
-      <div class="card-top">
-        <span class="badge">🚀 경기 화성</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>화성시</h2>
-      <p>제5차 국가철도망 9개 노선 건의·12/10 철도파업 예고 & 동탄 겨울빛 축제</p>
-    </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/asan.html" style="--c:#8b5cf6">
-      <div class="card-top">
-        <span class="badge">♨️ 충남 아산</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>아산시</h2>
-      <p>천안아산역 인근 복합 돔구장 유치 도전, 열린 관광지 17.5억 & 내일(12/6) 트리 점등식</p>
-    </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/boryeong.html" style="--c:#0ea5e9">
-      <div class="card-top">
-        <span class="badge">🌊 충남 보령</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>보령시</h2>
-      <p>겨울철 107개소 특별 안전점검, 2027 섬비엔날레 & 대천겨울바다사랑축제(12/24~27)</p>
-    </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/daegu-bangchon.html" style="--c:#f43f5e">
-      <div class="card-top">
-        <span class="badge">🍎 대구 동구 방촌</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>대구 방촌</h2>
-      <p>방촌천 하류·금호강 수변공간(국비 4.3억) & 아양아트센터 12월 공연·전시</p>
-    </a>
-<a class="card" href="https://soundleekr.github.io/messy/local/gwanak-sillim.html" style="--c:#6366f1">
-      <div class="card-top">
-        <span class="badge">✨ 서울 관악 신림</span>
-        <span class="arrow">열기 ↗</span>
-      </div>
-      <h2>관악구 신림</h2>
-      <p>별빛내린천 1.1km 별빛내린숲길 야간 개방, 한파 대피 목욕탕 2곳 & 서부선 재정사업 추진</p>
-    </a>
-    </main>
-    <footer>
-      업데이트: 2026-12-05 10:14 (KST) · 최근 7일 일자별 누적 · 카톡/인앱 브라우저 자동 캐시 무효화 적용
-    </footer>
   </div>
 </body>
 </html>
