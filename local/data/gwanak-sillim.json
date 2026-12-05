@@ -1,0 +1,125 @@
+{
+  "region": "gwanak-sillim",
+  "name": "관악구 신림",
+  "updated": "2026-12-05T10:50:00+09:00",
+  "days_count": 1,
+  "days": [],
+  "calendar_events": [
+    {
+      "day": 5,
+      "tag": "별빛숲길",
+      "title": "별빛내린천 1.1km 별빛내린숲길 야간경관 상시 개방",
+      "where": "신림현대아파트~신대방역 일대",
+      "url": "https://www.gwanak.go.kr/site/media/mediaVod.do?Idx=CID20261202082220840"
+    },
+    {
+      "day": 6,
+      "tag": "야간상권",
+      "title": "신원시장·별빛내린천 수변 연계 주말 야간 나들이",
+      "where": "신원시장 일원",
+      "url": "https://envidaily.com/article/81059"
+    },
+    {
+      "day": 10,
+      "tag": "한파쉼터",
+      "title": "한파 대피 목욕탕 동절기 운영 기간 (특보 시 18~12시)",
+      "where": "관악구 지정 공중목욕탕 2곳",
+      "url": "https://www.yna.co.kr/view/AKR20261203039400004"
+    },
+    {
+      "day": 15,
+      "tag": "복지지원",
+      "title": "관악구 겨울철 복지·난방 취약가구 집중 지원 안내",
+      "where": "각 동 주민센터",
+      "url": "https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&Idx=8300"
+    },
+    {
+      "day": 20,
+      "tag": "서부선",
+      "title": "서부선 재정사업 전환 추진 동향 & 지역 현안 확인",
+      "where": "관악구 일원",
+      "url": "https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&Idx=8300"
+    },
+    {
+      "day": 25,
+      "tag": "성탄조명",
+      "title": "신림 별빛터널·눈꽃 경관조명 성탄 야간 산책",
+      "where": "별빛내린천",
+      "url": "https://www.yna.co.kr/view/AKR20261124014400004"
+    },
+    {
+      "ym": "2026-09",
+      "day": 19,
+      "tag": "강감찬",
+      "title": "관악 강감찬 축제 (낙성대 가을 대표 축제)",
+      "where": "낙성대공원 일원",
+      "url": "https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&Idx=8300"
+    },
+    {
+      "ym": "2026-10",
+      "day": 17,
+      "tag": "관악산",
+      "title": "관악산 가을 단풍길·신림 문화행사",
+      "where": "관악산·별빛내린천",
+      "url": "https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&Idx=8300"
+    },
+    {
+      "ym": "2026-11",
+      "day": 24,
+      "tag": "숲길완공",
+      "title": "신림동 별빛내린천 1.1km 별빛내린숲길 준공",
+      "where": "별빛내린천",
+      "url": "https://www.yna.co.kr/view/AKR20261124014400004"
+    },
+    {
+      "ym": "2027-01",
+      "day": 1,
+      "tag": "신년해맞이",
+      "title": "관악산 해맞이 & 한파 대피 목욕탕 동절기 운영 (~3월)",
+      "where": "관악산·신림동",
+      "url": "https://www.yna.co.kr/view/AKR20261203039400004"
+    }
+  ],
+  "seasonal_spots": [
+    {
+      "rank": 1,
+      "tag": "야경·신규",
+      "name": "별빛내린천 1.1km 별빛내린숲길",
+      "area": "신림동~신대방역",
+      "why": "12월 새로 이어진 별빛터널·반딧불이 야간 경관조명 산책로",
+      "q": "별빛내린천"
+    },
+    {
+      "rank": 2,
+      "tag": "먹거리",
+      "name": "신원시장 & 신림 순대타운",
+      "area": "관악구 신림동",
+      "why": "별빛내린천 산책 후 들르기 좋은 겨울철 따끈한 야간 먹거리 골목",
+      "q": "신림 신원시장"
+    },
+    {
+      "rank": 3,
+      "tag": "실내·전시",
+      "name": "서울대학교 미술관(MoA) & 규장각",
+      "area": "관악구 대학동",
+      "why": "동네 가까이에서 수준 높은 건축·전시를 조용히 즐길 수 있는 곳",
+      "q": "서울대학교 미술관"
+    },
+    {
+      "rank": 4,
+      "tag": "숲길·힐링",
+      "name": "관악산 호수공원 & 무장애숲길",
+      "area": "관악구 신림동",
+      "why": "겨울에도 완만한 데크길로 가볍게 오를 수 있는 도심 숲 쉼터",
+      "q": "관악산 호수공원"
+    },
+    {
+      "rank": 5,
+      "tag": "숨은명소",
+      "name": "낙성대공원 & 관악별빛산책",
+      "area": "관악구 봉천·낙성대",
+      "why": "서울시립과학전시관·도서관과 이어지는 조용한 동네 산책지",
+      "q": "낙성대공원"
+    }
+  ]
+}

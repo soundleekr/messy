@@ -1,0 +1,225 @@
+{
+  "region": "goyang",
+  "name": "고양시",
+  "updated": "2026-12-05T10:50:00+09:00",
+  "days_count": 1,
+  "days": [
+    {
+      "date": "2026-12-05",
+      "label": null,
+      "lede": "<b>고양·일산 주말 흐름</b> — 시정에서는 <b>탄현~GTX-A 킨텍스역 급행버스 신설</b>과 <b>장항사거리 병목 개선 완료·AI 교통신호 확대</b>가 발표됐습니다. 오늘 일산 킨텍스에서는 역대 최대 106개사가 참가한 <b>AGF 2026</b>이 열리고 있으며, 일산문화광장 8m 트리·선인장식물원 크리스마스존도 운영 중입니다.",
+      "news": [
+        {
+          "cat": "life",
+          "title": "탄현~GTX-A 킨텍스역 ‘고양형 급행버스’ 신설 & 마을버스 14개 노선 개편",
+          "source": "연합뉴스 · 고양특례시",
+          "time": "12/02 발표",
+          "summary": [
+            "고양시는 탄현지구에서 정류장 5곳만 거쳐 GTX-A 킨텍스역까지 약 15분 단축되는 급행버스 신설을 추진합니다.",
+            "중앙로 BRT 구간을 지나는 마을버스 14개 노선도 이면도로로 조정해 운행 시간을 10~15분 줄일 계획입니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261202168600060?section=local%2Fgyeonggi%2Findex",
+          "icon": "🚌"
+        },
+        {
+          "cat": "safety",
+          "title": "장항사거리 좌회전 차로 추가 완료 & 고양대로 AI 교통신호 확대",
+          "source": "경기eTV뉴스 · 고양시",
+          "time": "12/02 발표",
+          "summary": [
+            "장항사거리 좌회전 1개 차로(220m)를 추가해 평균 대기시간이 40% 줄어들 전망이며, 병목 교차로 6곳을 개선했습니다.",
+            "화중로 AI 교통신호로 지체율 7.57% 감소 효과를 확인해 고양대로 약 20개 교차로로 확대 도입합니다."
+          ],
+          "url": "https://www.ggetv.co.kr/news/articleView.html?idxno=549718",
+          "icon": "🚦"
+        },
+        {
+          "cat": "culture",
+          "title": "킨텍스 ‘AGF 2026’ 개막…106개사 역대 최대 규모 주말 인파",
+          "source": "IT조선 · FETV",
+          "time": "12/04~12/06",
+          "summary": [
+            "일산 킨텍스 제1전시장에서 12월 6일(일)까지 애니메이션×게임 페스티벌(AGF 2026)이 열립니다.",
+            "제2전시장 ‘새해 준비상점 N.27’도 동시 진행돼 주말 킨텍스 주변 교통 혼잡이 예상됩니다."
+          ],
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002684",
+          "icon": "🎮"
+        },
+        {
+          "cat": "culture",
+          "title": "일산문화광장 8m 크리스마스트리 & 선인장식물원 크리스마스존",
+          "source": "경기문화신문 · 고양신문",
+          "time": "12/01~01/08",
+          "summary": [
+            "일산문화광장(장항동) 8m 대형 트리가 내년 1월 8일까지 점등되며, 선인장식물원은 27일까지 크리스마스존을 운영합니다.",
+            "비 오는 날에도 따뜻한 온실에서 관람 가능하며 12/24~27일은 오후 8시까지 야간 개장합니다."
+          ],
+          "url": "https://www.mygoyang.com/news/articleView.html?idxno=91485",
+          "icon": "🎄"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-x",
+            "X · 유튜브 · 커뮤니티"
+          ],
+          "title": "AGF 2026 숲(SOOP)·네오위즈 ‘고양이와 스프’ 현장 SNS 인증 이벤트",
+          "points": [
+            [
+              "인증",
+              "SOOP 크리스마스 부스 SNS 인증 시 투명 포토카드 증정"
+            ],
+            [
+              "굿즈",
+              "네오위즈 ‘냥손 구멍가게’ 100% 당첨 뽑기·무료 인형뽑기 인증샷 확산"
+            ]
+          ],
+          "source": "게임조선 · 네오위즈",
+          "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228550",
+          "icon": "✨"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "인스타그램 · 문구덕후"
+          ],
+          "title": "킨텍스 제2전시장 ‘새해 준비상점 N.27’ 262개 브랜드 총집합",
+          "points": [
+            [
+              "기간",
+              "12월 4일(금)~6일(일) 킨텍스 제2전시장 6홀"
+            ],
+            [
+              "내용",
+              "2027 다이어리·문구·웰니스 262개 브랜드 팝업으로 SNS 후기 다수"
+            ]
+          ],
+          "source": "뭐하지 고양",
+          "url": "https://mwohaji.com/%EA%B3%A0%EC%96%91/",
+          "icon": "📒"
+        }
+      ]
+    }
+  ],
+  "calendar_events": [
+    {
+      "day": 5,
+      "tag": "야시장",
+      "title": "일산 라페스타 크리스마스 마켓 & 야간 경관",
+      "where": "일산 라페스타 일대",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "day": 6,
+      "tag": "전시",
+      "title": "고양아람누리 겨울 기획전시 주말 관람",
+      "where": "고양아람누리",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "day": 10,
+      "tag": "철도파업",
+      "title": "철도노조 파업 예고 (경의중앙·일산선 지연 유의)",
+      "where": "고양시 전역 철도역",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "day": 13,
+      "tag": "눈썰매",
+      "title": "원마운트 스노우파크 겨울 시즌 주말 체험",
+      "where": "고양 원마운트",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "day": 19,
+      "tag": "급행버스",
+      "title": "GTX-A 킨텍스·대곡 연계 급행버스 노선 점검",
+      "where": "킨텍스역·대곡역",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "day": 25,
+      "tag": "성탄마켓",
+      "title": "일산 호수공원·라페스타 성탄 조명 & 마켓",
+      "where": "일산동구",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "ym": "2026-09",
+      "day": 25,
+      "tag": "호수예술",
+      "title": "고양 호수예술축제 (가을 거리예술)",
+      "where": "일산 호수공원",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "ym": "2026-10",
+      "day": 12,
+      "tag": "가을꽃",
+      "title": "고양 가을꽃축제",
+      "where": "일산 호수공원",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "ym": "2026-11",
+      "day": 8,
+      "tag": "박람회",
+      "title": "킨텍스 11월 주요 전시·박람회",
+      "where": "킨텍스",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "ym": "2027-01",
+      "day": 1,
+      "tag": "신년행사",
+      "title": "행주산성 신년 해맞이 & 원마운트 겨울 시즌 운영",
+      "where": "행주산성·원마운트",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    }
+  ],
+  "seasonal_spots": [
+    {
+      "rank": 1,
+      "tag": "야경·핫플",
+      "name": "라페스타 & 일산 호수공원 겨울빛",
+      "area": "일산동구 장항동",
+      "why": "크리스마스 마켓·야간 조명과 호수 산책을 한 번에 즐기는 연말 코스",
+      "q": "일산 호수공원"
+    },
+    {
+      "rank": 2,
+      "tag": "실내·가족",
+      "name": "원마운트 스노우파크",
+      "area": "일산서구 대화동",
+      "why": "실내외 눈썰매와 얼음 썰매로 아이들과 겨울 나들이하기 좋은 곳",
+      "q": "고양 원마운트"
+    },
+    {
+      "rank": 3,
+      "tag": "역사·전망",
+      "name": "행주산성 & 한강 노을길",
+      "area": "덕양구 행주내동",
+      "why": "한강 하구가 탁 트여 겨울 맑은 날 일몰 명소로 인기가 높음",
+      "q": "고양 행주산성"
+    },
+    {
+      "rank": 4,
+      "tag": "실내·전시",
+      "name": "고양아람누리 아람미술관",
+      "area": "일산동구 마두동",
+      "why": "겨울 기획전시와 공연을 따뜻하게 즐길 수 있는 대표 복합문화공간",
+      "q": "고양아람누리"
+    },
+    {
+      "rank": 5,
+      "tag": "숨은명소",
+      "name": "서오릉 솔밭 산책로",
+      "area": "덕양구 용두동",
+      "why": "소나무 숲길이 조용하고 평탄해 겨울철 호젓하게 걷기 좋은 세계유산",
+      "q": "고양 서오릉"
+    }
+  ]
+}
