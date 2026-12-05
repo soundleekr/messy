@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -300,6 +316,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 관악구 신림 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">야경·신규</span><span class="spot-area">신림동~신대방역</span></div><h3 class="spot-name">별빛내린천 1.1km 별빛내린숲길</h3><p class="spot-why">12월 새로 이어진 별빛터널·반딧불이 야간 경관조명 산책로</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%B3%84%EB%B9%9B%EB%82%B4%EB%A6%B0%EC%B2%9C" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">먹거리</span><span class="spot-area">관악구 신림동</span></div><h3 class="spot-name">신원시장 &amp; 신림 순대타운</h3><p class="spot-why">별빛내린천 산책 후 들르기 좋은 겨울철 따끈한 야간 먹거리 골목</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%8B%A0%EB%A6%BC%20%EC%8B%A0%EC%9B%90%EC%8B%9C%EC%9E%A5" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">실내·전시</span><span class="spot-area">관악구 대학동</span></div><h3 class="spot-name">서울대학교 미술관(MoA) &amp; 규장각</h3><p class="spot-why">동네 가까이에서 수준 높은 건축·전시를 조용히 즐길 수 있는 곳</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EB%AF%B8%EC%88%A0%EA%B4%80" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">숲길·힐링</span><span class="spot-area">관악구 신림동</span></div><h3 class="spot-name">관악산 호수공원 &amp; 무장애숲길</h3><p class="spot-why">겨울에도 완만한 데크길로 가볍게 오를 수 있는 도심 숲 쉼터</p><a class="spot-map" href="https://map.naver.com/p/search/%EA%B4%80%EC%95%85%EC%82%B0%20%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">숨은명소</span><span class="spot-area">관악구 봉천·낙성대</span></div><h3 class="spot-name">낙성대공원 &amp; 관악별빛산책</h3><p class="spot-why">서울시립과학전시관·도서관과 이어지는 조용한 동네 산책지</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%82%99%EC%84%B1%EB%8C%80%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="gwanak-sillim" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;별빛숲길&quot;, &quot;title&quot;: &quot;별빛내린천 1.1km 별빛내린숲길 야간경관 상시 개방&quot;, &quot;where&quot;: &quot;신림현대아파트~신대방역 일대&quot;, &quot;url&quot;: &quot;https://www.gwanak.go.kr/site/media/mediaVod.do?Idx=CID20261202082220840&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;야간상권&quot;, &quot;title&quot;: &quot;신원시장·별빛내린천 수변 연계 주말 야간 나들이&quot;, &quot;where&quot;: &quot;신원시장 일원&quot;, &quot;url&quot;: &quot;https://envidaily.com/article/81059&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;한파쉼터&quot;, &quot;title&quot;: &quot;한파 대피 목욕탕 동절기 운영 기간 (특보 시 18~12시)&quot;, &quot;where&quot;: &quot;관악구 지정 공중목욕탕 2곳&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261203039400004&quot;}, {&quot;day&quot;: 15, &quot;tag&quot;: &quot;복지지원&quot;, &quot;title&quot;: &quot;관악구 겨울철 복지·난방 취약가구 집중 지원 안내&quot;, &quot;where&quot;: &quot;각 동 주민센터&quot;, &quot;url&quot;: &quot;https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&amp;Idx=8300&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;서부선&quot;, &quot;title&quot;: &quot;서부선 재정사업 전환 추진 동향 &amp; 지역 현안 확인&quot;, &quot;where&quot;: &quot;관악구 일원&quot;, &quot;url&quot;: &quot;https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&amp;Idx=8300&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;성탄조명&quot;, &quot;title&quot;: &quot;신림 별빛터널·눈꽃 경관조명 성탄 야간 산책&quot;, &quot;where&quot;: &quot;별빛내린천&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261124014400004&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;강감찬&quot;, &quot;title&quot;: &quot;관악 강감찬 축제 (낙성대 가을 대표 축제)&quot;, &quot;where&quot;: &quot;낙성대공원 일원&quot;, &quot;url&quot;: &quot;https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&amp;Idx=8300&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 17, &quot;tag&quot;: &quot;관악산&quot;, &quot;title&quot;: &quot;관악산 가을 단풍길·신림 문화행사&quot;, &quot;where&quot;: &quot;관악산·별빛내린천&quot;, &quot;url&quot;: &quot;https://www.gwanak.go.kr/site/media/main.do?CatIdx=12&amp;Idx=8300&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 24, &quot;tag&quot;: &quot;숲길완공&quot;, &quot;title&quot;: &quot;신림동 별빛내린천 1.1km 별빛내린숲길 준공&quot;, &quot;where&quot;: &quot;별빛내린천&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261124014400004&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;신년해맞이&quot;, &quot;title&quot;: &quot;관악산 해맞이 &amp; 한파 대피 목욕탕 동절기 운영 (~3월)&quot;, &quot;where&quot;: &quot;관악산·신림동&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261203039400004&quot;}]">
     <div class="calhead">
       <h2>📅 관악구 신림 2026년 12월 지역 이벤트 달력</h2>

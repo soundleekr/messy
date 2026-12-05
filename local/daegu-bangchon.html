@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -300,6 +316,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 대구 방촌 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">무료전시</span><span class="spot-area">대구 동구 효목동</span></div><h3 class="spot-name">아양아트센터 &amp; 아양기찻길</h3><p class="spot-why">12월 〈양 그림 展〉 관람 후 금호강 위 아양기찻길 야경 산책</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EC%95%84%EC%96%91%EA%B8%B0%EC%B0%BB%EA%B8%B8" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">수변산책</span><span class="spot-area">대구 동구 방촌동</span></div><h3 class="spot-name">방촌천 하류 &amp; 금호강 수변길</h3><p class="spot-why">불법 경작지 정비로 쾌적해진 동네 하천·강변 산책 코스</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%B0%A9%EC%B4%8C%EC%B2%9C" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">실내·생태</span><span class="spot-area">대구 동구 신천동</span></div><h3 class="spot-name">대구아쿠아리움 &amp; 동대구역</h3><p class="spot-why">방촌에서 지하철로 가까워 겨울 비·한파 시 실내 나들이 최적</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">자연·드라이브</span><span class="spot-area">대구 동구 도학동</span></div><h3 class="spot-name">팔공산 동화사 &amp; 케이블카</h3><p class="spot-why">겨울 맑은 날 팔공산 설경·능선을 편하게 오르는 대표 명소</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%8C%94%EA%B3%B5%EC%82%B0%20%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">숨은명소</span><span class="spot-area">대구 동구 불로·율하</span></div><h3 class="spot-name">불로동 고분군 &amp; 율하체육공원</h3><p class="spot-why">동네 사람들이 아끼는 탁 트인 언덕 산책로와 일몰 뷰 포인트</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%B6%88%EB%A1%9C%EB%8F%99%20%EA%B3%A0%EB%B6%84%EA%B5%B0" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="daegu-bangchon" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;양그림전&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉(12/3~1/10) &amp; 김성조 유작전&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;테라리움&quot;, &quot;title&quot;: &quot;김성조 유작전 마감 &amp; 안심도서관 마그넷 테라리움&quot;, &quot;where&quot;: &quot;아양갤러리 · 안심도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 9, &quot;tag&quot;: &quot;브런치콘&quot;, &quot;title&quot;: &quot;수의사 설채현 브런치 콘서트(11시) &amp; 글라스아트&quot;, &quot;where&quot;: &quot;아양홀 · 안심도서관&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 12, &quot;tag&quot;: &quot;소년합창&quot;, &quot;title&quot;: &quot;파리나무십자가 소년합창단 특별초청공연(17시)&quot;, &quot;where&quot;: &quot;아양아트센터 아양홀&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 13, &quot;tag&quot;: &quot;작가만남&quot;, &quot;title&quot;: &quot;신천도서관 김태일 작가와의 만남&quot;, &quot;where&quot;: &quot;신천도서관 4층 강좌실&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;수변산책&quot;, &quot;title&quot;: &quot;방촌천 하류·금호강 정비 구간 주말 산책 추천&quot;, &quot;where&quot;: &quot;방촌천 하류~불로동&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261130051800053?section=local%2Fall&quot;}, {&quot;day&quot;: 23, &quot;tag&quot;: &quot;가습기체험&quot;, &quot;title&quot;: &quot;신암2동 작은도서관 크리스마스 가습기 만들기&quot;, &quot;where&quot;: &quot;신암2동 작은도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;팔공산&quot;, &quot;title&quot;: &quot;대구 동구 팔공산·금호강 가을 문화행사&quot;, &quot;where&quot;: &quot;팔공산·아양아트센터&quot;, &quot;url&quot;: &quot;https://www.dong.daegu.kr/portal/board/post/list.do?bcIdx=514&amp;idx=196510&amp;mid=0201040900&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 18, &quot;tag&quot;: &quot;동구축제&quot;, &quot;title&quot;: &quot;아양아트센터 가을 음악회·동구 주민축제&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 30, &quot;tag&quot;: &quot;방촌천정비&quot;, &quot;title&quot;: &quot;방촌천 하류·금호강 수변공간 정비 발표&quot;, &quot;where&quot;: &quot;방촌천 하류&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261130051800053?section=local%2Fall&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;양그림전&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉 신년 관람 (~1/10)&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/6531&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 10, &quot;tag&quot;: &quot;전시마감&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉 마감&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/6531&quot;}]">
     <div class="calhead">
       <h2>📅 대구 방촌 2026년 12월 지역 이벤트 달력</h2>

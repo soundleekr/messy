@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -366,6 +382,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 아산시 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">무료전시</span><span class="spot-area">아산 순천향로</span></div><h3 class="spot-name">모나밸리 복합문화공간 &amp; 워터가든</h3><p class="spot-why">12월 무료 전시 2종에 카페·식사·연말 조명까지 원스톱 코스</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%95%84%EC%82%B0%20%EB%AA%A8%EB%82%98%EB%B0%B8%EB%A6%AC" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">연말핫플</span><span class="spot-area">아산 탕정면</span></div><h3 class="spot-name">탕정 지중해마을</h3><p class="spot-why">12/19 크리스마스 축제를 앞두고 유럽풍 골목 야경이 돋보이는 곳</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%95%84%EC%82%B0%20%EC%A7%80%EC%A4%91%ED%95%B4%EB%A7%88%EC%9D%84" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">온천·힐링</span><span class="spot-area">아산 온양·방축동</span></div><h3 class="spot-name">온양온천 &amp; 신정호수공원</h3><p class="spot-why">찬 바람 부는 12월, 따끈한 온천욕 후 신정호 카페거리 산책 추천</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%95%84%EC%82%B0%20%EC%8B%A0%EC%A0%95%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">숨은명소</span><span class="spot-area">아산 인주면</span></div><h3 class="spot-name">공세리성당 (열린 관광지)</h3><p class="spot-why">무장애 열린 관광지 선정, 고즈넉한 겨울 성당 언덕 풍경이 압권</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%95%84%EC%82%B0%20%EA%B3%B5%EC%84%B8%EB%A6%AC%EC%84%B1%EB%8B%B9" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">실내·가족</span><span class="spot-area">아산 영인·도고면</span></div><h3 class="spot-name">영인산산림박물관 &amp; 도고아트홀</h3><p class="spot-why">실내 체험·인형극과 겨울 숲 조망을 함께 즐기는 가족 나들이</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%98%81%EC%9D%B8%EC%82%B0%EC%82%B0%EB%A6%BC%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="asan" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;인형극&quot;, &quot;title&quot;: &quot;도고아트홀 인형극 〈덕구야 장터가자〉 · 중앙도서관 동화구연&quot;, &quot;where&quot;: &quot;도고아트홀 · 아산중앙도서관&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12/calendar&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;트리점등&quot;, &quot;title&quot;: &quot;아산버스터미널 성탄트리 점등식(17시) · 베토벤 오케스트라(16:30)&quot;, &quot;where&quot;: &quot;아산버스터미널 · 아산평생학습관&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 7, &quot;tag&quot;: &quot;기획전시&quot;, &quot;title&quot;: &quot;나와YOU 온양점 연말 기획전시(상시 관람)&quot;, &quot;where&quot;: &quot;나와YOU 온양점&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 12, &quot;tag&quot;: &quot;도서관&quot;, &quot;title&quot;: &quot;배방도서관 마임동화 ‘구름치기’(14시) · 음봉도서관 〈해리포터〉(15시)&quot;, &quot;where&quot;: &quot;배방도서관 · 음봉어울샘도서관&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 13, &quot;tag&quot;: &quot;가족공연&quot;, &quot;title&quot;: &quot;아산 도고아트홀 주말 가족 공연&quot;, &quot;where&quot;: &quot;도고아트홀&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12/calendar&quot;}, {&quot;day&quot;: 18, &quot;tag&quot;: &quot;합창단&quot;, &quot;title&quot;: &quot;아산시립합창단 제43회 정기연주회 Gloria(무료 19:30) · 전시 마감&quot;, &quot;where&quot;: &quot;아산아트홀 · 나와YOU 온양점&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 19, &quot;tag&quot;: &quot;지중해축제&quot;, &quot;title&quot;: &quot;2026 지중해마을 크리스마스 축제 개막 · 가족뮤지컬 〈콧구멍을 후비면〉&quot;, &quot;where&quot;: &quot;아산 지중해마을 · 도고아트홀&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;지중해축제&quot;, &quot;title&quot;: &quot;2026 지중해마을 크리스마스 축제 2일차 (야간조명·마켓)&quot;, &quot;where&quot;: &quot;아산 지중해마을&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 24, &quot;tag&quot;: &quot;전야행사&quot;, &quot;title&quot;: &quot;아산 지중해마을·신정호 성탄 전야 야간 경관&quot;, &quot;where&quot;: &quot;지중해마을 · 신정호&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;디너콘서트&quot;, &quot;title&quot;: &quot;모나밸리 연말 디너콘서트 〈참, 애썼다〉 · 도고아트홀 〈어린왕자〉&quot;, &quot;where&quot;: &quot;모나밸리 아레나홀 · 도고아트홀&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 18, &quot;tag&quot;: &quot;은행나무&quot;, &quot;title&quot;: &quot;곡교천 은행나무길 가을 초입 산책 &amp; 문화행사&quot;, &quot;where&quot;: &quot;아산 곡교천&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 24, &quot;tag&quot;: &quot;성웅이순신&quot;, &quot;title&quot;: &quot;아산 가을 문화제·은행나무길 축제&quot;, &quot;where&quot;: &quot;현충사·곡교천&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 15, &quot;tag&quot;: &quot;온천축제&quot;, &quot;title&quot;: &quot;온양온천·신정호 늦가을 힐링 프로그램&quot;, &quot;where&quot;: &quot;온양온천·신정호&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이&quot;, &quot;title&quot;: &quot;아산 신정호·남산 신년 해맞이 &amp; 온천 겨울 나들이&quot;, &quot;where&quot;: &quot;신정호·온양온천&quot;, &quot;url&quot;: &quot;https://asanwhat.kr/asan-events/2026-12&quot;}]">
     <div class="calhead">
       <h2>📅 아산시 2026년 12월 지역 이벤트 달력</h2>

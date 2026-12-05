@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -366,6 +382,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 화성시 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">야경·1위</span><span class="spot-area">화성 동탄2신도시</span></div><h3 class="spot-name">동탄호수공원 루나쇼</h3><p class="spot-why">밤마다 펼쳐지는 수변 분수·조명 쇼와 호수 주변 카페가 인기</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8F%99%ED%83%84%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">숨은바다</span><span class="spot-area">화성 서신면</span></div><h3 class="spot-name">제부도 모세의 기적 &amp; 해상케이블카</h3><p class="spot-why">물때 맞춰 건너는 바닷길과 서해랑 케이블카 겨울 바다 조망</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%A0%9C%EB%B6%80%EB%8F%84%20%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">실내·체험</span><span class="spot-area">화성 봉담읍</span></div><h3 class="spot-name">화성시 어린이문화센터</h3><p class="spot-why">추운 날씨에 아이와 실내 체험·놀이 즐기기 좋은 가성비 명소</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%EC%8B%9C%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">역사·산책</span><span class="spot-area">화성 안녕동</span></div><h3 class="spot-name">융건릉 소나무 숲길</h3><p class="spot-why">사계절 내내 걷기 좋은 정조 대왕의 왕릉 숲길</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%20%EC%9C%B5%EA%B1%B4%EB%A6%89" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">야경·항구</span><span class="spot-area">화성 서신면</span></div><h3 class="spot-name">궁평항 낙조길 &amp; 수산물직판장</h3><p class="spot-why">겨울 제철 해산물 식사와 서해 일몰 산책을 동시에 해결</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%20%EA%B6%81%ED%8F%89%ED%95%AD" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="hwaseong" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;겨울빛&quot;, &quot;title&quot;: &quot;동탄 호수공원 겨울빛 루나쇼 야간 산책&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;체험&quot;, &quot;title&quot;: &quot;화성시립도서관 주말 어린이 독서·공예 체험&quot;, &quot;where&quot;: &quot;화성시립도서관&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;철도파업&quot;, &quot;title&quot;: &quot;철도노조 파업 예고 (1호선·서해선 이용 시 유의)&quot;, &quot;where&quot;: &quot;병점역·향남 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 14, &quot;tag&quot;: &quot;철도망&quot;, &quot;title&quot;: &quot;화성시 제5차 국가철도망 9개 노선 추진 설명&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;겨울축제&quot;, &quot;title&quot;: &quot;동탄·봉담 연말 문화공연 및 야간 트리 점등&quot;, &quot;where&quot;: &quot;동탄·봉담&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;루나쇼&quot;, &quot;title&quot;: &quot;동탄호수공원 성탄절 특별 야간 경관 운영&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 20, &quot;tag&quot;: &quot;정조효&quot;, &quot;title&quot;: &quot;정조 효 문화제 (가을 대표 행사)&quot;, &quot;where&quot;: &quot;화성 융건릉 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;가을축제&quot;, &quot;title&quot;: &quot;동탄호수공원 가을 음악회&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 14, &quot;tag&quot;: &quot;시정설명&quot;, &quot;title&quot;: &quot;화성시 생활교통·철도망 추진 현황 공개&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이&quot;, &quot;title&quot;: &quot;화성 궁평항·제부도 신년 해맞이 &amp; 루나쇼 운영&quot;, &quot;where&quot;: &quot;궁평항·동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}]">
     <div class="calhead">
       <h2>📅 화성시 2026년 12월 지역 이벤트 달력</h2>

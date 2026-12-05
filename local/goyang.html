@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -366,6 +382,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 고양시 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">야경·핫플</span><span class="spot-area">일산동구 장항동</span></div><h3 class="spot-name">라페스타 &amp; 일산 호수공원 겨울빛</h3><p class="spot-why">크리스마스 마켓·야간 조명과 호수 산책을 한 번에 즐기는 연말 코스</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%9D%BC%EC%82%B0%20%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">실내·가족</span><span class="spot-area">일산서구 대화동</span></div><h3 class="spot-name">원마운트 스노우파크</h3><p class="spot-why">실내외 눈썰매와 얼음 썰매로 아이들과 겨울 나들이하기 좋은 곳</p><a class="spot-map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%96%91%20%EC%9B%90%EB%A7%88%EC%9A%B4%ED%8A%B8" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">역사·전망</span><span class="spot-area">덕양구 행주내동</span></div><h3 class="spot-name">행주산성 &amp; 한강 노을길</h3><p class="spot-why">한강 하구가 탁 트여 겨울 맑은 날 일몰 명소로 인기가 높음</p><a class="spot-map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%96%91%20%ED%96%89%EC%A3%BC%EC%82%B0%EC%84%B1" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">실내·전시</span><span class="spot-area">일산동구 마두동</span></div><h3 class="spot-name">고양아람누리 아람미술관</h3><p class="spot-why">겨울 기획전시와 공연을 따뜻하게 즐길 수 있는 대표 복합문화공간</p><a class="spot-map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%96%91%EC%95%84%EB%9E%8C%EB%88%84%EB%A6%AC" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">숨은명소</span><span class="spot-area">덕양구 용두동</span></div><h3 class="spot-name">서오릉 솔밭 산책로</h3><p class="spot-why">소나무 숲길이 조용하고 평탄해 겨울철 호젓하게 걷기 좋은 세계유산</p><a class="spot-map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%96%91%20%EC%84%9C%EC%98%A4%EB%A6%89" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="goyang" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;야시장&quot;, &quot;title&quot;: &quot;일산 라페스타 크리스마스 마켓 &amp; 야간 경관&quot;, &quot;where&quot;: &quot;일산 라페스타 일대&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;전시&quot;, &quot;title&quot;: &quot;고양아람누리 겨울 기획전시 주말 관람&quot;, &quot;where&quot;: &quot;고양아람누리&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;철도파업&quot;, &quot;title&quot;: &quot;철도노조 파업 예고 (경의중앙·일산선 지연 유의)&quot;, &quot;where&quot;: &quot;고양시 전역 철도역&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 13, &quot;tag&quot;: &quot;눈썰매&quot;, &quot;title&quot;: &quot;원마운트 스노우파크 겨울 시즌 주말 체험&quot;, &quot;where&quot;: &quot;고양 원마운트&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 19, &quot;tag&quot;: &quot;급행버스&quot;, &quot;title&quot;: &quot;GTX-A 킨텍스·대곡 연계 급행버스 노선 점검&quot;, &quot;where&quot;: &quot;킨텍스역·대곡역&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;성탄마켓&quot;, &quot;title&quot;: &quot;일산 호수공원·라페스타 성탄 조명 &amp; 마켓&quot;, &quot;where&quot;: &quot;일산동구&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 25, &quot;tag&quot;: &quot;호수예술&quot;, &quot;title&quot;: &quot;고양 호수예술축제 (가을 거리예술)&quot;, &quot;where&quot;: &quot;일산 호수공원&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 12, &quot;tag&quot;: &quot;가을꽃&quot;, &quot;title&quot;: &quot;고양 가을꽃축제&quot;, &quot;where&quot;: &quot;일산 호수공원&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 8, &quot;tag&quot;: &quot;박람회&quot;, &quot;title&quot;: &quot;킨텍스 11월 주요 전시·박람회&quot;, &quot;where&quot;: &quot;킨텍스&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;신년행사&quot;, &quot;title&quot;: &quot;행주산성 신년 해맞이 &amp; 원마운트 겨울 시즌 운영&quot;, &quot;where&quot;: &quot;행주산성·원마운트&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}]">
     <div class="calhead">
       <h2>📅 고양시 2026년 12월 지역 이벤트 달력</h2>

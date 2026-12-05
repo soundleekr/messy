@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-5";
+  var CUR_VER = "20261205-6";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -210,6 +210,22 @@
   .lede-txt{flex:1;min-width:0;font-weight:600}
   .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
   .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .spots-wrap{margin:28px 0 6px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+  .spots-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .spots-head h2{margin:0;font-size:17px;letter-spacing:-.01em}
+  .spots-sub{margin:0;font-size:12.5px;color:var(--muted)}
+  .spots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .spot-card{display:flex;flex-direction:column;gap:6px;padding:13px 14px;border-radius:14px;background:var(--card2);border:1px solid var(--line);transition:border-color .15s}
+  .spot-card:hover{border-color:var(--border)}
+  .spot-top{display:flex;align-items:center;gap:7px}
+  .spot-rank{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--accent);color:#081018;font-size:11.5px;font-weight:900;flex:0 0 auto}
+  .spot-card.top1 .spot-rank{background:#f59e0b;color:#111827}
+  .spot-tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+  .spot-area{font-size:11px;color:var(--muted);margin-left:auto}
+  .spot-name{margin:0;font-size:14.5px;font-weight:800;color:var(--ink)}
+  .spot-why{margin:0;font-size:12.5px;line-height:1.45;color:var(--muted)}
+  .spot-map{align-self:flex-start;margin-top:2px;font-size:12px;font-weight:700;color:var(--accent);text-decoration:none}
+  .spot-map:hover{text-decoration:underline}
   .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
   .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
   .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
@@ -389,6 +405,14 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
+  
+  <section class="spots-wrap" aria-label="시기별 추천 명소">
+    <div class="spots-head">
+      <h2>🗺️ 지금 시기(12월) · 요즘 뜨는 시흥시 명소 TOP 5</h2>
+      <p class="spots-sub">계절·날씨에 맞춰 가볼 만한 숨은 명소와 인기 코스</p>
+    </div>
+    <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">실내·전시</span><span class="spot-area">시흥시청·은계권</span></div><h3 class="spot-name">시흥아트센터 &amp; 솔내아트센터</h3><p class="spot-why">비·추위 걱정 없이 무료 미디어아트전·낭독극 관람하기 좋은 실내 문화공간</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%8B%9C%ED%9D%A5%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">야경·산책</span><span class="spot-area">시흥 은행동·은계</span></div><h3 class="spot-name">은계호수공원 야간 수변길</h3><p class="spot-why">동네에서 가볍게 걷기 좋은 호수 야간조명과 주변 카페 거리</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%9D%80%EA%B3%84%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">겨울명소</span><span class="spot-area">시흥 정왕동 거북섬</span></div><h3 class="spot-name">거북섬 웨이브파크 &amp; 마리나 산책로</h3><p class="spot-why">12/18 야외 스케이트장 개장 예정, 해질녘 바다 뷰가 요즘 SNS 핫플</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%8B%9C%ED%9D%A5%20%EA%B1%B0%EB%B6%81%EC%84%AC%20%EC%9B%A8%EC%9D%B4%EB%B8%8C%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">숨은명소</span><span class="spot-area">시흥 오이도</span></div><h3 class="spot-name">오이도 박물관 &amp; 빨강등대 낙조</h3><p class="spot-why">실내 박물관 관람 후 겨울 서해 붉은 노을을 함께 볼 수 있는 코스</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%8B%9C%ED%9D%A5%20%EC%98%A4%EC%9D%B4%EB%8F%84%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">생태공원</span><span class="spot-area">시흥 장곡동</span></div><h3 class="spot-name">갯골생태공원 흔들전망대</h3><p class="spot-why">겨울 갈대밭과 고요한 염전 풍경이 일품인 시흥 대표 산책지</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%8B%9C%ED%9D%A5%20%EA%B0%AF%EA%B3%A8%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
+  </section>
   <section class="calblock" data-cal-region="siheung" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;연극·전시&quot;, &quot;title&quot;: &quot;솔내아트센터 무료 연극·낭독극 &amp; 시흥아트센터 전시&quot;, &quot;where&quot;: &quot;솔내홀 · 시흥아트센터&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;전시·소통&quot;, &quot;title&quot;: &quot;시흥아트센터 미디어아트전 &amp; 청소년 소통데이&quot;, &quot;where&quot;: &quot;시흥아트센터 · 청소년수련관&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;day&quot;: 7, &quot;tag&quot;: &quot;주차배정&quot;, &quot;title&quot;: &quot;대야·신천동 거주자우선주차 1,037면 배정 발표&quot;, &quot;where&quot;: &quot;시흥시 대야·신천동&quot;, &quot;url&quot;: &quot;https://www.joongboo.com/news/articleView.html?idxno=363742187&quot;}, {&quot;day&quot;: 11, &quot;tag&quot;: &quot;오페라&quot;, &quot;title&quot;: &quot;시흥아트센터 국립오페라단 〈라트라비아타〉 (12/11~12)&quot;, &quot;where&quot;: &quot;시흥아트센터&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;day&quot;: 12, &quot;tag&quot;: &quot;오페라&quot;, &quot;title&quot;: &quot;시흥아트센터 국립오페라단 〈라트라비아타〉 2일차&quot;, &quot;where&quot;: &quot;시흥아트센터&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;day&quot;: 16, &quot;tag&quot;: &quot;시루인증&quot;, &quot;title&quot;: &quot;시흥 겨울 명소 3곳 SNS 인증(시루 5,000원) 마감&quot;, &quot;where&quot;: &quot;오이도·거북섬·갯골 등 26곳&quot;, &quot;url&quot;: &quot;https://blog.naver.com/siheungblog/224499457956&quot;}, {&quot;day&quot;: 18, &quot;tag&quot;: &quot;스케이트&quot;, &quot;title&quot;: &quot;거북섬 야외 스케이트장·눈썰매장 개장 (59일간)&quot;, &quot;where&quot;: &quot;거북섬 웨이브파크 앞 광장&quot;, &quot;url&quot;: &quot;https://www.kyeonggi.com/article/20261125580410&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;겨울명소&quot;, &quot;title&quot;: &quot;거북섬 스케이트장 주말 가족 개장 이벤트&quot;, &quot;where&quot;: &quot;거북섬 웨이브파크 앞&quot;, &quot;url&quot;: &quot;https://www.kyeonggi.com/article/20261125580410&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;성탄나들이&quot;, &quot;title&quot;: &quot;거북섬 야외 스케이트장·눈썰매장 성탄절 운영&quot;, &quot;where&quot;: &quot;거북섬 일원&quot;, &quot;url&quot;: &quot;https://www.kyeonggi.com/article/20261125580410&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;갯골축제&quot;, &quot;title&quot;: &quot;시흥 갯골축제 (9월 대표 생태문화축제)&quot;, &quot;where&quot;: &quot;시흥 갯골생태공원&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 18, &quot;tag&quot;: &quot;바다체험&quot;, &quot;title&quot;: &quot;거북섬·오이도 가을 해양문화 체험&quot;, &quot;where&quot;: &quot;거북섬·오이도&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 15, &quot;tag&quot;: &quot;김장나눔&quot;, &quot;title&quot;: &quot;시흥 은행동·대야동 가을 문화·나눔 행사&quot;, &quot;where&quot;: &quot;시흥시 일원&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이&quot;, &quot;title&quot;: &quot;오이도 빨강등대·소래산 신년 해맞이 &amp; 거북섬 스케이트장 운영&quot;, &quot;where&quot;: &quot;오이도·거북섬&quot;, &quot;url&quot;: &quot;https://www.kyeonggi.com/article/20261125580410&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 15, &quot;tag&quot;: &quot;시정안내&quot;, &quot;title&quot;: &quot;시흥시 2027 신년 생활·복지·교통 주요 변경사항 시행&quot;, &quot;where&quot;: &quot;시흥시청&quot;, &quot;url&quot;: &quot;https://www.siheung.go.kr/sac/main.do&quot;}]">
     <div class="calhead">
       <h2>📅 시흥시 2026년 12월 지역 이벤트 달력</h2>
