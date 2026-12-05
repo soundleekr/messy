@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<script>
+(function(){
+  var CUR_VER = "20261205-2";
+  try {
+    var u = new URL(location.href);
+    if (u.searchParams.get("_cb") === CUR_VER) return;
+    fetch("version.json?t=" + Date.now(), {cache: "no-store"})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (d && d.version && d.version !== CUR_VER) {
+          u.searchParams.set("_cb", d.version);
+          location.replace(u.toString());
+        }
+      }).catch(function(){});
+  } catch(e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>대구 방촌 지역·SNS 브리핑 · 2026년 12월 5일 토요일</title>
+<style>
+  :root{
+    --bg:#0c1017; --card:#161f2c; --card2:#1b2634; --line:#293547;
+    --text:#eef3fa; --muted:#93a3b8; --accent:#f43f5e; --accent2:#e11d48;
+    --culture:#62a8ff; --shop:#ffa25f; --life:#45d5a0; --safety:#ff8080; --sns:#ffa25f;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:radial-gradient(1100px 560px at 12% -8%, color-mix(in srgb, var(--accent) 22%, #0c1017) 0%, var(--bg) 58%) no-repeat, var(--bg);
+    color:var(--text); line-height:1.55; letter-spacing:-0.01em;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    padding:0 0 48px; transition:background .25s ease;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+  [hidden]{display:none !important}
+
+  /* ── 날짜 탭 (최상단 고정) ───────────────────────── */
+  .datebar{position:sticky;top:0;z-index:60;
+    background:rgba(12,16,23,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line)}
+  .datebar-in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:10px}
+  .datebar-label{flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+  .dateTabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+  .dateTabs::-webkit-scrollbar{display:none}
+  .dateTab{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;cursor:pointer;
+    border:1px solid var(--line);background:rgba(255,255,255,.03);color:#c9d6e6;
+    font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;white-space:nowrap;font-family:inherit;transition:.18s}
+  .dateTab[aria-selected="true"]{background:#fff;color:#0c1017;border-color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.35)}
+  .dateTab em{font-style:normal;font-size:10px;font-weight:900;background:rgba(98,168,255,.18);color:var(--accent);padding:2px 6px;border-radius:999px}
+  .dateTab[aria-selected="true"] em{background:rgba(12,16,23,.12);color:#0c1017}
+
+  /* ── 눈에 띄는 색상별 지역 탭 ───────────────────────── */
+  .regionbar{background:rgba(14,20,30,.85);border-bottom:1px solid var(--line)}
+  .regionbar-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;gap:9px;overflow-x:auto;scrollbar-width:none}
+  .regionbar-in::-webkit-scrollbar{display:none}
+  .regionTab{flex:0 0 auto;cursor:pointer;font-family:inherit;font-size:13.5px;font-weight:900;
+    padding:9px 16px;border-radius:14px;border:1.5px solid var(--rb);background:var(--rs);color:#eef4fc;
+    transition:.2s;white-space:nowrap}
+  .regionTab:hover{transform:translateY(-1px);filter:brightness(1.12)}
+  .regionTab[aria-selected="true"]{
+    background:linear-gradient(135deg,var(--rc),var(--rc2));
+    border-color:#fff;color:#081018;box-shadow:0 6px 20px var(--rg);
+  }
+
+  .brand{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 2px}
+  .brand-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  .viewbtn{display:inline-flex;align-items:center;gap:6px;cursor:pointer;
+    border:1px solid var(--line);background:rgba(255,255,255,.04);color:#dce7f5;
+    font-family:inherit;font-size:12.5px;font-weight:800;padding:9px 13px;border-radius:999px;transition:.18s}
+  .viewbtn:hover{border-color:var(--accent);color:#fff}
+  .viewbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#081018}
+  .viewbtn svg{width:16px;height:16px;display:block}
+  .kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+  h1{font-size:clamp(22px,5vw,32px);line-height:1.25;margin:6px 0 4px;font-weight:800}
+  .sharebtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;cursor:pointer;
+    border:1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    background:linear-gradient(180deg,color-mix(in srgb, var(--accent) 24%, transparent),rgba(255,255,255,.04));
+    color:#eaf3ff;font-family:inherit;font-size:13px;font-weight:800;padding:9px 14px;border-radius:999px;transition:.18s}
+  .sharebtn svg{width:16px;height:16px;display:block}
+
+  .date{font-size:13px;color:var(--muted);margin:0 0 12px}
+  .lede{font-size:clamp(13.5px,2.4vw,15px);color:#d7e3f0;margin:0;
+    background:linear-gradient(180deg,color-mix(in srgb, var(--accent) 14%, transparent),rgba(255,255,255,.02));
+    border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);border-left:4px solid var(--accent);
+    border-radius:12px;padding:14px 16px}
+  .lede b{color:#fff}
+
+  .filters{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#c9d6e6;
+    font-size:12.5px;font-weight:700;padding:7px 13px;border-radius:999px;cursor:pointer;transition:.18s;white-space:nowrap;font-family:inherit}
+  .chip[aria-pressed="true"]{background:#fff;color:#0c1017;border-color:#fff}
+  .chip .n{opacity:.55;margin-left:4px;font-size:11px}
+
+  .bar,.snsbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 8px}
+  .count{font-size:12.5px;color:var(--muted)}
+  .nav{display:flex;gap:8px}
+  .nav button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card2);
+    color:#dce7f5;font-size:16px;cursor:pointer;font-family:inherit}
+  .nav button:disabled{opacity:.3;cursor:default}
+
+  .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 16px;-webkit-overflow-scrolling:touch}
+  .track::-webkit-scrollbar{height:8px}
+  .track::-webkit-scrollbar-thumb{background:#2c3a4e;border-radius:99px}
+
+  .card{flex:0 0 clamp(272px,80vw,346px);scroll-snap-align:start;display:flex;flex-direction:column;
+    background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+  .card[hidden]{display:none !important}
+  .thumb{aspect-ratio:16/10;background:#0f1620;overflow:hidden;position:relative}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .badges{display:flex;gap:6px;flex-wrap:wrap}
+  .badge{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;border:1px solid transparent}
+  .b-culture{color:var(--culture);background:rgba(98,168,255,.14);border-color:rgba(98,168,255,.3)}
+  .b-shop{color:var(--shop);background:rgba(255,162,95,.14);border-color:rgba(255,162,95,.3)}
+  .b-life{color:var(--life);background:rgba(69,213,160,.14);border-color:rgba(69,213,160,.3)}
+  .b-safety{color:var(--safety);background:rgba(255,128,128,.14);border-color:rgba(255,128,128,.3)}
+  h3{font-size:clamp(15px,2.7vw,17px);line-height:1.38;margin:0;font-weight:800;letter-spacing:-0.02em}
+  .meta{font-size:11.5px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .src{color:#b9c8da;font-weight:700}
+  .sum{font-size:13px;color:#c6d4e4;display:flex;flex-direction:column;gap:6px;margin:0}
+  .sum p{margin:0}
+  .link{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;
+    color:#0c1017;background:linear-gradient(180deg,#eaf3ff,#c9e0ff);padding:9px 14px;border-radius:10px;text-decoration:none}
+
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:6px;flex-wrap:wrap}
+  .dots i{width:7px;height:7px;border-radius:50%;background:#2f3d51;transition:.2s}
+  .dots i.on{background:var(--accent);width:20px;border-radius:99px}
+
+  /* ── 목록형 보기 모드 ───────────────────────────── */
+  body.list-mode .nav, body.list-mode .dots{display:none !important}
+  body.list-mode .track{display:flex;flex-direction:column;gap:12px;overflow-x:visible;padding:4px 0 12px}
+  body.list-mode .card, body.list-mode .sns-card{
+    flex:none;width:100%;flex-direction:row;align-items:stretch;border-radius:14px;
+  }
+  body.list-mode .card .thumb, body.list-mode .sns-card .thumb{
+    width:132px;min-width:132px;aspect-ratio:auto;
+  }
+  body.list-mode .card .body, body.list-mode .sns-card .body{padding:12px 14px;gap:6px}
+  body.list-mode .link{margin-top:4px;padding:7px 12px;font-size:12px}
+  @media (max-width:520px){
+    body.list-mode .card .thumb, body.list-mode .sns-card .thumb{width:88px;min-width:88px}
+    .viewbtn-label{display:none}
+    .viewbtn{padding:0;width:42px;height:42px;justify-content:center}
+  }
+
+  .snsblock{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+  .snshead h2{font-size:clamp(19px,4vw,24px);margin:0 0 6px;font-weight:900}
+  .snshead h2 span{font-size:.62em;font-weight:800;color:var(--sns);margin-left:6px}
+  .snshead p{margin:0;font-size:13px;color:var(--muted)}
+  .sns-card{flex:0 0 clamp(286px,84vw,372px);scroll-snap-align:start;display:flex;flex-direction:column;
+    background:linear-gradient(180deg,#221b17,#171c26);border:1px solid rgba(255,162,95,.28);border-radius:18px;overflow:hidden}
+  .sns-card .thumb{aspect-ratio:16/9}
+  .rank{position:absolute;top:10px;left:10px;z-index:2;display:flex;align-items:baseline;gap:2px;
+    background:linear-gradient(180deg,#ffb774,#ff8a3d);color:#2a1204;padding:4px 10px 5px;border-radius:999px;font-weight:900}
+  .rank b{font-size:17px;line-height:1}
+  .rank span{font-size:10px;font-weight:900}
+  .pfs{display:flex;gap:6px;flex-wrap:wrap}
+  .pf{font-size:10.5px;font-weight:900;padding:3px 9px;border-radius:999px;border:1px solid transparent}
+  .pf-insta{color:#ff94c2;background:rgba(236,72,153,.14);border-color:rgba(236,72,153,.35)}
+  .pf-x{color:#e6eefc;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25)}
+  .pf-comm{color:#7fd3ff;background:rgba(98,168,255,.14);border-color:rgba(98,168,255,.32)}
+  .metrics{display:flex;flex-direction:column;gap:4px;margin:2px 0;background:rgba(255,162,95,.07);border:1px solid rgba(255,162,95,.22);border-radius:10px;padding:8px 10px}
+  .metrics div{display:flex;gap:7px;align-items:flex-start;font-size:11.5px;color:#ffd9bd;line-height:1.45}
+  .metrics i{flex:0 0 auto;font-style:normal;font-size:9.5px;font-weight:900;color:#2a1204;background:rgba(255,162,95,.85);border-radius:4px;padding:1px 4px;margin-top:1px}
+
+  /* ── 월간 이벤트 달력 ───────────────────────────── */
+  .calblock{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+  .calhead h2{font-size:clamp(18px,3.8vw,23px);margin:0 0 6px;font-weight:900}
+  .calhead p{margin:0 0 14px;font-size:13px;color:var(--muted)}
+  .calgrid-wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;align-items:start}
+  .calgrid{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+  .cal-wds,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+  .cal-wds span{font-size:11px;font-weight:800;color:var(--muted);padding-bottom:6px}
+  .cal-wds span:first-child{color:#ff8080}
+  .cal-wds span:last-child{color:#62a8ff}
+  .cal-cell{position:relative;aspect-ratio:1/1;border-radius:10px;border:1px solid transparent;background:rgba(255,255,255,.02);
+    color:#cdd8e6;font-size:12.5px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:default;font-family:inherit}
+  .cal-cell.empty{background:transparent}
+  .cal-cell.has-ev{cursor:pointer;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+  .cal-cell.has-ev:hover{border-color:var(--accent)}
+  .cal-cell.today{box-shadow:inset 0 0 0 1.5px var(--accent);color:#fff}
+  .cal-cell.sel{background:var(--accent);color:#081018;border-color:#fff;font-weight:900}
+  .cal-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .cal-cell.sel .cal-dot{background:#081018}
+  .caldetail{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px;min-height:180px;display:flex;flex-direction:column;gap:10px}
+  .caldetail-title{font-size:14.5px;font-weight:900;color:#fff;margin:0}
+  .caldetail-item{background:rgba(12,16,23,.45);border:1px solid var(--line);border-radius:12px;padding:11px 12px;display:flex;flex-direction:column;gap:4px}
+  .caldetail-item b{font-size:13.5px;color:#eef3fa}
+  .caldetail-item span{font-size:12px;color:var(--muted)}
+  .caldetail-item a{font-size:12px;font-weight:800;color:var(--accent);text-decoration:none;margin-top:2px}
+  @media (max-width:780px){.calgrid-wrap{grid-template-columns:1fr}}
+
+  footer{margin-top:28px;font-size:11.5px;color:#7d8da3;line-height:1.7}
+  .sources-foot{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:10.5px;color:#6c7d94;line-height:1.65}
+  .sources-foot a{color:#8fa8c8;text-decoration:underline;text-underline-offset:2px}
+  .sources-foot a:hover{color:#fff}
+  .share-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);z-index:120;opacity:0;pointer-events:none;
+    background:#101a29;color:#eaf3ff;border:1px solid rgba(98,168,255,.45);border-radius:12px;padding:11px 16px;font-size:13px;font-weight:700;transition:.2s}
+  .share-toast.on{opacity:1;transform:translate(-50%,0)}
+  @media (max-width:520px){
+    .sharebtn{padding:0;width:44px;height:44px;border-radius:50%}
+    .sharebtn-label{display:none}
+  }
+</style>
+</head>
+<body>
+<nav class="datebar" aria-label="날짜별 브리핑">
+  <div class="datebar-in">
+    <span class="datebar-label">최근 7일</span>
+    <div class="dateTabs" role="tablist"><button class="dateTab" role="tab" data-day="0" data-date="2026-12-05" aria-selected="true" tabindex="0">12/5(토)<em>오늘</em></button></div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <div class="brand">
+    <div class="brand-text">
+      <div class="kicker">Local &amp; SNS Briefing · v20261205</div>
+      <h1 id="pageTitle">대구 방촌 지역 · SNS 브리핑</h1>
+    </div>
+    <div class="brand-actions">
+      <button class="viewbtn" type="button" id="viewToggle" aria-pressed="false" aria-label="목록형/카드형 보기 전환" title="카드형 ↔ 목록형 전환">
+        <svg id="viewIconList" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        <svg id="viewIconCard" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg>
+        <span class="viewbtn-label" id="viewLabel">목록형</span>
+      </button>
+      <button class="sharebtn" type="button" id="shareBtn" aria-label="브리핑 공유하기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><span class="sharebtn-label">공유</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="regionWrap" data-region="daegu-bangchon">
+  
+    <section class="day" data-region="daegu-bangchon" data-day="0" data-date="2026-12-05">
+      <header>
+        <p class="date">2026년 12월 5일 토요일 · 대구 방촌 지역 소식 0건 + SNS 이슈 0건</p>
+        <p class="lede"></p>
+      </header>
+      <div class="filters" role="group" aria-label="카테고리 필터"><button class="chip" data-f="all" aria-pressed="true">전체<span class="n">0</span></button></div>
+      <div class="bar">
+        <div class="count">0건 · 좌우로 밀어 보세요</div>
+        <div class="nav"><button data-prev aria-label="이전 카드">←</button><button data-next aria-label="다음 카드">→</button></div>
+      </div>
+      <div class="track news" aria-label="지역 소식 카드"></div>
+      <div class="dots dots-news" aria-hidden="true"></div>
+
+      <section class="snsblock">
+        <div class="snshead">
+          <h2>대구 방촌 SNS · 커뮤니티 소식 <span>인스타·스레드·채널</span></h2>
+          <p>지역 공식 SNS, 인스타그램, 커뮤니티에서 주목받는 로컬 소식입니다.</p>
+        </div>
+        <div class="snsbar">
+          <div class="count">0건 · 좌우로 밀어 보세요</div>
+          <div class="nav"><button data-sns-prev aria-label="이전 SNS 카드">←</button><button data-sns-next aria-label="다음 SNS 카드">→</button></div>
+        </div>
+        <div class="track sns" aria-label="SNS 지역 소식"></div>
+        <div class="dots dots-sns" aria-hidden="true"></div>
+      </section>
+    </section>
+  <section class="calblock" data-cal-region="daegu-bangchon" data-events="[{&quot;day&quot;: 6, &quot;title&quot;: &quot;김성조 유작전 마감 &amp; 안심도서관 마그넷 테라리움&quot;, &quot;where&quot;: &quot;아양갤러리 · 안심도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 9, &quot;title&quot;: &quot;수의사 설채현 브런치 콘서트(11시) &amp; 글라스아트&quot;, &quot;where&quot;: &quot;아양홀 · 안심도서관&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 12, &quot;title&quot;: &quot;파리나무십자가 소년합창단 특별초청공연(17시)&quot;, &quot;where&quot;: &quot;아양아트센터 아양홀&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 13, &quot;title&quot;: &quot;신천도서관 김태일 작가와의 만남&quot;, &quot;where&quot;: &quot;신천도서관 4층 강좌실&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 23, &quot;title&quot;: &quot;신암2동 작은도서관 크리스마스 가습기 만들기&quot;, &quot;where&quot;: &quot;신암2동 작은도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}]">
+    <div class="calhead">
+      <h2>📅 대구 방촌 2026년 12월 지역 이벤트 달력</h2>
+      <p>점(●)이 표시된 날짜를 누르면 해당 날의 지역 일정과 출처가 아래에 표시됩니다.</p>
+    </div>
+    <div class="calgrid-wrap">
+      <div class="calgrid" data-cal-grid></div>
+      <div class="caldetail" data-cal-detail></div>
+    </div>
+  </section>
+</div>
+
+  <footer>
+    <b>대구 방촌 지역·SNS 브리핑</b> · 최근 7일 일자별 누적 · <a href="../index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
+    <div class="sources-foot">
+      <b>대구 방촌 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://daeguzine.com/area/27140" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3" target="_blank" rel="noopener">행사 안내</a>
+    </div>
+  </footer>
+</div>
+<div class="share-toast" id="shareToast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var DEFAULT_REGION = "daegu-bangchon";
+  var BUILD_VER = "20261205";
+  var REGION_NAMES = {"siheung":"시흥시","goyang":"고양시","hwaseong":"화성시","asan":"아산시"};
+  var regionTabs = Array.prototype.slice.call(document.querySelectorAll('.regionTab'));
+  var regionWraps = Array.prototype.slice.call(document.querySelectorAll('.regionWrap'));
+  var dateTabs = Array.prototype.slice.call(document.querySelectorAll('.dateTab'));
+  var activeRegion = DEFAULT_REGION;
+  var activeDay = 0;
+
+  function parseRegionParam(){
+    var qs = new URLSearchParams(location.search);
+    var r = (qs.get('region') || qs.get('city') || '').toLowerCase();
+    if (!r && location.hash) {
+      var hm = location.hash.match(/region=([a-z]+)/i);
+      if (hm) r = hm[1].toLowerCase();
+    }
+    return REGION_NAMES[r] ? r : DEFAULT_REGION;
+  }
+
+  function dotsFor(el, n, scrollLeft, step){
+    if (!el) return;
+    el.innerHTML = '';
+    var idx = step > 0 ? Math.round(scrollLeft / step) : 0;
+    idx = Math.max(0, Math.min(n - 1, idx));
+    for (var i = 0; i < n; i++){
+      var dot = document.createElement('i');
+      if (i === idx) dot.className = 'on';
+      el.appendChild(dot);
+    }
+  }
+
+  function initTrack(scroller, dotsEl, prevBtn, nextBtn, getCards){
+    if (!scroller) return function(){};
+    function list(){ return getCards ? getCards() : Array.prototype.slice.call(scroller.children); }
+    function step(){ var c = list(); return c.length ? c[0].getBoundingClientRect().width + 16 : 300; }
+    function update(){
+      var max = scroller.scrollWidth - scroller.clientWidth - 1;
+      if (prevBtn) prevBtn.disabled = scroller.scrollLeft <= 2;
+      if (nextBtn) nextBtn.disabled = scroller.scrollLeft >= max;
+      dotsFor(dotsEl, list().length, scroller.scrollLeft, step());
+    }
+    if (prevBtn) prevBtn.addEventListener('click', function(){ scroller.scrollBy({left:-step(), behavior:'smooth'}); });
+    if (nextBtn) nextBtn.addEventListener('click', function(){ scroller.scrollBy({left:step(), behavior:'smooth'}); });
+    scroller.addEventListener('scroll', update, {passive:true});
+    window.addEventListener('resize', update);
+    update();
+    return update;
+  }
+
+  var updaters = [];
+  document.querySelectorAll('section.day').forEach(function(sec){
+    var track = sec.querySelector('.track.news');
+    var cards = track ? Array.prototype.slice.call(track.querySelectorAll('.card')) : [];
+    var countEl = sec.querySelector('.count');
+    var chips = Array.prototype.slice.call(sec.querySelectorAll('.chip'));
+    var visible = cards.slice();
+    var uNews = initTrack(track, sec.querySelector('.dots-news'), sec.querySelector('[data-prev]'), sec.querySelector('[data-next]'), function(){ return visible; });
+    var uSns = initTrack(sec.querySelector('.track.sns'), sec.querySelector('.dots-sns'), sec.querySelector('[data-sns-prev]'), sec.querySelector('[data-sns-next]'));
+    updaters.push(uNews, uSns);
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+        var f = chip.dataset.f;
+        visible = [];
+        cards.forEach(function(card){
+          var show = (f === 'all' || card.dataset.cat === f);
+          card.hidden = !show;
+          if (show) visible.push(card);
+        });
+        track.scrollLeft = 0;
+        if (countEl) countEl.textContent = visible.length + '건 · 좌우로 밀어 보세요';
+        uNews();
+      });
+    });
+  });
+
+  function applyState(){
+    var tab = regionTabs.find(function(t){ return t.dataset.region === activeRegion; }) || regionTabs[0];
+    document.documentElement.style.setProperty('--accent', tab.dataset.accent);
+    document.documentElement.style.setProperty('--accent2', tab.dataset.accent2);
+    document.getElementById('pageTitle').textContent = REGION_NAMES[activeRegion] + ' 지역 · SNS 브리핑';
+    regionTabs.forEach(function(t){ t.setAttribute('aria-selected', String(t.dataset.region === activeRegion)); });
+    regionWraps.forEach(function(w){
+      var isR = (w.dataset.region === activeRegion);
+      w.hidden = !isR;
+      if (isR){
+        w.querySelectorAll('section.day').forEach(function(d){
+          d.hidden = (Number(d.dataset.day) !== activeDay);
+        });
+      }
+    });
+    dateTabs.forEach(function(t, i){ t.setAttribute('aria-selected', String(i === activeDay)); });
+    requestAnimationFrame(function(){ updaters.forEach(function(fn){ fn(); }); });
+  }
+
+  regionTabs.forEach(function(t){
+    t.addEventListener('click', function(){ activeRegion = t.dataset.region; applyState(); });
+  });
+  dateTabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ activeDay = i; applyState(); });
+  });
+
+  var toast = document.getElementById('shareToast');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var tab = regionTabs.find(function(t){ return t.dataset.region === activeRegion; });
+    var shareUrl = (tab ? tab.dataset.joo : 'https://joo.is/local-' + activeRegion) + '?v=' + BUILD_VER;
+    if (navigator.share){
+      navigator.share({title: REGION_NAMES[activeRegion] + ' 지역·SNS 브리핑', url: shareUrl}).catch(function(){});
+    } else if (navigator.clipboard){
+      navigator.clipboard.writeText(shareUrl).then(function(){
+        toast.textContent = '링크 복사됨: ' + shareUrl;
+        toast.classList.add('on');
+        setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+      });
+    }
+  });
+
+  var viewBtn = document.getElementById('viewToggle');
+  var viewLabel = document.getElementById('viewLabel');
+  var iconList = document.getElementById('viewIconList');
+  var iconCard = document.getElementById('viewIconCard');
+  var isList = (localStorage.getItem('local_briefing_view') === 'list');
+  function applyViewMode(){
+    document.body.classList.toggle('list-mode', isList);
+    viewBtn.setAttribute('aria-pressed', String(isList));
+    viewLabel.textContent = isList ? '카드형' : '목록형';
+    iconList.style.display = isList ? 'none' : 'block';
+    iconCard.style.display = isList ? 'block' : 'none';
+    requestAnimationFrame(function(){ updaters.forEach(function(fn){ fn(); }); });
+  }
+  viewBtn.addEventListener('click', function(){
+    isList = !isList;
+    localStorage.setItem('local_briefing_view', isList ? 'list' : 'card');
+    applyViewMode();
+  });
+  applyViewMode();
+
+  activeRegion = parseRegionParam();
+  applyState();
+
+  // ── 2026년 12월 지역 이벤트 달력 초기화 ──
+  document.querySelectorAll('.calblock').forEach(function(block){
+    var events = [];
+    try { events = JSON.parse(block.dataset.events || '[]'); } catch(e) {}
+    var byDay = {};
+    events.forEach(function(ev){ (byDay[ev.day] = byDay[ev.day] || []).push(ev); });
+    var grid = block.querySelector('[data-cal-grid]');
+    var detail = block.querySelector('[data-cal-detail]');
+    var wds = ['일','월','화','수','목','금','토'];
+    var htmlStr = '<div class="cal-wds">' + wds.map(function(w){ return '<span>'+w+'</span>'; }).join('') + '</div><div class="cal-days">';
+    // 2026-12-01 is Tuesday (sun=0, mon=1, tue=2 -> 2 empty cells)
+    for (var e = 0; e < 2; e++) htmlStr += '<div class="cal-cell empty"></div>';
+    for (var d = 1; d <= 31; d++){
+      var has = !!byDay[d];
+      var cls = 'cal-cell' + (has ? ' has-ev' : '') + (d === 5 ? ' today' : '');
+      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '>' + d + (has ? '<i class="cal-dot"></i>' : '') + '</button>';
+    }
+    htmlStr += '</div>';
+    grid.innerHTML = htmlStr;
+
+    function showDay(d){
+      grid.querySelectorAll('.cal-cell').forEach(function(c){ c.classList.toggle('sel', Number(c.dataset.calDay) === d); });
+      var list = byDay[d] || [];
+      if (!list.length){
+        detail.innerHTML = '<p class="caldetail-title">12월 ' + d + '일</p><span style="font-size:12.5px;color:var(--muted)">등록된 주요 일정이 없습니다.</span>';
+        return;
+      }
+      detail.innerHTML = '<p class="caldetail-title">12월 ' + d + '일 일정 (' + list.length + '건)</p>' + list.map(function(ev){
+        return '<div class="caldetail-item"><b>' + ev.title + '</b><span>📍 ' + ev.where + '</span><a href="' + ev.url + '" target="_blank" rel="noopener">출처·안내 보기 ↗</a></div>';
+      }).join('');
+    }
+    grid.addEventListener('click', function(ev){
+      var btn = ev.target.closest('[data-cal-day]');
+      if (btn && !btn.disabled) showDay(Number(btn.dataset.calDay));
+    });
+    var firstDay = byDay[5] ? 5 : (events[0] ? events[0].day : 5);
+    showDay(firstDay);
+  });
+})();
+</script>
+</body>
+</html>
