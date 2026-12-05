@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-7";
+  var CUR_VER = "20261205-8";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -437,7 +437,7 @@
 (function(){
   var DEFAULT_REGION = "goyang";
   var BUILD_VER = "20261205";
-  var REGION_NAMES = {"siheung":"시흥시","goyang":"고양시","hwaseong":"화성시","asan":"아산시"};
+  var REGION_NAMES = {"siheung":"경기도 시흥시","goyang":"경기도 고양시","hwaseong":"경기도 화성시","asan":"충남 아산시","boryeong":"충남 보령시","daegu-bangchon":"대구 동구 방촌동","gwanak-sillim":"서울 관악구 신림동"};
   var regionTabs = Array.prototype.slice.call(document.querySelectorAll('.regionTab'));
   var regionWraps = Array.prototype.slice.call(document.querySelectorAll('.regionWrap'));
   var dateTabs = Array.prototype.slice.call(document.querySelectorAll('.dateTab'));
@@ -517,7 +517,7 @@
       document.documentElement.style.setProperty('--accent', tab.dataset.accent);
       document.documentElement.style.setProperty('--accent2', tab.dataset.accent2);
     }
-    document.getElementById('pageTitle').textContent = REGION_NAMES[activeRegion] + ' 지역 · SNS 브리핑';
+    document.getElementById('pageTitle').textContent = (REGION_NAMES[activeRegion] || activeRegion) + ' 지역 · SNS 브리핑';
     regionTabs.forEach(function(t){ t.setAttribute('aria-selected', String(t.dataset.region === activeRegion)); });
     regionWraps.forEach(function(w){
       var isR = (w.dataset.region === activeRegion);
