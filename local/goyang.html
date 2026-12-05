@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-2";
+  var CUR_VER = "20261205-3";
   try {
     var u = new URL(location.href);
     if (u.searchParams.get("_cb") === CUR_VER) return;
@@ -191,6 +191,27 @@
   .cal-cell.has-ev:hover{border-color:var(--accent)}
   .cal-cell.today{box-shadow:inset 0 0 0 1.5px var(--accent);color:#fff}
   .cal-cell.sel{background:var(--accent);color:#081018;border-color:#fff;font-weight:900}
+  .lede-box{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+  .lede-head{font-size:12.5px;font-weight:800;color:var(--accent);margin:0 0 8px}
+  .lede-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .lede-list li a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.45;padding:7px 9px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid transparent;transition:background .15s,border-color .15s}
+  .lede-list li a:hover{background:var(--soft);border-color:var(--border)}
+  .lede-list li.imp a{background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.38)}
+  .lede-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--accent);color:#081018;font-size:11px;font-weight:900}
+  .lede-list li.imp .lede-num{background:#f59e0b;color:#111827}
+  .lede-imp-tag{flex:0 0 auto;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:999px;background:#f59e0b;color:#111827}
+  .lede-txt{flex:1;min-width:0;font-weight:600}
+  .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
+  .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
+  .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
+  .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
+  .share-btn{display:inline-flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--border);background:var(--soft);color:var(--accent);font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .share-btn:hover{filter:brightness(1.1)}
+  .toast-msg{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;border:1px solid var(--accent);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:9999;opacity:0;pointer-events:none;transition:opacity .2s}
+  .toast-msg.show{opacity:1}
+  @keyframes flashRing{0%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+  .scroll-flash{animation:flashRing 1.4s ease-out}
   .cal-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
   .cal-cell.sel .cal-dot{background:#081018}
   .caldetail{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px;min-height:180px;display:flex;flex-direction:column;gap:10px}
@@ -229,6 +250,7 @@
       <h1 id="pageTitle">고양시 지역 · SNS 브리핑</h1>
     </div>
     <div class="brand-actions">
+      <button type="button" class="share-btn" data-share-btn aria-label="이 페이지 링크 공유">🔗 공유</button>
       <button class="viewbtn" type="button" id="viewToggle" aria-pressed="false" aria-label="목록형/카드형 보기 전환" title="카드형 ↔ 목록형 전환">
         <svg id="viewIconList" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
         <svg id="viewIconCard" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg>
@@ -245,7 +267,10 @@
     <section class="day" data-region="goyang" data-day="0" data-date="2026-12-05">
       <header>
         <p class="date">2026년 12월 5일 토요일 · 고양시 지역 소식 4건 + SNS 이슈 2건</p>
-        <p class="lede"><b>고양·일산 주말 흐름</b> — 시정에서는 <b>탄현~GTX-A 킨텍스역 급행버스 신설</b>과 <b>장항사거리 병목 개선 완료·AI 교통신호 확대</b>가 발표됐습니다. 오늘 일산 킨텍스에서는 역대 최대 106개사가 참가한 <b>AGF 2026</b>이 열리고 있으며, 일산문화광장 8m 트리·선인장식물원 크리스마스존도 운영 중입니다.</p>
+        <div class="lede-box">
+          <p class="lede-head">📌 오늘 핵심 이슈 (4건 · 누르면 해당 위치로 이동)</p>
+          <ol class="lede-list"><li class="imp"><a href="#item-2026-12-05-goyang-1" data-jump="item-2026-12-05-goyang-1"><span class="lede-num">1</span><span class="lede-imp-tag">중요</span><span class="lede-txt">탄현~GTX-A 킨텍스역 ‘고양형 급행버스’ 신설 &amp; 마을버스 14개 노선 개편</span><span class="lede-go">이동 ↓</span></a></li><li class="imp"><a href="#item-2026-12-05-goyang-2" data-jump="item-2026-12-05-goyang-2"><span class="lede-num">2</span><span class="lede-imp-tag">중요</span><span class="lede-txt">장항사거리 좌회전 차로 추가 완료 &amp; 고양대로 AI 교통신호 확대</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-05-goyang-3" data-jump="item-2026-12-05-goyang-3"><span class="lede-num">3</span><span class="lede-txt">킨텍스 ‘AGF 2026’ 개막…106개사 역대 최대 규모 주말 인파</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-05-goyang-4" data-jump="item-2026-12-05-goyang-4"><span class="lede-num">4</span><span class="lede-txt">일산문화광장 8m 크리스마스트리 &amp; 선인장식물원 크리스마스존</span><span class="lede-go">이동 ↓</span></a></li></ol>
+        </div>
       </header>
       <div class="filters" role="group" aria-label="카테고리 필터"><button class="chip" data-f="all" aria-pressed="true">전체<span class="n">4</span></button><button class="chip" data-f="culture" aria-pressed="false">#행사·문화<span class="n">2</span></button><button class="chip" data-f="life" aria-pressed="false">#생활·행정<span class="n">1</span></button><button class="chip" data-f="safety" aria-pressed="false">#도로·안전<span class="n">1</span></button></div>
       <div class="bar">
@@ -253,7 +278,7 @@
         <div class="nav"><button data-prev aria-label="이전 카드">←</button><button data-next aria-label="다음 카드">→</button></div>
       </div>
       <div class="track news" aria-label="지역 소식 카드">
-      <article class="card" data-cat="life">
+      <article class="card" id="item-2026-12-05-goyang-1" data-cat="life">
         <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f43f5e%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f43f5e%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23ec4899%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%9A%8C%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%EA%B3%A0%EC%96%91%EC%8B%9C%20%C2%B7%20%23%EC%83%9D%ED%99%9C%C2%B7%ED%96%89%EC%A0%95%3C/text%3E%3C/svg%3E" alt="탄현~GTX-A 킨텍스역 ‘고양형 급행버스’ 신설 &amp; 마을버스 14개 노선 개편" loading="lazy"></div>
         <div class="body">
           <div class="badges"><span class="badge b-life">#생활·행정</span></div>
@@ -263,7 +288,7 @@
           <a class="link" href="https://www.yna.co.kr/view/AKR20261202168600060?section=local%2Fgyeonggi%2Findex" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
         </div>
       </article>
-      <article class="card" data-cat="safety">
+      <article class="card" id="item-2026-12-05-goyang-2" data-cat="safety">
         <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f43f5e%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f43f5e%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23ec4899%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%9A%A6%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%EA%B3%A0%EC%96%91%EC%8B%9C%20%C2%B7%20%23%EB%8F%84%EB%A1%9C%C2%B7%EC%95%88%EC%A0%84%3C/text%3E%3C/svg%3E" alt="장항사거리 좌회전 차로 추가 완료 &amp; 고양대로 AI 교통신호 확대" loading="lazy"></div>
         <div class="body">
           <div class="badges"><span class="badge b-safety">#도로·안전</span></div>
@@ -273,7 +298,7 @@
           <a class="link" href="https://www.ggetv.co.kr/news/articleView.html?idxno=549718" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
         </div>
       </article>
-      <article class="card" data-cat="culture">
+      <article class="card" id="item-2026-12-05-goyang-3" data-cat="culture">
         <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f43f5e%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f43f5e%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23ec4899%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%8E%AE%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%EA%B3%A0%EC%96%91%EC%8B%9C%20%C2%B7%20%23%ED%96%89%EC%82%AC%C2%B7%EB%AC%B8%ED%99%94%3C/text%3E%3C/svg%3E" alt="킨텍스 ‘AGF 2026’ 개막…106개사 역대 최대 규모 주말 인파" loading="lazy"></div>
         <div class="body">
           <div class="badges"><span class="badge b-culture">#행사·문화</span></div>
@@ -283,7 +308,7 @@
           <a class="link" href="https://it.chosun.com/news/articleView.html?idxno=3000000002684" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
         </div>
       </article>
-      <article class="card" data-cat="culture">
+      <article class="card" id="item-2026-12-05-goyang-4" data-cat="culture">
         <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f43f5e%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ec4899%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f43f5e%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23ec4899%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%8E%84%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%EA%B3%A0%EC%96%91%EC%8B%9C%20%C2%B7%20%23%ED%96%89%EC%82%AC%C2%B7%EB%AC%B8%ED%99%94%3C/text%3E%3C/svg%3E" alt="일산문화광장 8m 크리스마스트리 &amp; 선인장식물원 크리스마스존" loading="lazy"></div>
         <div class="body">
           <div class="badges"><span class="badge b-culture">#행사·문화</span></div>
@@ -334,7 +359,7 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
-  <section class="calblock" data-cal-region="goyang" data-events="[{&quot;day&quot;: 4, &quot;title&quot;: &quot;AGF 2026 &amp; 새해 준비상점 N.27 개막 (12/4~6)&quot;, &quot;where&quot;: &quot;일산 킨텍스 1·2전시장&quot;, &quot;url&quot;: &quot;https://it.chosun.com/news/articleView.html?idxno=3000000002684&quot;}, {&quot;day&quot;: 5, &quot;title&quot;: &quot;AGF 2026 · 이창섭 콘서트 · 가족뮤지컬 〈티시 태시〉&quot;, &quot;where&quot;: &quot;킨텍스·아람누리·어울림누리&quot;, &quot;url&quot;: &quot;https://mwohaji.com/blog/week-%EA%B3%A0%EC%96%91/&quot;}, {&quot;day&quot;: 6, &quot;title&quot;: &quot;AGF 폐막 · 아람누리 무료공연 〈Fusione Ⅰ〉 · FKJ 내한&quot;, &quot;where&quot;: &quot;킨텍스 · 고양아람누리&quot;, &quot;url&quot;: &quot;https://mwohaji.com/%EA%B3%A0%EC%96%91/&quot;}, {&quot;day&quot;: 10, &quot;title&quot;: &quot;고양시립합창단 제86회 정기연주회 (전석 5,000원)&quot;, &quot;where&quot;: &quot;고양아람누리 아람음악당&quot;, &quot;url&quot;: &quot;https://mwohaji.com/%EA%B3%A0%EC%96%91/&quot;}, {&quot;day&quot;: 12, &quot;title&quot;: &quot;코믹월드 WINTER 2026 (12/12~13) · 플라이투더스카이&quot;, &quot;where&quot;: &quot;킨텍스 제1전시장 · 아람누리&quot;, &quot;url&quot;: &quot;https://mwohaji.com/%EA%B3%A0%EC%96%91/&quot;}, {&quot;day&quot;: 19, &quot;title&quot;: &quot;문구전 2026 겨울 (12/19~20) · 백건우 오케스트라&quot;, &quot;where&quot;: &quot;킨텍스 제2전시장 · 아람누리&quot;, &quot;url&quot;: &quot;https://mwohaji.com/%EA%B3%A0%EC%96%91/&quot;}, {&quot;day&quot;: 24, &quot;title&quot;: &quot;선인장식물원 크리스마스존 야간개장(20시) 시작 (12/24~27)&quot;, &quot;where&quot;: &quot;일산호수공원 선인장식물원&quot;, &quot;url&quot;: &quot;https://www.mygoyang.com/news/articleView.html?idxno=91485&quot;}, {&quot;day&quot;: 25, &quot;title&quot;: &quot;포레스텔라 콘서트 · 호두까기인형 · 아람 크리스마스 콘서트&quot;, &quot;where&quot;: &quot;킨텍스 · 아람누리&quot;, &quot;url&quot;: &quot;https://mwohaji.com/%EA%B3%A0%EC%96%91/&quot;}]">
+  <section class="calblock" data-cal-region="goyang" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;야시장&quot;, &quot;title&quot;: &quot;일산 라페스타 크리스마스 마켓 &amp; 야간 경관&quot;, &quot;where&quot;: &quot;일산 라페스타 일대&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;전시&quot;, &quot;title&quot;: &quot;고양아람누리 겨울 기획전시 주말 관람&quot;, &quot;where&quot;: &quot;고양아람누리&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;철도파업&quot;, &quot;title&quot;: &quot;철도노조 파업 예고 (경의중앙·일산선 지연 유의)&quot;, &quot;where&quot;: &quot;고양시 전역 철도역&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 13, &quot;tag&quot;: &quot;눈썰매&quot;, &quot;title&quot;: &quot;원마운트 스노우파크 겨울 시즌 주말 체험&quot;, &quot;where&quot;: &quot;고양 원마운트&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 19, &quot;tag&quot;: &quot;급행버스&quot;, &quot;title&quot;: &quot;GTX-A 킨텍스·대곡 연계 급행버스 노선 점검&quot;, &quot;where&quot;: &quot;킨텍스역·대곡역&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;성탄마켓&quot;, &quot;title&quot;: &quot;일산 호수공원·라페스타 성탄 조명 &amp; 마켓&quot;, &quot;where&quot;: &quot;일산동구&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 25, &quot;tag&quot;: &quot;호수예술&quot;, &quot;title&quot;: &quot;고양 호수예술축제 (가을 거리예술)&quot;, &quot;where&quot;: &quot;일산 호수공원&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 12, &quot;tag&quot;: &quot;가을꽃&quot;, &quot;title&quot;: &quot;고양 가을꽃축제&quot;, &quot;where&quot;: &quot;일산 호수공원&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 8, &quot;tag&quot;: &quot;박람회&quot;, &quot;title&quot;: &quot;킨텍스 11월 주요 전시·박람회&quot;, &quot;where&quot;: &quot;킨텍스&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;신년행사&quot;, &quot;title&quot;: &quot;행주산성 신년 해맞이 &amp; 원마운트 겨울 시즌 운영&quot;, &quot;where&quot;: &quot;행주산성·원마운트&quot;, &quot;url&quot;: &quot;https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030&quot;}]">
     <div class="calhead">
       <h2>📅 고양시 2026년 12월 지역 이벤트 달력</h2>
       <p>점(●)이 표시된 날짜를 누르면 해당 날의 지역 일정과 출처가 아래에 표시됩니다.</p>
@@ -349,7 +374,7 @@
   <footer>
     <b>고양시 지역·SNS 브리핑</b> · 최근 7일 일자별 누적 · <a href="./index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
     <div class="sources-foot">
-      <b>고양시 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.yna.co.kr/view/AKR20261202168600060?section=local%2Fgyeonggi%2Findex" target="_blank" rel="noopener">연합뉴스 · 고양특례시</a> · <a href="https://www.ggetv.co.kr/news/articleView.html?idxno=549718" target="_blank" rel="noopener">경기eTV뉴스 · 고양시</a> · <a href="https://it.chosun.com/news/articleView.html?idxno=3000000002684" target="_blank" rel="noopener">IT조선 · FETV</a> · <a href="https://www.mygoyang.com/news/articleView.html?idxno=91485" target="_blank" rel="noopener">경기문화신문 · 고양신문</a> · <a href="https://www.gamechosun.co.kr/webzine/article/view.php?no=228550" target="_blank" rel="noopener">게임조선 · 네오위즈</a> · <a href="https://mwohaji.com/%EA%B3%A0%EC%96%91/" target="_blank" rel="noopener">뭐하지 고양</a> · <a href="https://mwohaji.com/blog/week-%EA%B3%A0%EC%96%91/" target="_blank" rel="noopener">행사 안내</a>
+      <b>고양시 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.yna.co.kr/view/AKR20261202168600060?section=local%2Fgyeonggi%2Findex" target="_blank" rel="noopener">연합뉴스 · 고양특례시</a> · <a href="https://www.ggetv.co.kr/news/articleView.html?idxno=549718" target="_blank" rel="noopener">경기eTV뉴스 · 고양시</a> · <a href="https://it.chosun.com/news/articleView.html?idxno=3000000002684" target="_blank" rel="noopener">IT조선 · FETV</a> · <a href="https://www.mygoyang.com/news/articleView.html?idxno=91485" target="_blank" rel="noopener">경기문화신문 · 고양신문</a> · <a href="https://www.gamechosun.co.kr/webzine/article/view.php?no=228550" target="_blank" rel="noopener">게임조선 · 네오위즈</a> · <a href="https://mwohaji.com/%EA%B3%A0%EC%96%91/" target="_blank" rel="noopener">뭐하지 고양</a> · <a href="https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030" target="_blank" rel="noopener">행사 안내</a>
     </div>
   </footer>
 </div>
@@ -512,7 +537,8 @@
     for (var d = 1; d <= 31; d++){
       var has = !!byDay[d];
       var cls = 'cal-cell' + (has ? ' has-ev' : '') + (d === 5 ? ' today' : '');
-      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '>' + d + (has ? '<i class="cal-dot"></i>' : '') + '</button>';
+      var tagHtml = has ? '<span class="cal-tag">' + (byDay[d][0].tag || '일정') + '</span>' : '';
+      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '><span>' + d + '</span>' + tagHtml + '</button>';
     }
     htmlStr += '</div>';
     grid.innerHTML = htmlStr;
@@ -534,6 +560,44 @@
     });
     var firstDay = byDay[5] ? 5 : (events[0] ? events[0].day : 5);
     showDay(firstDay);
+  });
+})();
+</script>
+<div class="toast-msg" id="toastMsg">링크가 복사되었습니다!</div>
+<script>
+(function(){
+  var toast = document.getElementById('toastMsg');
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('[data-share-btn]');
+    if (shareBtn){
+      var shareUrl = location.href.split('#')[0];
+      if (navigator.share){
+        navigator.share({ title: document.title, url: shareUrl }).catch(function(){});
+      } else if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareUrl).then(function(){ showToast('페이지 링크가 복사되었습니다!'); }).catch(function(){});
+      } else {
+        showToast(shareUrl);
+      }
+      return;
+    }
+    var jump = e.target.closest('[data-jump]');
+    if (jump){
+      e.preventDefault();
+      var cid = jump.getAttribute('data-jump');
+      var target = document.getElementById(cid);
+      if (target){
+        target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+        target.classList.remove('scroll-flash');
+        void target.offsetWidth;
+        target.classList.add('scroll-flash');
+      }
+    }
   });
 })();
 </script>

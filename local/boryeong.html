@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-2";
+  var CUR_VER = "20261205-3";
   try {
     var u = new URL(location.href);
     if (u.searchParams.get("_cb") === CUR_VER) return;
@@ -191,6 +191,27 @@
   .cal-cell.has-ev:hover{border-color:var(--accent)}
   .cal-cell.today{box-shadow:inset 0 0 0 1.5px var(--accent);color:#fff}
   .cal-cell.sel{background:var(--accent);color:#081018;border-color:#fff;font-weight:900}
+  .lede-box{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+  .lede-head{font-size:12.5px;font-weight:800;color:var(--accent);margin:0 0 8px}
+  .lede-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .lede-list li a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.45;padding:7px 9px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid transparent;transition:background .15s,border-color .15s}
+  .lede-list li a:hover{background:var(--soft);border-color:var(--border)}
+  .lede-list li.imp a{background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.38)}
+  .lede-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--accent);color:#081018;font-size:11px;font-weight:900}
+  .lede-list li.imp .lede-num{background:#f59e0b;color:#111827}
+  .lede-imp-tag{flex:0 0 auto;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:999px;background:#f59e0b;color:#111827}
+  .lede-txt{flex:1;min-width:0;font-weight:600}
+  .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
+  .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
+  .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
+  .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
+  .share-btn{display:inline-flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--border);background:var(--soft);color:var(--accent);font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .share-btn:hover{filter:brightness(1.1)}
+  .toast-msg{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;border:1px solid var(--accent);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:9999;opacity:0;pointer-events:none;transition:opacity .2s}
+  .toast-msg.show{opacity:1}
+  @keyframes flashRing{0%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+  .scroll-flash{animation:flashRing 1.4s ease-out}
   .cal-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
   .cal-cell.sel .cal-dot{background:#081018}
   .caldetail{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px;min-height:180px;display:flex;flex-direction:column;gap:10px}
@@ -229,6 +250,7 @@
       <h1 id="pageTitle">보령시 지역 · SNS 브리핑</h1>
     </div>
     <div class="brand-actions">
+      <button type="button" class="share-btn" data-share-btn aria-label="이 페이지 링크 공유">🔗 공유</button>
       <button class="viewbtn" type="button" id="viewToggle" aria-pressed="false" aria-label="목록형/카드형 보기 전환" title="카드형 ↔ 목록형 전환">
         <svg id="viewIconList" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
         <svg id="viewIconCard" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg>
@@ -245,7 +267,10 @@
     <section class="day" data-region="boryeong" data-day="0" data-date="2026-12-05">
       <header>
         <p class="date">2026년 12월 5일 토요일 · 보령시 지역 소식 0건 + SNS 이슈 0건</p>
-        <p class="lede"></p>
+        <div class="lede-box">
+          <p class="lede-head">📌 오늘 핵심 이슈 (0건 · 누르면 해당 위치로 이동)</p>
+          <ol class="lede-list"></ol>
+        </div>
       </header>
       <div class="filters" role="group" aria-label="카테고리 필터"><button class="chip" data-f="all" aria-pressed="true">전체<span class="n">0</span></button></div>
       <div class="bar">
@@ -268,7 +293,7 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
-  <section class="calblock" data-cal-region="boryeong" data-events="[{&quot;day&quot;: 4, &quot;title&quot;: &quot;보령시립합창단 제30회 정기연주회 &amp; 미술교류전&quot;, &quot;where&quot;: &quot;보령시&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;day&quot;: 7, &quot;title&quot;: &quot;보령시·읍면동 주간행사 시작(12.7~13)&quot;, &quot;where&quot;: &quot;보령시 각 읍면동&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectList.do&quot;}, {&quot;day&quot;: 24, &quot;title&quot;: &quot;대천겨울바다사랑축제 개막 &amp; 특별안전점검 종료&quot;, &quot;where&quot;: &quot;대천해수욕장 머드광장&quot;, &quot;url&quot;: &quot;https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EB%8C%80%EC%B2%9C%EA%B2%A8%EC%9A%B8%EB%B0%94%EB%8B%A4%EC%82%AC%EB%9E%91%EC%B6%95%EC%A0%9C&amp;fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f&quot;}, {&quot;day&quot;: 25, &quot;title&quot;: &quot;대천겨울바다사랑축제 키즈데이·야간조명&quot;, &quot;where&quot;: &quot;보령머드테마파크&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;day&quot;: 27, &quot;title&quot;: &quot;대천겨울바다사랑축제 폐막 (경관조명은 1/10까지)&quot;, &quot;where&quot;: &quot;대천해수욕장 일원&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}]">
+  <section class="calblock" data-cal-region="boryeong" data-events="[{&quot;day&quot;: 4, &quot;tag&quot;: &quot;합창·미술&quot;, &quot;title&quot;: &quot;보령시립합창단 제30회 정기연주회 &amp; 한·루마니아 미술교류전&quot;, &quot;where&quot;: &quot;보령문화예술회관&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;day&quot;: 5, &quot;tag&quot;: &quot;안전점검&quot;, &quot;title&quot;: &quot;겨울철 대비 특별 안전점검(107개소) &amp; 2027 섬비엔날레 홍보&quot;, &quot;where&quot;: &quot;보령시 전역&quot;, &quot;url&quot;: &quot;https://www.daejonilbo.com/news/articleView.html?idxno=2318241&quot;}, {&quot;day&quot;: 7, &quot;tag&quot;: &quot;주간행사&quot;, &quot;title&quot;: &quot;보령시·읍면동 주간행사 시작(12.7~13)&quot;, &quot;where&quot;: &quot;보령시 각 읍면동&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectList.do&quot;}, {&quot;day&quot;: 12, &quot;tag&quot;: &quot;실용교육&quot;, &quot;title&quot;: &quot;2027 새해농업인 실용교육 사전신청 접수&quot;, &quot;where&quot;: &quot;보령시농업기술센터&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;day&quot;: 14, &quot;tag&quot;: &quot;읍면동일정&quot;, &quot;title&quot;: &quot;대천1~4동·웅천읍 중순 주민자치·복지 일정&quot;, &quot;where&quot;: &quot;각 읍면동 행정복지센터&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectList.do&quot;}, {&quot;day&quot;: 19, &quot;tag&quot;: &quot;조명점검&quot;, &quot;title&quot;: &quot;대천해수욕장 머드광장 겨울 야간조명 사전 점등 준비&quot;, &quot;where&quot;: &quot;대천해수욕장&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;day&quot;: 24, &quot;tag&quot;: &quot;바다축제&quot;, &quot;title&quot;: &quot;대천겨울바다사랑축제 개막(무료) &amp; 특별안전점검 종료&quot;, &quot;where&quot;: &quot;대천해수욕장 머드광장&quot;, &quot;url&quot;: &quot;https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EB%8C%80%EC%B2%9C%EA%B2%A8%EC%9A%B8%EB%B0%94%EB%8B%A4%EC%82%AC%EB%9E%91%EC%B6%95%EC%A0%9C&amp;fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;키즈데이&quot;, &quot;title&quot;: &quot;대천겨울바다사랑축제 키즈데이·산타 슬라이드·야간조명&quot;, &quot;where&quot;: &quot;보령머드테마파크&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;day&quot;: 26, &quot;tag&quot;: &quot;불꽃쇼&quot;, &quot;title&quot;: &quot;대천겨울바다사랑축제 주말 로맨틱 불꽃쇼·족욕체험&quot;, &quot;where&quot;: &quot;대천해수욕장 일원&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;day&quot;: 27, &quot;tag&quot;: &quot;폐막·조명&quot;, &quot;title&quot;: &quot;대천겨울바다사랑축제 폐막 (경관조명은 1/10까지)&quot;, &quot;where&quot;: &quot;대천해수욕장 일원&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;무창포&quot;, &quot;title&quot;: &quot;무창포 신비의 바닷길 축제&quot;, &quot;where&quot;: &quot;무창포해수욕장&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 17, &quot;tag&quot;: &quot;성주산&quot;, &quot;title&quot;: &quot;보령 성주산 단풍·가을 산행 행사&quot;, &quot;where&quot;: &quot;성주산자연휴양림&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 20, &quot;tag&quot;: &quot;김축제&quot;, &quot;title&quot;: &quot;보령 대천김·수산물 직거래 장터&quot;, &quot;where&quot;: &quot;대천항 일원&quot;, &quot;url&quot;: &quot;https://www.brcn.go.kr/kor.do&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이·조명&quot;, &quot;title&quot;: &quot;대천해수욕장 신년 행사 &amp; 겨울바다 야간경관조명 (~1/10)&quot;, &quot;where&quot;: &quot;대천해수욕장 머드광장&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 10, &quot;tag&quot;: &quot;조명마감&quot;, &quot;title&quot;: &quot;대천해수욕장 겨울바다 야간경관조명 운영 종료&quot;, &quot;where&quot;: &quot;대천해수욕장&quot;, &quot;url&quot;: &quot;https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090&quot;}]">
     <div class="calhead">
       <h2>📅 보령시 2026년 12월 지역 이벤트 달력</h2>
       <p>점(●)이 표시된 날짜를 누르면 해당 날의 지역 일정과 출처가 아래에 표시됩니다.</p>
@@ -283,7 +308,7 @@
   <footer>
     <b>보령시 지역·SNS 브리핑</b> · 최근 7일 일자별 누적 · <a href="./index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
     <div class="sources-foot">
-      <b>보령시 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.brcn.go.kr/kor.do" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectList.do" target="_blank" rel="noopener">행사 안내</a> · <a href="https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EB%8C%80%EC%B2%9C%EA%B2%A8%EC%9A%B8%EB%B0%94%EB%8B%A4%EC%82%AC%EB%9E%91%EC%B6%95%EC%A0%9C&amp;fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090" target="_blank" rel="noopener">행사 안내</a>
+      <b>보령시 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.brcn.go.kr/kor.do" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.daejonilbo.com/news/articleView.html?idxno=2318241" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectList.do" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&amp;pSeq=12090" target="_blank" rel="noopener">행사 안내</a> · <a href="https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EB%8C%80%EC%B2%9C%EA%B2%A8%EC%9A%B8%EB%B0%94%EB%8B%A4%EC%82%AC%EB%9E%91%EC%B6%95%EC%A0%9C&amp;fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f" target="_blank" rel="noopener">행사 안내</a>
     </div>
   </footer>
 </div>
@@ -446,7 +471,8 @@
     for (var d = 1; d <= 31; d++){
       var has = !!byDay[d];
       var cls = 'cal-cell' + (has ? ' has-ev' : '') + (d === 5 ? ' today' : '');
-      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '>' + d + (has ? '<i class="cal-dot"></i>' : '') + '</button>';
+      var tagHtml = has ? '<span class="cal-tag">' + (byDay[d][0].tag || '일정') + '</span>' : '';
+      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '><span>' + d + '</span>' + tagHtml + '</button>';
     }
     htmlStr += '</div>';
     grid.innerHTML = htmlStr;
@@ -468,6 +494,44 @@
     });
     var firstDay = byDay[5] ? 5 : (events[0] ? events[0].day : 5);
     showDay(firstDay);
+  });
+})();
+</script>
+<div class="toast-msg" id="toastMsg">링크가 복사되었습니다!</div>
+<script>
+(function(){
+  var toast = document.getElementById('toastMsg');
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('[data-share-btn]');
+    if (shareBtn){
+      var shareUrl = location.href.split('#')[0];
+      if (navigator.share){
+        navigator.share({ title: document.title, url: shareUrl }).catch(function(){});
+      } else if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareUrl).then(function(){ showToast('페이지 링크가 복사되었습니다!'); }).catch(function(){});
+      } else {
+        showToast(shareUrl);
+      }
+      return;
+    }
+    var jump = e.target.closest('[data-jump]');
+    if (jump){
+      e.preventDefault();
+      var cid = jump.getAttribute('data-jump');
+      var target = document.getElementById(cid);
+      if (target){
+        target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+        target.classList.remove('scroll-flash');
+        void target.offsetWidth;
+        target.classList.add('scroll-flash');
+      }
+    }
   });
 })();
 </script>

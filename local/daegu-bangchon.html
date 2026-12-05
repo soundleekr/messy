@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-2";
+  var CUR_VER = "20261205-3";
   try {
     var u = new URL(location.href);
     if (u.searchParams.get("_cb") === CUR_VER) return;
@@ -191,6 +191,27 @@
   .cal-cell.has-ev:hover{border-color:var(--accent)}
   .cal-cell.today{box-shadow:inset 0 0 0 1.5px var(--accent);color:#fff}
   .cal-cell.sel{background:var(--accent);color:#081018;border-color:#fff;font-weight:900}
+  .lede-box{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+  .lede-head{font-size:12.5px;font-weight:800;color:var(--accent);margin:0 0 8px}
+  .lede-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+  .lede-list li a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.45;padding:7px 9px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid transparent;transition:background .15s,border-color .15s}
+  .lede-list li a:hover{background:var(--soft);border-color:var(--border)}
+  .lede-list li.imp a{background:rgba(245,158,11,.13);border-color:rgba(245,158,11,.38)}
+  .lede-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:var(--accent);color:#081018;font-size:11px;font-weight:900}
+  .lede-list li.imp .lede-num{background:#f59e0b;color:#111827}
+  .lede-imp-tag{flex:0 0 auto;font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:999px;background:#f59e0b;color:#111827}
+  .lede-txt{flex:1;min-width:0;font-weight:600}
+  .lede-list li.imp .lede-txt{color:#fde68a;font-weight:700}
+  .lede-go{flex:0 0 auto;font-size:11px;color:var(--muted)}
+  .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.cal-nav-btn{padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}.cal-nav-btn:hover{border-color:var(--accent);color:var(--accent)}.cal-nav-title{font-size:14px;font-weight:800;color:var(--ink)}.cal-cell{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px}
+  .cal-tag{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9.5px;font-weight:700;line-height:1.15;padding:1px 4px;border-radius:4px;background:var(--soft);color:var(--accent)}
+  .cal-cell.sel .cal-tag{background:rgba(8,16,24,.22);color:#081018}
+  .share-btn{display:inline-flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;border:1px solid var(--border);background:var(--soft);color:var(--accent);font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .share-btn:hover{filter:brightness(1.1)}
+  .toast-msg{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#111827;color:#fff;border:1px solid var(--accent);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;z-index:9999;opacity:0;pointer-events:none;transition:opacity .2s}
+  .toast-msg.show{opacity:1}
+  @keyframes flashRing{0%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+  .scroll-flash{animation:flashRing 1.4s ease-out}
   .cal-dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
   .cal-cell.sel .cal-dot{background:#081018}
   .caldetail{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:16px;min-height:180px;display:flex;flex-direction:column;gap:10px}
@@ -229,6 +250,7 @@
       <h1 id="pageTitle">대구 방촌 지역 · SNS 브리핑</h1>
     </div>
     <div class="brand-actions">
+      <button type="button" class="share-btn" data-share-btn aria-label="이 페이지 링크 공유">🔗 공유</button>
       <button class="viewbtn" type="button" id="viewToggle" aria-pressed="false" aria-label="목록형/카드형 보기 전환" title="카드형 ↔ 목록형 전환">
         <svg id="viewIconList" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
         <svg id="viewIconCard" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg>
@@ -245,7 +267,10 @@
     <section class="day" data-region="daegu-bangchon" data-day="0" data-date="2026-12-05">
       <header>
         <p class="date">2026년 12월 5일 토요일 · 대구 방촌 지역 소식 0건 + SNS 이슈 0건</p>
-        <p class="lede"></p>
+        <div class="lede-box">
+          <p class="lede-head">📌 오늘 핵심 이슈 (0건 · 누르면 해당 위치로 이동)</p>
+          <ol class="lede-list"></ol>
+        </div>
       </header>
       <div class="filters" role="group" aria-label="카테고리 필터"><button class="chip" data-f="all" aria-pressed="true">전체<span class="n">0</span></button></div>
       <div class="bar">
@@ -268,7 +293,7 @@
         <div class="dots dots-sns" aria-hidden="true"></div>
       </section>
     </section>
-  <section class="calblock" data-cal-region="daegu-bangchon" data-events="[{&quot;day&quot;: 6, &quot;title&quot;: &quot;김성조 유작전 마감 &amp; 안심도서관 마그넷 테라리움&quot;, &quot;where&quot;: &quot;아양갤러리 · 안심도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 9, &quot;title&quot;: &quot;수의사 설채현 브런치 콘서트(11시) &amp; 글라스아트&quot;, &quot;where&quot;: &quot;아양홀 · 안심도서관&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 12, &quot;title&quot;: &quot;파리나무십자가 소년합창단 특별초청공연(17시)&quot;, &quot;where&quot;: &quot;아양아트센터 아양홀&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 13, &quot;title&quot;: &quot;신천도서관 김태일 작가와의 만남&quot;, &quot;where&quot;: &quot;신천도서관 4층 강좌실&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 23, &quot;title&quot;: &quot;신암2동 작은도서관 크리스마스 가습기 만들기&quot;, &quot;where&quot;: &quot;신암2동 작은도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}]">
+  <section class="calblock" data-cal-region="daegu-bangchon" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;양그림전&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉(12/3~1/10) &amp; 김성조 유작전&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;테라리움&quot;, &quot;title&quot;: &quot;김성조 유작전 마감 &amp; 안심도서관 마그넷 테라리움&quot;, &quot;where&quot;: &quot;아양갤러리 · 안심도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 9, &quot;tag&quot;: &quot;브런치콘&quot;, &quot;title&quot;: &quot;수의사 설채현 브런치 콘서트(11시) &amp; 글라스아트&quot;, &quot;where&quot;: &quot;아양홀 · 안심도서관&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 12, &quot;tag&quot;: &quot;소년합창&quot;, &quot;title&quot;: &quot;파리나무십자가 소년합창단 특별초청공연(17시)&quot;, &quot;where&quot;: &quot;아양아트센터 아양홀&quot;, &quot;url&quot;: &quot;https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3&quot;}, {&quot;day&quot;: 13, &quot;tag&quot;: &quot;작가만남&quot;, &quot;title&quot;: &quot;신천도서관 김태일 작가와의 만남&quot;, &quot;where&quot;: &quot;신천도서관 4층 강좌실&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;수변산책&quot;, &quot;title&quot;: &quot;방촌천 하류·금호강 정비 구간 주말 산책 추천&quot;, &quot;where&quot;: &quot;방촌천 하류~불로동&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261130051800053?section=local%2Fall&quot;}, {&quot;day&quot;: 23, &quot;tag&quot;: &quot;가습기체험&quot;, &quot;title&quot;: &quot;신암2동 작은도서관 크리스마스 가습기 만들기&quot;, &quot;where&quot;: &quot;신암2동 작은도서관&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;팔공산&quot;, &quot;title&quot;: &quot;대구 동구 팔공산·금호강 가을 문화행사&quot;, &quot;where&quot;: &quot;팔공산·아양아트센터&quot;, &quot;url&quot;: &quot;https://www.dong.daegu.kr/portal/board/post/list.do?bcIdx=514&amp;idx=196510&amp;mid=0201040900&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 18, &quot;tag&quot;: &quot;동구축제&quot;, &quot;title&quot;: &quot;아양아트센터 가을 음악회·동구 주민축제&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/area/27140&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 30, &quot;tag&quot;: &quot;방촌천정비&quot;, &quot;title&quot;: &quot;방촌천 하류·금호강 수변공간 정비 발표&quot;, &quot;where&quot;: &quot;방촌천 하류&quot;, &quot;url&quot;: &quot;https://www.yna.co.kr/view/AKR20261130051800053?section=local%2Fall&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;양그림전&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉 신년 관람 (~1/10)&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/6531&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 10, &quot;tag&quot;: &quot;전시마감&quot;, &quot;title&quot;: &quot;아양갤러리 〈2027 정미년 양 그림 展〉 마감&quot;, &quot;where&quot;: &quot;아양아트센터&quot;, &quot;url&quot;: &quot;https://daeguzine.com/6531&quot;}]">
     <div class="calhead">
       <h2>📅 대구 방촌 2026년 12월 지역 이벤트 달력</h2>
       <p>점(●)이 표시된 날짜를 누르면 해당 날의 지역 일정과 출처가 아래에 표시됩니다.</p>
@@ -283,7 +308,7 @@
   <footer>
     <b>대구 방촌 지역·SNS 브리핑</b> · 최근 7일 일자별 누적 · <a href="./index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
     <div class="sources-foot">
-      <b>대구 방촌 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://daeguzine.com/area/27140" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3" target="_blank" rel="noopener">행사 안내</a>
+      <b>대구 방촌 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3" target="_blank" rel="noopener">행사 안내</a> · <a href="https://daeguzine.com/area/27140" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.yna.co.kr/view/AKR20261130051800053?section=local%2Fall" target="_blank" rel="noopener">행사 안내</a> · <a href="https://www.dong.daegu.kr/portal/board/post/list.do?bcIdx=514&amp;idx=196510&amp;mid=0201040900" target="_blank" rel="noopener">행사 안내</a> · <a href="https://daeguzine.com/6531" target="_blank" rel="noopener">행사 안내</a>
     </div>
   </footer>
 </div>
@@ -446,7 +471,8 @@
     for (var d = 1; d <= 31; d++){
       var has = !!byDay[d];
       var cls = 'cal-cell' + (has ? ' has-ev' : '') + (d === 5 ? ' today' : '');
-      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '>' + d + (has ? '<i class="cal-dot"></i>' : '') + '</button>';
+      var tagHtml = has ? '<span class="cal-tag">' + (byDay[d][0].tag || '일정') + '</span>' : '';
+      htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '><span>' + d + '</span>' + tagHtml + '</button>';
     }
     htmlStr += '</div>';
     grid.innerHTML = htmlStr;
@@ -468,6 +494,44 @@
     });
     var firstDay = byDay[5] ? 5 : (events[0] ? events[0].day : 5);
     showDay(firstDay);
+  });
+})();
+</script>
+<div class="toast-msg" id="toastMsg">링크가 복사되었습니다!</div>
+<script>
+(function(){
+  var toast = document.getElementById('toastMsg');
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('[data-share-btn]');
+    if (shareBtn){
+      var shareUrl = location.href.split('#')[0];
+      if (navigator.share){
+        navigator.share({ title: document.title, url: shareUrl }).catch(function(){});
+      } else if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareUrl).then(function(){ showToast('페이지 링크가 복사되었습니다!'); }).catch(function(){});
+      } else {
+        showToast(shareUrl);
+      }
+      return;
+    }
+    var jump = e.target.closest('[data-jump]');
+    if (jump){
+      e.preventDefault();
+      var cid = jump.getAttribute('data-jump');
+      var target = document.getElementById(cid);
+      if (target){
+        target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+        target.classList.remove('scroll-flash');
+        void target.offsetWidth;
+        target.classList.add('scroll-flash');
+      }
+    }
   });
 })();
 </script>
