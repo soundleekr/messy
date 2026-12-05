@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-4";
+  var CUR_VER = "20261205-5";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -75,8 +75,12 @@
     border-color:#fff;color:#081018;box-shadow:0 6px 20px var(--rg);
   }
 
-  .brand{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 2px}
-  .brand-actions{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  html,body{max-width:100%;overflow-x:clip}
+  .brand{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0 2px}
+  .brand-text{flex:1 1 190px;min-width:0}
+  .brand-actions{display:flex;align-items:center;gap:6px;flex:0 0 auto;margin-left:auto;white-space:nowrap}
+  .brand-actions button{height:36px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:5px;line-height:1;white-space:nowrap;box-sizing:border-box}
+  .brand-actions button svg{width:14px;height:14px;flex:0 0 auto;display:block}
   .viewbtn{display:inline-flex;align-items:center;gap:6px;cursor:pointer;
     border:1px solid var(--line);background:rgba(255,255,255,.04);color:#dce7f5;
     font-family:inherit;font-size:12.5px;font-weight:800;padding:9px 13px;border-radius:999px;transition:.18s}
