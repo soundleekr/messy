@@ -2,6 +2,26 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<script>
+(function(){
+  var CUR_VER = "20261205-1";
+  try {
+    var u = new URL(location.href);
+    if (u.searchParams.get("_cb") === CUR_VER) return;
+    fetch("version.json?t=" + Date.now(), {cache: "no-store"})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (d && d.version && d.version !== CUR_VER) {
+          u.searchParams.set("_cb", d.version);
+          location.replace(u.toString());
+        }
+      }).catch(function(){});
+  } catch(e) {}
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
