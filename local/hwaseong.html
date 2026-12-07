@@ -7,7 +7,7 @@
 <meta http-equiv="Expires" content="0">
 <script>
 (function(){
-  var CUR_VER = "20261205-9";
+  var CUR_VER = "20261207-1";
   try {
     var u = new URL(location.href);
     fetch("version.json?t=" + Date.now(), {cache: "no-store"})
@@ -29,7 +29,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>화성시 지역·SNS 브리핑 · 2026년 12월 5일 토요일</title>
+<title>화성시 지역·SNS 브리핑 · 2026년 12월 7일 월요일</title>
 <style>
   :root{
     --bg:#0c1017; --card:#161f2c; --card2:#1b2634; --line:#293547;
@@ -101,6 +101,8 @@
     border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);border-left:4px solid var(--accent);
     border-radius:12px;padding:14px 16px}
   .lede b{color:#fff}
+  .lede .wx-attr{display:inline-block;margin-top:6px;font-size:11px;color:var(--muted)}
+  .lede .wx-attr a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 
   .filters{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
   .filters::-webkit-scrollbar{display:none}
@@ -283,15 +285,15 @@
 <body>
 <nav class="datebar" aria-label="날짜별 브리핑">
   <div class="datebar-in">
-    <span class="datebar-label">최근 7일</span>
-    <div class="dateTabs" role="tablist"><button class="dateTab" role="tab" data-day="0" data-date="2026-12-05" aria-selected="true" tabindex="0">12/5(토)<em>오늘</em></button></div>
+    <span class="datebar-label">최근 2일</span>
+    <div class="dateTabs" role="tablist"><button class="dateTab" role="tab" data-day="0" data-date="2026-12-07" aria-selected="true" tabindex="0">12/7(월)<em>오늘</em></button><button class="dateTab" role="tab" data-day="1" data-date="2026-12-05" aria-selected="false" tabindex="-1">12/5(토)</button></div>
   </div>
 </nav>
 
 <div class="wrap">
   <div class="brand">
     <div class="brand-text">
-      <div class="kicker">Local &amp; SNS Briefing · v20261205</div>
+      <div class="kicker">Local &amp; SNS Briefing · v20261207</div>
       <h1 id="pageTitle">화성시 지역 · SNS 브리핑</h1>
     </div>
     <div class="brand-actions">
@@ -309,9 +311,116 @@
 
   <div class="regionWrap" data-region="hwaseong">
   
-    <section class="day" data-region="hwaseong" data-day="0" data-date="2026-12-05">
+    <section class="day" data-region="hwaseong" data-day="0" data-date="2026-12-07">
+      <header>
+        <p class="date">2026년 12월 7일 월요일 · 화성시 지역 소식 5건 + SNS 이슈 2건</p>
+        <p class="lede">오늘 화성은 10~13℃, 오후 17시 강수확률 90%로 비가 강해집니다. 12월 첫째 월요일이라 <b>동탄 1·3째 월요일 휴관 도서관(동탄중앙이음터·목동이음터·서연이음터)은 쉬고, 2·4째 월요일에 쉬는 화성동탄중앙·왕배푸른숲·다원이음터는 정상 운영</b>합니다. <b>제부도 바닷길은 14:45까지 이어지고 16:51부터 다시 열립니다</b>(시 공식). 내일(12/8)은 동탄센트럴파크 17시·동탄호수공원 19시 트리 점등이 예정돼 있습니다.<br><span class="wx-attr">날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a></span></p>
+        <div class="lede-box">
+          <p class="lede-head">📌 오늘 핵심 이슈 (5건 · 누르면 해당 위치로 이동)</p>
+          <ol class="lede-list"><li class="imp"><a href="#item-2026-12-07-hwaseong-1" data-jump="item-2026-12-07-hwaseong-1"><span class="lede-num">1</span><span class="lede-imp-tag">중요</span><span class="lede-txt">동탄호수공원~강남역 직통 광역버스 신설 확정…2027년 하반기 개통</span><span class="lede-go">이동 ↓</span></a></li><li class="imp"><a href="#item-2026-12-07-hwaseong-2" data-jump="item-2026-12-07-hwaseong-2"><span class="lede-num">2</span><span class="lede-imp-tag">중요</span><span class="lede-txt">오늘 제부도 바닷길 14:45까지·16:51부터 통행 가능</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-07-hwaseong-3" data-jump="item-2026-12-07-hwaseong-3"><span class="lede-num">3</span><span class="lede-txt">내일(12/8) 동탄 트리 점등…센트럴파크 17시·호수공원 19시</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-07-hwaseong-4" data-jump="item-2026-12-07-hwaseong-4"><span class="lede-num">4</span><span class="lede-txt">화성시외국인복지센터 사업보고회…외국인주민 8만3,657명(8.1%)</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-07-hwaseong-5" data-jump="item-2026-12-07-hwaseong-5"><span class="lede-num">5</span><span class="lede-txt">월요일 도서관 휴관 갈림…동탄 6곳 중 3곳은 오늘 정상 운영</span><span class="lede-go">이동 ↓</span></a></li></ol>
+        </div>
+      </header>
+      <div class="filters" role="group" aria-label="카테고리 필터"><button class="chip" data-f="all" aria-pressed="true">전체<span class="n">5</span></button><button class="chip" data-f="culture" aria-pressed="false">#행사·문화<span class="n">1</span></button><button class="chip" data-f="life" aria-pressed="false">#생활·행정<span class="n">3</span></button><button class="chip" data-f="safety" aria-pressed="false">#도로·안전<span class="n">1</span></button></div>
+      <div class="bar">
+        <div class="count">5건 · 좌우로 밀어 보세요</div>
+        <div class="nav"><button data-prev aria-label="이전 카드">←</button><button data-next aria-label="다음 카드">→</button></div>
+      </div>
+      <div class="track news" aria-label="지역 소식 카드">
+      <article class="card" id="item-2026-12-07-hwaseong-1" data-cat="life">
+        <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23eab308%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23eab308%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%9A%8C%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20%23%EC%83%9D%ED%99%9C%C2%B7%ED%96%89%EC%A0%95%3C/text%3E%3C/svg%3E" alt="동탄호수공원~강남역 직통 광역버스 신설 확정…2027년 하반기 개통" loading="lazy"></div>
+        <div class="body">
+          <div class="badges"><span class="badge b-life">#생활·행정</span></div>
+          <h3>동탄호수공원~강남역 직통 광역버스 신설 확정…2027년 하반기 개통</h3>
+          <div class="meta"><span class="src">화성특례시 브리핑</span><span>·</span><span>12/07 시 홈페이지</span></div>
+          <div class="sum"><p>화성특례시가 국토교통부 대도시권광역교통위원회 심의를 거쳐 동탄호수공원에서 강남역으로 직통하는 광역버스 신설을 확정했습니다.</p><p>시는 2027년 하반기 개통을 목표로 운송사업자 선정 등 후속 절차를 준비한다고 밝혔습니다.</p></div>
+          <a class="link" href="https://www.hscity.go.kr/www/index.do" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="item-2026-12-07-hwaseong-2" data-cat="safety">
+        <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23eab308%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23eab308%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%8C%8A%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20%23%EB%8F%84%EB%A1%9C%C2%B7%EC%95%88%EC%A0%84%3C/text%3E%3C/svg%3E" alt="오늘 제부도 바닷길 14:45까지·16:51부터 통행 가능" loading="lazy"></div>
+        <div class="body">
+          <div class="badges"><span class="badge b-safety">#도로·안전</span></div>
+          <h3>오늘 제부도 바닷길 14:45까지·16:51부터 통행 가능</h3>
+          <div class="meta"><span class="src">화성특례시 공식</span><span>·</span><span>12/07(월)</span></div>
+          <div class="sum"><p>화성시 홈페이지 바닷길 통행 안내에 따르면 7일 제부도 바닷길은 계속~14:45, 16:51~계속 통행할 수 있습니다.</p><p>비가 내리고 바람이 강해 해안도로·갯벌 진입 시에는 통행 시간과 현장 안내를 다시 확인하는 편이 안전합니다.</p></div>
+          <a class="link" href="https://www.hscity.go.kr/www/jebudo/BD_selectPassingTime.do" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="item-2026-12-07-hwaseong-3" data-cat="culture">
+        <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23eab308%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23eab308%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%E2%9C%A8%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20%23%ED%96%89%EC%82%AC%C2%B7%EB%AC%B8%ED%99%94%3C/text%3E%3C/svg%3E" alt="내일(12/8) 동탄 트리 점등…센트럴파크 17시·호수공원 19시" loading="lazy"></div>
+        <div class="body">
+          <div class="badges"><span class="badge b-culture">#행사·문화</span></div>
+          <h3>내일(12/8) 동탄 트리 점등…센트럴파크 17시·호수공원 19시</h3>
+          <div class="meta"><span class="src">경기진 · 화성특례시</span><span>·</span><span>12/08(화)</span></div>
+          <div class="sum"><p>병점광장(11/27)·향남2지구(12/4)에 이어 12월 8일 동탄센트럴파크(17시)와 동탄호수공원(19시)에서 크리스마스트리 점등이 열립니다.</p><p>별도 신청 없이 누구나 참석할 수 있으며, 효행구 봉담호수공원 빛 조형물은 12월 중순 설치 예정입니다.</p></div>
+          <a class="link" href="https://ggzine.com/17855" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="item-2026-12-07-hwaseong-4" data-cat="life">
+        <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23eab308%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23eab308%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%8C%8F%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20%23%EC%83%9D%ED%99%9C%C2%B7%ED%96%89%EC%A0%95%3C/text%3E%3C/svg%3E" alt="화성시외국인복지센터 사업보고회…외국인주민 8만3,657명(8.1%)" loading="lazy"></div>
+        <div class="body">
+          <div class="badges"><span class="badge b-life">#생활·행정</span></div>
+          <h3>화성시외국인복지센터 사업보고회…외국인주민 8만3,657명(8.1%)</h3>
+          <div class="meta"><span class="src">세계로컬타임즈 · 화성시</span><span>·</span><span>12/07 보도</span></div>
+          <div class="sum"><p>화성시는 6일 화성시외국인복지센터에서 내·외국인 주민 200여 명이 참석한 가운데 2026년 사업보고회를 열었습니다.</p><p>화성의 외국인주민은 8만3,657명으로 전체 인구의 8.1%, 전국 기초단체 가운데 안산에 이어 두 번째 규모입니다.</p></div>
+          <a class="link" href="https://www.segyelocalnews.com/article/1065568535294616" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="item-2026-12-07-hwaseong-5" data-cat="life">
+        <div class="thumb"><img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23eab308%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23eab308%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%93%9A%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20%23%EC%83%9D%ED%99%9C%C2%B7%ED%96%89%EC%A0%95%3C/text%3E%3C/svg%3E" alt="월요일 도서관 휴관 갈림…동탄 6곳 중 3곳은 오늘 정상 운영" loading="lazy"></div>
+        <div class="body">
+          <div class="badges"><span class="badge b-life">#생활·행정</span></div>
+          <h3>월요일 도서관 휴관 갈림…동탄 6곳 중 3곳은 오늘 정상 운영</h3>
+          <div class="meta"><span class="src">동탄닷컴 · 화성시립도서관</span><span>·</span><span>12/07(월)</span></div>
+          <div class="sum"><p>12월 첫째 월요일인 오늘은 동탄중앙이음터·목동이음터·서연이음터도서관이 휴관하고, 화성동탄중앙·왕배푸른숲·다원이음터도서관은 09:00~22:00 운영합니다.</p><p>동탄중앙도서관 장난감도서관은 일·월요일 휴관이라 오늘은 이용할 수 없습니다.</p></div>
+          <a class="link" href="https://dongtan.com/guide/library-hours" target="_blank" rel="noopener">출처 보기 <span>↗</span></a>
+        </div>
+      </article></div>
+      <div class="dots dots-news" aria-hidden="true"></div>
+
+      <section class="snsblock">
+        <div class="snshead">
+          <h2>화성시 SNS · 커뮤니티 소식 <span>인스타·스레드·채널</span></h2>
+          <p>지역 공식 SNS, 인스타그램, 커뮤니티에서 주목받는 로컬 소식입니다.</p>
+        </div>
+        <div class="snsbar">
+          <div class="count">2건 · 좌우로 밀어 보세요</div>
+          <div class="nav"><button data-sns-prev aria-label="이전 SNS 카드">←</button><button data-sns-next aria-label="다음 SNS 카드">→</button></div>
+        </div>
+        <div class="track sns" aria-label="SNS 지역 소식">
+      <article class="sns-card">
+        <div class="thumb">
+          <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23ffa25f%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23ffa25f%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%F0%9F%8F%86%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20SNS%3C/text%3E%3C/svg%3E" alt="「2026 올해의 SNS」 4관왕…‘화성바통’ 공공 AI 대상" loading="lazy">
+          <div class="rank"><b>1</b><span>위</span></div>
+        </div>
+        <div class="body">
+          <div class="pfs"><span class="pf pf-comm">화성특례시</span></div>
+          <h3>「2026 올해의 SNS」 4관왕…‘화성바통’ 공공 AI 대상</h3>
+          <div class="metrics"><div><i>수상</i><span>2026 올해의 SNS 4개 부문 수상</span></div><div><i>AI</i><span>화성바통, 2026 공공 AI 대전환 챌린지 대상(국무총리상)</span></div></div>
+          <div class="meta"><span class="src">화성특례시 브리핑</span></div>
+          <a class="link" href="https://www.hscity.go.kr/www/index.do" target="_blank" rel="noopener">자세히 보기 <span>↗</span></a>
+        </div>
+      </article>
+      <article class="sns-card">
+        <div class="thumb">
+          <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20400%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23141e2e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%23ffa25f%22%20stop-opacity%3D%220.32%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.45%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22640%22%20height%3D%22400%22%20fill%3D%22url%28%23g%29%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%2280%22%20r%3D%22140%22%20fill%3D%22%23ffa25f%22%20fill-opacity%3D%220.18%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22340%22%20r%3D%22120%22%20fill%3D%22%23f59e0b%22%20fill-opacity%3D%220.16%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2248%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-size%3D%22112%22%3E%E2%98%95%3C/text%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2280%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22Apple%20SD%20Gothic%20Neo%2C%20Malgun%20Gothic%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23e6f0ff%22%20fill-opacity%3D%220.82%22%3E%ED%99%94%EC%84%B1%EC%8B%9C%20%C2%B7%20SNS%3C/text%3E%3C/svg%3E" alt="비 오는 월요일, 동탄 실내 코스" loading="lazy">
+          <div class="rank"><b>2</b><span>위</span></div>
+        </div>
+        <div class="body">
+          <div class="pfs"><span class="pf pf-comm">화성시 블로그</span></div>
+          <h3>비 오는 월요일, 동탄 실내 코스</h3>
+          <div class="metrics"><div><i>실내</i><span>라크몽·롯데백화점 동탄점 등 실내 동선 추천</span></div><div><i>확인</i><span>동탄호수공원 루나쇼는 시즌 종료, 12/8 트리 점등부터 야간 볼거리</span></div></div>
+          <div class="meta"><span class="src">화성시 공식 블로그</span></div>
+          <a class="link" href="https://blog.naver.com/hsview" target="_blank" rel="noopener">자세히 보기 <span>↗</span></a>
+        </div>
+      </article></div>
+        <div class="dots dots-sns" aria-hidden="true"></div>
+      </section>
+    </section>
+    <section class="day" data-region="hwaseong" data-day="1" data-date="2026-12-05" hidden>
       <header>
         <p class="date">2026년 12월 5일 토요일 · 화성시 지역 소식 4건 + SNS 이슈 2건</p>
+        <p class="lede"><b>화성·동탄·병점 주말 흐름</b> — 12월 4일 발표된 <b>제5차 국가철도망 계획안에 화성 철도사업 9개 대거 반영</b>이 가장 큰 지역 뉴스입니다. 12월 10일 코레일 철도노조 파업 예고(1호선·동탄역·서해선)도 미리 챙겨야 하며, 12월 8일엔 동탄센트럴파크·동탄호수공원 트리 점등식이 열립니다.</p>
         <div class="lede-box">
           <p class="lede-head">📌 오늘 핵심 이슈 (4건 · 누르면 해당 위치로 이동)</p>
           <ol class="lede-list"><li class="imp"><a href="#item-2026-12-05-hwaseong-1" data-jump="item-2026-12-05-hwaseong-1"><span class="lede-num">1</span><span class="lede-imp-tag">중요</span><span class="lede-txt">제5차 국가철도망 계획안에 화성시 철도사업 9개 반영(경기남부광역철도·GTX-F 등)</span><span class="lede-go">이동 ↓</span></a></li><li class="imp"><a href="#item-2026-12-05-hwaseong-2" data-jump="item-2026-12-05-hwaseong-2"><span class="lede-num">2</span><span class="lede-imp-tag">중요</span><span class="lede-txt">12월 10일 철도노조 파업 예고(1호선·동탄역 KTX·GTX-A·서해선 주의)</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-05-hwaseong-3" data-jump="item-2026-12-05-hwaseong-3"><span class="lede-num">3</span><span class="lede-txt">화성특례시 구청별 크리스마스트리 순차 점등(12/8 동탄 2곳)</span><span class="lede-go">이동 ↓</span></a></li><li class=""><a href="#item-2026-12-05-hwaseong-4" data-jump="item-2026-12-05-hwaseong-4"><span class="lede-num">4</span><span class="lede-txt">오늘(12/5) 15시 누림아트홀 무료 공연 &amp; 동탄·화성 12월 공연</span><span class="lede-go">이동 ↓</span></a></li></ol>
@@ -412,7 +521,7 @@
     </div>
     <div class="spots-grid"><div class="spot-card top1"><div class="spot-top"><span class="spot-rank">1</span><span class="spot-tag">야경·1위</span><span class="spot-area">화성 동탄2신도시</span></div><h3 class="spot-name">동탄호수공원 루나쇼</h3><p class="spot-why">밤마다 펼쳐지는 수변 분수·조명 쇼와 호수 주변 카페가 인기</p><a class="spot-map" href="https://map.naver.com/p/search/%EB%8F%99%ED%83%84%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">2</span><span class="spot-tag">숨은바다</span><span class="spot-area">화성 서신면</span></div><h3 class="spot-name">제부도 모세의 기적 &amp; 해상케이블카</h3><p class="spot-why">물때 맞춰 건너는 바닷길과 서해랑 케이블카 겨울 바다 조망</p><a class="spot-map" href="https://map.naver.com/p/search/%EC%A0%9C%EB%B6%80%EB%8F%84%20%ED%95%B4%EC%83%81%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">3</span><span class="spot-tag">실내·체험</span><span class="spot-area">화성 봉담읍</span></div><h3 class="spot-name">화성시 어린이문화센터</h3><p class="spot-why">추운 날씨에 아이와 실내 체험·놀이 즐기기 좋은 가성비 명소</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%EC%8B%9C%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">4</span><span class="spot-tag">역사·산책</span><span class="spot-area">화성 안녕동</span></div><h3 class="spot-name">융건릉 소나무 숲길</h3><p class="spot-why">사계절 내내 걷기 좋은 정조 대왕의 왕릉 숲길</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%20%EC%9C%B5%EA%B1%B4%EB%A6%89" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div><div class="spot-card"><div class="spot-top"><span class="spot-rank">5</span><span class="spot-tag">야경·항구</span><span class="spot-area">화성 서신면</span></div><h3 class="spot-name">궁평항 낙조길 &amp; 수산물직판장</h3><p class="spot-why">겨울 제철 해산물 식사와 서해 일몰 산책을 동시에 해결</p><a class="spot-map" href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%20%EA%B6%81%ED%8F%89%ED%95%AD" target="_blank" rel="noopener">📍 지도 보기 ↗</a></div></div>
   </section>
-  <section class="calblock" data-cal-region="hwaseong" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;겨울빛&quot;, &quot;title&quot;: &quot;동탄 호수공원 겨울빛 루나쇼 야간 산책&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;체험&quot;, &quot;title&quot;: &quot;화성시립도서관 주말 어린이 독서·공예 체험&quot;, &quot;where&quot;: &quot;화성시립도서관&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;철도파업&quot;, &quot;title&quot;: &quot;철도노조 파업 예고 (1호선·서해선 이용 시 유의)&quot;, &quot;where&quot;: &quot;병점역·향남 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 14, &quot;tag&quot;: &quot;철도망&quot;, &quot;title&quot;: &quot;화성시 제5차 국가철도망 9개 노선 추진 설명&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;겨울축제&quot;, &quot;title&quot;: &quot;동탄·봉담 연말 문화공연 및 야간 트리 점등&quot;, &quot;where&quot;: &quot;동탄·봉담&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;루나쇼&quot;, &quot;title&quot;: &quot;동탄호수공원 성탄절 특별 야간 경관 운영&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 20, &quot;tag&quot;: &quot;정조효&quot;, &quot;title&quot;: &quot;정조 효 문화제 (가을 대표 행사)&quot;, &quot;where&quot;: &quot;화성 융건릉 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;가을축제&quot;, &quot;title&quot;: &quot;동탄호수공원 가을 음악회&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 14, &quot;tag&quot;: &quot;시정설명&quot;, &quot;title&quot;: &quot;화성시 생활교통·철도망 추진 현황 공개&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이&quot;, &quot;title&quot;: &quot;화성 궁평항·제부도 신년 해맞이 &amp; 루나쇼 운영&quot;, &quot;where&quot;: &quot;궁평항·동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}]">
+  <section class="calblock" data-cal-region="hwaseong" data-events="[{&quot;day&quot;: 5, &quot;tag&quot;: &quot;겨울빛&quot;, &quot;title&quot;: &quot;동탄 호수공원 겨울빛 루나쇼 야간 산책&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 6, &quot;tag&quot;: &quot;체험&quot;, &quot;title&quot;: &quot;화성시립도서관 주말 어린이 독서·공예 체험&quot;, &quot;where&quot;: &quot;화성시립도서관&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 10, &quot;tag&quot;: &quot;철도파업&quot;, &quot;title&quot;: &quot;철도노조 파업 예고 (1호선·서해선 이용 시 유의)&quot;, &quot;where&quot;: &quot;병점역·향남 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 14, &quot;tag&quot;: &quot;철도망&quot;, &quot;title&quot;: &quot;화성시 제5차 국가철도망 9개 노선 추진 설명&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 20, &quot;tag&quot;: &quot;겨울축제&quot;, &quot;title&quot;: &quot;동탄·봉담 연말 문화공연 및 야간 트리 점등&quot;, &quot;where&quot;: &quot;동탄·봉담&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 25, &quot;tag&quot;: &quot;루나쇼&quot;, &quot;title&quot;: &quot;동탄호수공원 성탄절 특별 야간 경관 운영&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-09&quot;, &quot;day&quot;: 20, &quot;tag&quot;: &quot;정조효&quot;, &quot;title&quot;: &quot;정조 효 문화제 (가을 대표 행사)&quot;, &quot;where&quot;: &quot;화성 융건릉 일원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-10&quot;, &quot;day&quot;: 19, &quot;tag&quot;: &quot;가을축제&quot;, &quot;title&quot;: &quot;동탄호수공원 가을 음악회&quot;, &quot;where&quot;: &quot;동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2026-11&quot;, &quot;day&quot;: 14, &quot;tag&quot;: &quot;시정설명&quot;, &quot;title&quot;: &quot;화성시 생활교통·철도망 추진 현황 공개&quot;, &quot;where&quot;: &quot;화성시청&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;ym&quot;: &quot;2027-01&quot;, &quot;day&quot;: 1, &quot;tag&quot;: &quot;해맞이&quot;, &quot;title&quot;: &quot;화성 궁평항·제부도 신년 해맞이 &amp; 루나쇼 운영&quot;, &quot;where&quot;: &quot;궁평항·동탄호수공원&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}, {&quot;day&quot;: 7, &quot;tag&quot;: &quot;제부도바닷길&quot;, &quot;title&quot;: &quot;제부도 바닷길 통행 (계속~14:45 / 16:51~계속)&quot;, &quot;where&quot;: &quot;화성 제부도&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/jebudo/BD_selectPassingTime.do&quot;}, {&quot;day&quot;: 8, &quot;tag&quot;: &quot;트리점등&quot;, &quot;title&quot;: &quot;동탄센트럴파크 17시·동탄호수공원 19시 트리 점등&quot;, &quot;where&quot;: &quot;화성 동탄&quot;, &quot;url&quot;: &quot;https://ggzine.com/17855&quot;}, {&quot;day&quot;: 27, &quot;tag&quot;: &quot;도로명&quot;, &quot;title&quot;: &quot;봉담~송산고속도로 ‘화성IC’ → ‘화성남양IC’ 명칭 변경&quot;, &quot;where&quot;: &quot;화성시&quot;, &quot;url&quot;: &quot;https://www.hscity.go.kr/www/index.do&quot;}]">
     <div class="calhead">
       <h2>📅 화성시 2026년 12월 지역 이벤트 달력</h2>
       <p>점(●)이 표시된 날짜를 누르면 해당 날의 지역 일정과 출처가 아래에 표시됩니다.</p>
@@ -425,9 +534,9 @@
 </div>
 
   <footer>
-    <b>화성시 지역·SNS 브리핑</b> · 최근 7일 일자별 누적 · <a href="./index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
+    <b>화성시 지역·SNS 브리핑</b> · 최근 2일 일자별 누적 · <a href="./index.html" style="color:var(--accent);text-decoration:none;font-weight:700">전체 7개 지역 메인 보기 ↗</a>
     <div class="sources-foot">
-      <b>화성시 자료 검색 출처 (2026-12-05 기준)</b> · <a href="https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&amp;q_bbscttSn=20261204160622365" target="_blank" rel="noopener">화성특례시 보도자료</a> · <a href="https://pf.kakao.com/_ibtTj/posts" target="_blank" rel="noopener">화성시 카카오채널</a> · <a href="https://ggzine.com/17855" target="_blank" rel="noopener">경기진 · 화성특례시</a> · <a href="https://www.welfarehello.com/community/hometownNews/%ED%99%94%EC%84%B1%ED%8A%B9%EB%A1%80%EC%8B%9C-2026%EB%85%84-12%EC%9B%94-%EC%B6%95%EC%A0%9C%ED%96%89%EC%82%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0--e9223764-c031-4ff8-9b76-cb459a0593c4" target="_blank" rel="noopener">웰로 · 당근 카페</a> · <a href="https://kr.trip.com/moments/theme/poi-dongtan-lake-park-142339898-restaurant-993134/" target="_blank" rel="noopener">트립닷컴 모먼트</a> · <a href="https://cafe.daangn.com/dongtanmam-yug/posts/%EB%8F%99%ED%83%84-12%EC%9B%94-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%B0%EB%A7%90-%ED%96%89%EC%82%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%F0%9F%8E%84-Pov6YDZA" target="_blank" rel="noopener">당근 동네생활</a> · <a href="https://www.hscity.go.kr/www/index.do" target="_blank" rel="noopener">행사 안내</a>
+      <b>화성시 자료 검색 출처 (2026-12-07 기준)</b> · <a href="https://www.hscity.go.kr/www/index.do" target="_blank" rel="noopener">화성특례시 브리핑</a> · <a href="https://www.hscity.go.kr/www/jebudo/BD_selectPassingTime.do" target="_blank" rel="noopener">화성특례시 공식</a> · <a href="https://ggzine.com/17855" target="_blank" rel="noopener">경기진 · 화성특례시</a> · <a href="https://www.segyelocalnews.com/article/1065568535294616" target="_blank" rel="noopener">세계로컬타임즈 · 화성시</a> · <a href="https://dongtan.com/guide/library-hours" target="_blank" rel="noopener">동탄닷컴 · 화성시립도서관</a> · <a href="https://blog.naver.com/hsview" target="_blank" rel="noopener">화성시 공식 블로그</a> · <a href="https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&amp;q_bbscttSn=20261204160622365" target="_blank" rel="noopener">화성특례시 보도자료</a> · <a href="https://pf.kakao.com/_ibtTj/posts" target="_blank" rel="noopener">화성시 카카오채널</a> · <a href="https://www.welfarehello.com/community/hometownNews/%ED%99%94%EC%84%B1%ED%8A%B9%EB%A1%80%EC%8B%9C-2026%EB%85%84-12%EC%9B%94-%EC%B6%95%EC%A0%9C%ED%96%89%EC%82%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0--e9223764-c031-4ff8-9b76-cb459a0593c4" target="_blank" rel="noopener">웰로 · 당근 카페</a> · <a href="https://kr.trip.com/moments/theme/poi-dongtan-lake-park-142339898-restaurant-993134/" target="_blank" rel="noopener">트립닷컴 모먼트</a> · <a href="https://cafe.daangn.com/dongtanmam-yug/posts/%EB%8F%99%ED%83%84-12%EC%9B%94-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%B0%EB%A7%90-%ED%96%89%EC%82%AC-%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0-%F0%9F%8E%84-Pov6YDZA" target="_blank" rel="noopener">당근 동네생활</a>
     </div>
   </footer>
 </div>
@@ -436,7 +545,7 @@
 <script>
 (function(){
   var DEFAULT_REGION = "hwaseong";
-  var BUILD_VER = "20261205";
+  var BUILD_VER = "20261207";
   var REGION_NAMES = {"siheung":"경기도 시흥시","goyang":"경기도 고양시","hwaseong":"경기도 화성시","asan":"충남 아산시","boryeong":"충남 보령시","daegu-bangchon":"대구 동구 방촌동","gwanak-sillim":"서울 관악구 신림동"};
   var regionTabs = Array.prototype.slice.call(document.querySelectorAll('.regionTab'));
   var regionWraps = Array.prototype.slice.call(document.querySelectorAll('.regionWrap'));
@@ -582,6 +691,7 @@
     var events = [];
     try { events = JSON.parse(block.dataset.events || '[]'); } catch(e) {}
     var curYm = "2026-12";
+    var TODAY_DOM_LOCAL = 7;
     function ymEvents(ym){
       return events.filter(function(ev){ return (ev.ym || "2026-12") === ym; });
     }
@@ -611,7 +721,7 @@
       for (var e = 0; e < firstDow; e++) htmlStr += '<div class="cal-cell empty"></div>';
       for (var d = 1; d <= lastDay; d++){
         var has = !!byDay[d];
-        var isToday = (ym === "2026-12" && d === 5);
+        var isToday = (ym === "2026-12" && d === TODAY_DOM_LOCAL);
         var cls = 'cal-cell' + (has ? ' has-ev' : '') + (isToday ? ' today' : '');
         var tagHtml = has ? '<span class="cal-tag">' + (byDay[d][0].tag || '일정') + '</span>' : '';
         htmlStr += '<button type="button" class="' + cls + '" data-cal-day="' + d + '"' + (has ? '' : ' disabled') + '><span>' + d + '</span>' + tagHtml + '</button>';
@@ -625,7 +735,7 @@
       grid.querySelectorAll('[data-cal-day]').forEach(function(btn){
         btn.onclick = function(){ showDay(Number(btn.dataset.calDay), byDay, mm); };
       });
-      var defDay = (ym === "2026-12" && byDay[5]) ? 5 : (mEvs.length ? mEvs[0].day : 1);
+      var defDay = (ym === "2026-12" && byDay[TODAY_DOM_LOCAL]) ? TODAY_DOM_LOCAL : (mEvs.length ? mEvs[0].day : 1);
       showDay(defDay, byDay, mm);
     }
 
