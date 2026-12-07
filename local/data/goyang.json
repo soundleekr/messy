@@ -1,8 +1,8 @@
 {
   "region": "goyang",
   "name": "고양시",
-  "updated": "2026-12-07T09:50:00+09:00",
-  "days_count": 2,
+  "updated": "2026-12-07T10:20:00+09:00",
+  "days_count": 3,
   "days": [
     {
       "date": "2026-12-07",
@@ -133,6 +133,105 @@
           "source": "킨텍스 공식 블로그",
           "url": "https://blog.naver.com/PostView.naver?blogId=kintex_korea&logNo=224492677235",
           "icon": "📒"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "label": "12/6(일)",
+      "lede": "6일 고양은 <b>9~12℃·강수확률 96%</b>로 낮까지 흐리고 밤부터 이슬비가 내렸습니다. 그래도 킨텍스는 <b>AGF 2026 마지막 날</b>과 <b>새해 준비상점 N.27</b> 폐막으로 사흘 내내 붐볐고, AGF는 <b>12만228명</b>이 다녀간 역대 최대 규모로 막을 내렸습니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "AGF 2026 폐막…사흘간 12만228명, 역대 최대 규모",
+          "source": "연합뉴스 · AGF 조직위",
+          "time": "12/04~12/06 · 12/06 폐막",
+          "summary": [
+            "지난 4~6일 킨텍스에서 열린 AGF 2026에 사흘간 12만228명이 방문해 지난해 10만518명보다 약 20% 늘었습니다.",
+            "공식 참가사는 지난해 71개사에서 106개사로 늘어 역대 최대였고, 조직위는 전시 공간과 입장 검표 창구도 확대 운영했습니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261207016900017?section=industry%2Ftechnology-science",
+          "icon": "🎮"
+        },
+        {
+          "cat": "culture",
+          "title": "새해 준비상점 N.27도 6일 폐막…262개 브랜드·2027 다이어리",
+          "source": "킨텍스 · 새해 준비상점",
+          "time": "12/04~12/06",
+          "summary": [
+            "킨텍스 제2전시장 6홀에서 열린 새해 준비상점 N.27이 6일 일정을 마쳤습니다. 관람 시간은 10:00~18:00, 입장 마감은 17시였습니다.",
+            "2027 캘린더·새해 도서·문구·재테크·웰니스 브랜드가 모여 연말 결산과 새해 준비를 한자리에서 돕는 구성이었습니다."
+          ],
+          "url": "https://www.kintex.com/web/ko/event/view.do?seq=26082806",
+          "icon": "📒"
+        },
+        {
+          "cat": "culture",
+          "title": "고양어린이박물관 ‘반짝반짝 크리스마스’…27일까지 트리·포토존",
+          "source": "골드키즈 · 고양문화재단",
+          "time": "12/01~12/27",
+          "summary": [
+            "고양어린이박물관이 27일까지 로비 대형 트리와 시즌 장식·포토존을 운영하며 연말 행사를 이어갑니다.",
+            "22~27일에는 만들기 체험과 메이커캠프가, 24~26일에는 산타 포토존과 벌룬쇼·밴드·마술 공연이 예정돼 있습니다."
+          ],
+          "url": "https://gold-kids.com/goyang-childrens-museum-christmas-events",
+          "icon": "🎄"
+        },
+        {
+          "cat": "safety",
+          "title": "킨텍스 12월 일정…8일 K-DEX, 11~13일 이승윤 콘서트",
+          "source": "비씨비뉴스 · 킨텍스",
+          "time": "12월 일정",
+          "summary": [
+            "AGF와 새해 준비상점이 끝난 뒤 킨텍스는 8일 K-DEX 2026을 시작으로 11~13일 이승윤 콘서트, 12~13일 코믹월드 WINTER 2026으로 이어집니다.",
+            "행사가 겹치는 주말에는 주차장과 역 주변이 특히 붐비니 방문 전 일정을 다시 확인하는 편이 좋습니다."
+          ],
+          "url": "https://bcbnews.kr/4416",
+          "icon": "🚦"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-x",
+            "X · 유튜브 · 게임 커뮤니티"
+          ],
+          "title": "AGF 마지막 날 RED·BLUE 스테이지…성우·개발진 무대 인증샷",
+          "points": [
+            [
+              "현장",
+              "〈주홍색 가면〉·〈Re:제로〉·페이트/그랜드 오더 특별 무대"
+            ],
+            [
+              "분위기",
+              "궂은 날씨에도 이른 시간부터 입장 대기 행렬"
+            ]
+          ],
+          "source": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612060023",
+          "icon": "🎤"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "고양시 · 일산 문화"
+          ],
+          "title": "일산문화광장 8m 트리 & 선인장식물원 크리스마스존",
+          "points": [
+            [
+              "기간",
+              "트리 점등은 내년 1월 8일까지"
+            ],
+            [
+              "팁",
+              "24~27일은 오후 8시까지 야간 개장"
+            ]
+          ],
+          "source": "고양신문",
+          "url": "https://www.mygoyang.com/news/articleView.html?idxno=91485",
+          "icon": "✨"
         }
       ]
     },

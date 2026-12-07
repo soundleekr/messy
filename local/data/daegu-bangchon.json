@@ -1,8 +1,8 @@
 {
   "region": "daegu-bangchon",
   "name": "대구 방촌",
-  "updated": "2026-12-07T09:50:00+09:00",
-  "days_count": 2,
+  "updated": "2026-12-07T10:20:00+09:00",
+  "days_count": 3,
   "days": [
     {
       "date": "2026-12-07",
@@ -133,6 +133,93 @@
           "source": "대구진 방촌동",
           "url": "https://daeguzine.com/area/27140",
           "icon": "🚶"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "label": "12/6(일)",
+      "lede": "6일 대구는 <b>10~14℃·강수확률 100%</b>로 낮 동안 강한 비가 쏟아졌습니다. 동구에서는 <b>아양갤러리 김성조 유작전 마지막 날</b>과 <b>안심도서관 마그넷 테라리움</b> 같은 실내 문화 프로그램이 이어졌고, 평광지구 생활환경 개선을 위한 산학협력 설계 최종발표회 소식도 전해졌습니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "故 김성조 유작전 ‘그림이 머물다 간 자리’…6일 아양갤러리서 마지막",
+          "source": "대구신문 · 아양아트센터",
+          "time": "12/01~12/06",
+          "summary": [
+            "작고 1주기를 맞아 1966년 수채화부터 생애 마지막 ‘하중도’ 연작까지 50~60점을 봄·여름·가을·겨울로 나눠 선보인 전시입니다.",
+            "예정된 일정상 6일까지 운영돼 이날이 마지막 관람일이었고, 관람은 무료였습니다."
+          ],
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566693",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "culture",
+          "title": "안심도서관 마그넷 테라리움, 6일 14시…초1~4학년 20명",
+          "source": "대구진 · 대구동구도서관",
+          "time": "12/06(일) 14:00~15:30",
+          "summary": [
+            "안심도서관 3층 시청각실에서 초등 1~4학년 20명이 작은 자연을 꾸미는 마그넷 테라리움을 만들었습니다.",
+            "재료비는 5천 원이었고, 9일 저녁에는 크리스마스 글라스아트가 이어집니다."
+          ],
+          "url": "https://daeguzine.com/6601",
+          "icon": "🪴"
+        },
+        {
+          "cat": "life",
+          "title": "동구도시재생지원센터·계명대, 평광지구 통합설계 스튜디오 최종발표회",
+          "source": "대구 동구청 보도자료",
+          "time": "12/03 개최 · 12/06 보도",
+          "summary": [
+            "2027년 취약지역 생활여건 개조사업 대상지인 평광지구를 주제로 계명대 생태조경학과 학생 15개 팀이 빈집 활용·보행환경 개선 설계를 발표했습니다.",
+            "최우수 1팀 등 5팀이 선정됐고, 동구는 학생들이 제안한 아이디어를 실제 정비에 반영할지 검토합니다."
+          ],
+          "url": "https://www.dong.daegu.kr/portal/saeol/news/view.do?mid=0201070000&newsEpctNo=11100",
+          "icon": "🏘️"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "대구진 · 동구"
+          ],
+          "title": "비 그친 뒤 아양기찻길~금호강 야경 산책",
+          "points": [
+            [
+              "코스",
+              "아양기찻길 전망대에서 금호강·수변 데크"
+            ],
+            [
+              "팁",
+              "아양아트센터 전시 관람과 함께 묶기 좋아요"
+            ]
+          ],
+          "source": "대구진",
+          "url": "https://daeguzine.com/area/27140",
+          "icon": "🌉"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "인스타그램 · 동구 문화"
+          ],
+          "title": "아양아트센터 12월 공연·전시 캘린더",
+          "points": [
+            [
+              "전시",
+              "양 그림展 ~2027.1.10, 수료전 12/8~12"
+            ],
+            [
+              "공연",
+              "12/9 설채현 브런치콘서트, 12/12 파리나무십자가"
+            ]
+          ],
+          "source": "웰로 · 아양아트센터",
+          "url": "https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3",
+          "icon": "🎭"
         }
       ]
     },

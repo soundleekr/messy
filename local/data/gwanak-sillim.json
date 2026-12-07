@@ -1,8 +1,8 @@
 {
   "region": "gwanak-sillim",
   "name": "관악구 신림",
-  "updated": "2026-12-07T09:50:00+09:00",
-  "days_count": 2,
+  "updated": "2026-12-07T10:20:00+09:00",
+  "days_count": 3,
   "days": [
     {
       "date": "2026-12-07",
@@ -133,6 +133,105 @@
           "source": "관악문화재단",
           "url": "https://gfac.or.kr/site/main/archive/post/art-date-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%86%8C%EA%B0%9C%ED%8C%85-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-12-14",
           "icon": "💌"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "label": "12/6(일)",
+      "lede": "6일 관악은 <b>9~12℃·강수확률 96%</b>로 낮까지 흐리고 밤에 이슬비가 내렸습니다. 주말에는 <b>관악아트페어 2부(무료)</b>가 문을 열었고, 보건소 서울체력장 무료 측정과 12/11 마감되는 칼갈이·우산수리센터 안내가 나왔습니다. 관악산 산림여가 겨울 프로그램은 일요일을 쉬고 8일(화) 다시 시작합니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "life",
+          "title": "관악구보건소 서울체력장, 무료 체력 측정…12/16 13시 다음 예약",
+          "source": "서광타임즈 · 관악구",
+          "time": "12/06 안내",
+          "summary": [
+            "19세 이상 관악구민과 서울 생활권자는 관악구보건소 2층에서 체력 측정과 운동 상담을 무료로 받을 수 있습니다.",
+            "손목닥터9988 앱에서 매월 1·16일 13시에 예약하며, 잔여석이 있으면 전화·당일 방문도 가능합니다."
+          ],
+          "url": "https://g4local.kr/news/gwanak-seoul-fitness-center-open-2026-reminder",
+          "icon": "💪"
+        },
+        {
+          "cat": "culture",
+          "title": "관악아트페어 2부, 27일까지 무료…수~일 10~18시",
+          "source": "관악문화재단",
+          "time": "12/02~12/27",
+          "summary": [
+            "관악아트홀 전시실에서 ‘30명의 아티스트가 선보이는 50만 원의 행복’을 내건 2부 전시가 열리고 있습니다.",
+            "월·화·공휴일 휴관, 수~일 10:00~18:00 무료라 비 오는 주말 실내 관람에 맞습니다."
+          ],
+          "url": "https://gfac.or.kr/site/main/performance/%EC%A0%84%EC%8B%9C/view/354",
+          "icon": "🎨"
+        },
+        {
+          "cat": "life",
+          "title": "찾아가는 칼갈이·우산수리센터, 12/11 종료…평일 13~16시",
+          "source": "관악구청 · 관악신문",
+          "time": "~12/11(금)",
+          "summary": [
+            "관악구가 동주민센터·시장·복지관을 순회하며 칼·가위 갈이와 우산 수리를 무료로 해줍니다.",
+            "1인당 칼·가위 합산 2자루, 우산 1개까지이고 수리한 물품은 당일 받아야 합니다. 방문일 운영 장소는 동주민센터에 확인하세요."
+          ],
+          "url": "https://www.gwanak.go.kr/site/enews/news/news_view.do?aid=12625&newsid=1631",
+          "icon": "🔧"
+        },
+        {
+          "cat": "life",
+          "title": "관악산 산림여가 겨울 프로그램…화~토 무료, 8일(화) 재개",
+          "source": "시사N라이프 · 관악구",
+          "time": "12월 한 달 · 화~토",
+          "summary": [
+            "관악구가 올해 처음 겨울 시즌 산림여가 프로그램을 운영하며 숲 산책과 산림치유센터 체험을 무료로 제공합니다.",
+            "운영일이 화~토요일이라 6일(일)은 쉬고 8일부터 다시 진행되며, 12/25까지 서울시 공공서비스 예약에서 신청할 수 있습니다."
+          ],
+          "url": "https://sisa-n.com/View.aspx?No=4344682",
+          "icon": "🌲"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "관악구 육아종합지원센터"
+          ],
+          "title": "난곡동 서울형 키즈카페, 크리스마스 이벤트 안내",
+          "points": [
+            [
+              "공지",
+              "12/05 게시, 이용 연령·인원은 공지 확인"
+            ],
+            [
+              "이용",
+              "관악구 육아종합지원센터 공지사항에서 신청"
+            ]
+          ],
+          "source": "관악구 육아종합지원센터",
+          "url": "https://www.gwanak.go.kr/site/educare/ex/bbs/View.do?bcIdx=216540&cbIdx=263",
+          "icon": "🎠"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "인스타그램 · 관악 야경"
+          ],
+          "title": "별빛내린천 1.1km 별빛내린숲길 야간경관",
+          "points": [
+            [
+              "구간",
+              "신림현대아파트~신대방역 수변 산책로"
+            ],
+            [
+              "팁",
+              "비 그친 밤, 조명 켜진 수변 데크 산책"
+            ]
+          ],
+          "source": "관악구 미디어",
+          "url": "https://www.gwanak.go.kr/site/media/mediaVod.do?Idx=CID20261202082220840",
+          "icon": "✨"
         }
       ]
     },
