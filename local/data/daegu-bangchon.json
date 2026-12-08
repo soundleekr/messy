@@ -1,9 +1,141 @@
 {
   "region": "daegu-bangchon",
   "name": "대구 방촌",
-  "updated": "2026-12-08T07:45:00+09:00",
-  "days_count": 4,
+  "updated": "2026-12-09T07:40:00+09:00",
+  "days_count": 5,
   "days": [
+    {
+      "date": "2026-12-09",
+      "label": "12/9(수)",
+      "lede": "대구 동구도 <b>낮 9℃·아침 6℃·강수확률 99%</b>로 비가 이어집니다. 오늘은 <b>안심도서관 크리스마스 글라스아트</b>와 <b>소요갤러리 ‘SCREEN - FICTION &amp; THE REAL’(12/12까지)</b>가 실내 코스이고, 방촌동은 <b>12/10 불로전통시장 장날</b>을 앞두고 있습니다. 이번 주말에는 <b>12/13 신천도서관 김태일 작가와의 만남</b>이 열립니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "오늘 안심도서관 ‘크리스마스 글라스아트’ (3층 시청각실)",
+          "source": "대구 동구 · 대구진",
+          "time": "12/09(수)",
+          "summary": [
+            "접수(12/1~4)를 마친 참가자를 대상으로 안심도서관 3층 시청각실에서 글라스아트 수업이 열립니다.",
+            "다음 달 도서관 프로그램은 12/23 신암2동 작은도서관 ‘크리스마스 가습기 만들기’로 이어집니다."
+          ],
+          "url": "https://daeguzine.com/area/27140",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "culture",
+          "title": "소요갤러리 ‘SCREEN - FICTION & THE REAL’ 12/12까지",
+          "source": "뭐하지 · 소요 갤러리",
+          "time": "12/01~12/12",
+          "summary": [
+            "동구 소요갤러리에서 기획전 ‘SCREEN - FICTION & THE REAL’이 12/12까지 열립니다.",
+            "12/15부터는 ‘INFINITE COORDINATE - 무한 좌표’ 전이 이어집니다."
+          ],
+          "url": "https://mwohaji.com/%EB%8C%80%EA%B5%AC%EB%8F%99%EA%B5%AC/",
+          "icon": "🎨"
+        },
+        {
+          "cat": "life",
+          "title": "방촌동 주변 장날: 12/10 불로전통시장 · 12/11 목련·반야월종합시장",
+          "source": "뭐하지 · 대구 동구",
+          "time": "12/10~12/11",
+          "summary": [
+            "불로전통시장은 12/10(목), 목련시장과 반야월종합시장은 12/11(금)에 5일장이 섭니다.",
+            "방촌동 자체 행사는 이번 주 공지가 확인되지 않았습니다(확인 필요)."
+          ],
+          "url": "https://mwohaji.com/%EB%8C%80%EA%B5%AC%EB%8F%99%EA%B5%AC/",
+          "icon": "🧺"
+        },
+        {
+          "cat": "culture",
+          "title": "12/13 신천도서관 김태일 작가와의 만남 (접수 12/11 마감)",
+          "source": "대구진 · 신천도서관",
+          "time": "12/13(일)",
+          "summary": [
+            "신천도서관 4층 강좌실에서 김태일 작가와의 만남이 12/13에 열립니다.",
+            "참가 접수는 12/11(금)까지이며, 마감이 임박했습니다."
+          ],
+          "url": "https://daeguzine.com/area/27140",
+          "icon": "✍️"
+        },
+        {
+          "cat": "life",
+          "title": "연말 아양아트센터 공연 라인업 (12/19 이은미 외)",
+          "source": "뭐하지 · 아양아트센터",
+          "time": "12/19~12/26",
+          "summary": [
+            "12/19 이은미 콘서트 ‘추억이 핀다 with 오케스트라’, 12/20 재패니메이션 콘서트, 12/25~26 ‘최고다 호기심딱지’가 아양홀에서 열립니다.",
+            "요금은 공연별 5만~13만 원대입니다."
+          ],
+          "url": "https://mwohaji.com/%EB%8C%80%EA%B5%AC%EB%8F%99%EA%B5%AC/",
+          "icon": "🎼"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "대구 동구"
+          ],
+          "title": "루나아틀리에 왕영미 개인전 《Sunflower Codes》 12/31까지",
+          "points": [
+            [
+              "기간",
+              "7/1~12/31"
+            ],
+            [
+              "장소",
+              "동구 루나아틀리에"
+            ]
+          ],
+          "source": "뭐하지 · 동구",
+          "url": "https://mwohaji.com/%EB%8C%80%EA%B5%AC%EB%8F%99%EA%B5%AC/",
+          "icon": "🌻"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-inst",
+            "대구 동구"
+          ],
+          "title": "12/23 신암2동 작은도서관 ‘크리스마스 가습기 만들기’",
+          "points": [
+            [
+              "대상",
+              "어린이 동반 가족"
+            ],
+            [
+              "안내",
+              "재료비·접수는 도서관 공지 확인"
+            ]
+          ],
+          "source": "대구진",
+          "url": "https://daeguzine.com/area/27140",
+          "icon": "🎄"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "방촌동"
+          ],
+          "title": "2026 방촌뚝방로드축제(11/10) 성료…플리마켓·체험 8시간 운영",
+          "points": [
+            [
+              "장소",
+              "퀸벨호텔 주차장"
+            ],
+            [
+              "규모",
+              "체험부스·프리마켓·공연 3부"
+            ]
+          ],
+          "source": "대구진",
+          "url": "https://daeguzine.com/6359",
+          "icon": "🎪"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "label": "12/8(화)",

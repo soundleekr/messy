@@ -1,9 +1,141 @@
 {
   "region": "boryeong",
   "name": "보령시",
-  "updated": "2026-12-08T07:45:00+09:00",
-  "days_count": 4,
+  "updated": "2026-12-09T07:40:00+09:00",
+  "days_count": 5,
   "days": [
+    {
+      "date": "2026-12-09",
+      "label": "12/9(수)",
+      "lede": "보령은 <b>낮 8℃·아침 5℃·강수확률 99%</b>, 바람도 초속 5m 안팎으로 강합니다. 오늘은 <b>충효예 도민설명회(보령·청양·부여·서천 권역)</b>가 열리고, <b>시립도서관 12월 프로그램(시니어 스마트 라이프·역사 속 인문학)</b>이 진행됩니다. 주말에는 <b>12/13 신데렐라 공연(보령문화의전당)</b>과 <b>12/12 웅천시장·12/13 동부·중앙시장 장날</b>이 겹칩니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "12/13 신데렐라 공연, 보령문화의전당 대강당 (사전 11,900원)",
+          "source": "보령문화의전당 · 뭐하지",
+          "time": "12/13(일)",
+          "summary": [
+            "가족 공연 ‘신데렐라’가 12/13 보령문화의전당 대강당에서 열립니다.",
+            "사전예약 11,900원, 현장판매 35,000원입니다."
+          ],
+          "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/",
+          "icon": "🎭"
+        },
+        {
+          "cat": "life",
+          "title": "이번 주 장날: 12/12 웅천장 · 12/13 동부·중앙시장 5일장",
+          "source": "보령시 · 뭐하지",
+          "time": "12/12~12/13",
+          "summary": [
+            "웅천시장은 12/12(토), 보령중앙시장과 동부시장은 12/13(일)에 5일장이 섭니다.",
+            "다음 장날은 12/17~18, 12/22~23 순으로 이어집니다."
+          ],
+          "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/",
+          "icon": "🧺"
+        },
+        {
+          "cat": "culture",
+          "title": "대천겨울바다사랑축제 12/24~27…로맨틱 불꽃쇼 12/26 21시",
+          "source": "보령머드축제 조직위",
+          "time": "12/24~12/27",
+          "summary": [
+            "머드테마파크와 머드광장 요정마을에서 크리스마스 체험·공연·야간경관 ‘빛의 로맨스’가 열립니다(무료).",
+            "12/26 21:00 로맨틱 불꽃쇼, 12/24~27 공연 일정표가 공개돼 있습니다."
+          ],
+          "url": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
+          "icon": "🎆"
+        },
+        {
+          "cat": "culture",
+          "title": "보령시도서관 12월 프로그램·12/12 연말 특별공연",
+          "source": "보령시도서관",
+          "time": "12/09~12/12",
+          "summary": [
+            "오늘은 시니어 스마트 라이프 교실(2기)과 역사 속 인문학이 운영됩니다.",
+            "12/12에는 연말 특별공연 ‘크리스마스 선물로 목걸이가 언제나 옳아요’와 독서논술 3·4학년(2기)이 진행됩니다. 12/11은 휴관일입니다."
+          ],
+          "url": "https://www.brcn.go.kr/lib/front/index.php?day=17&g_page=event&m_page=event01&month=12&year=2026",
+          "icon": "📚"
+        },
+        {
+          "cat": "safety",
+          "title": "강풍·높은 파고 주의…해안도로·대천해수욕장 접근 시 감속",
+          "source": "기상청(Apple Weather)",
+          "time": "12/09",
+          "summary": [
+            "오늘 보령은 비에 바람이 초속 20km 안팎으로 불어 해안 도로 노면과 시야가 좋지 않습니다.",
+            "보령시 도로 통제 공지는 확인되지 않았습니다(07:11 기준, 확인 필요)."
+          ],
+          "url": "http://mepv2.safekorea.go.kr/traffic/showList.do",
+          "icon": "🌊"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "보령문화의전당"
+          ],
+          "title": "크리스마스 주말 가족 프로그램 ‘미니 트리 만들기’ (토요일 13:00, 선착순 무료)",
+          "points": [
+            [
+              "장소",
+              "보령문화의전당 2층 로비"
+            ],
+            [
+              "참여",
+              "현장 접수·어린이만 체험 가능"
+            ]
+          ],
+          "source": "보령문화의전당",
+          "url": "https://www.brcn.go.kr/culture/kor/BBSMSTR_000000000003/648/view.do",
+          "icon": "🎄"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-inst",
+            "보령시"
+          ],
+          "title": "모산국제조각 레지던스 ‘인간과 자연’ 성과보고 전시회",
+          "points": [
+            [
+              "성격",
+              "입주 작가 성과 전시"
+            ],
+            [
+              "안내",
+              "관람 시간은 공식 안내 확인"
+            ]
+          ],
+          "source": "보령시 · 충남진",
+          "url": "https://chungnamzine.com/events",
+          "icon": "🗿"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "보령문화의전당"
+          ],
+          "title": "12/19 버블버블쇼 (사전 10,000원·현장 35,000원)",
+          "points": [
+            [
+              "장소",
+              "보령문화의전당 대강당"
+            ],
+            [
+              "대상",
+              "가족 관람"
+            ]
+          ],
+          "source": "뭐하지 · 보령문화의전당",
+          "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/",
+          "icon": "🫧"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "label": "12/8(화)",
@@ -551,6 +683,13 @@
       "title": "대천겨울바다사랑축제 개막 (~12/27, 무료)",
       "where": "대천해수욕장 머드광장",
       "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090"
+    },
+    {
+      "day": 13,
+      "tag": "가족공연",
+      "title": "신데렐라 공연 (사전 11,900원·현장 35,000원)",
+      "where": "보령문화의전당 대강당",
+      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
     }
   ],
   "seasonal_spots": [
