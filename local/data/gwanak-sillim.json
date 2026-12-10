@@ -1,9 +1,141 @@
 {
   "region": "gwanak-sillim",
   "name": "관악구 신림",
-  "updated": "2026-12-10T07:50:00+09:00",
-  "days_count": 6,
+  "updated": "2026-12-11T07:50:00+09:00",
+  "days_count": 7,
   "days": [
+    {
+      "date": "2026-12-11",
+      "label": "12/11(금)",
+      "lede": "<b>스타트업 생태계가 넓어진 관악</b> — 서울은 이슬비 가능성 53%, 2~7℃입니다. 오늘 소식은 <b>관악S밸리 리더스 살롱 출범(스타트업 32곳)</b>과 <b>기술보증기금 3자 협약</b>, <b>스마트경로당 과기정통부 장관 표창</b>입니다. 주말 일요일 이슬비 57%라 <b>관악아트페어 〈미술에 진심 3050〉(관악아트홀·무료·수~일 10~18시)</b>과 <b>서울시립 남서울미술관 ‘적응의 역학’(무료)</b>이 실내 코스로 좋습니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "life",
+          "title": "‘관악S밸리 리더스 살롱’ 출범…스타트업 32곳·기관 6곳 참여",
+          "source": "연합뉴스 · 관악구",
+          "time": "12/8 출범 · 12/10 보도",
+          "summary": [
+            "관악구가 관악S밸리 기업과 관계기관을 잇는 민관 협의체 ‘리더스 살롱’을 출범했습니다. 스타트업 32곳과 기관 6곳이 참여합니다.",
+            "딥테크·헬스케어 2개 분과를 운영하며 기업 간 협업, 정책 수요 발굴, 공동사업 기획을 맡습니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261210028400004",
+          "icon": "🚀"
+        },
+        {
+          "cat": "life",
+          "title": "관악구-기술보증기금-관악중소벤처진흥원, 스타트업 금융지원 3자 협약",
+          "source": "시사N라이프 · 관악구",
+          "time": "12/8 협약 · 12/11 보도",
+          "summary": [
+            "관악구가 기술보증기금, 관악중소벤처진흥원과 ‘혁신스타트업 공동발굴 및 성장지원’ 업무협약을 체결했습니다.",
+            "기술평가와 보증심사를 거쳐 혁신스타트업 보증 등 금융 지원을 받도록 연결하고, 투자 추천과 기술·경영 자문도 연계합니다."
+          ],
+          "url": "https://sisa-n.com/View.aspx?No=4351344",
+          "icon": "🤝"
+        },
+        {
+          "cat": "life",
+          "title": "관악구 스마트경로당 58곳…과기정통부 장관 표창",
+          "source": "피디언뉴스 · 관악구",
+          "time": "12/11 보도",
+          "summary": [
+            "관악구가 ‘제4회 스마트빌리지 우수사례 시상식’에서 부총리 겸 과학기술정보통신부 장관 표창을 받았습니다. 전국 4개 지자체 중 서울 자치구로는 유일합니다.",
+            "2023년 10곳에서 올해 58곳으로 늘렸고, 화상 프로그램 참여 연인원이 9,011명, 만족도는 평균 94%였습니다."
+          ],
+          "url": "https://www.pedien.com/html/view.php?idx=1272753",
+          "icon": "🧓"
+        },
+        {
+          "cat": "life",
+          "title": "관악구, 1인가구 지원·통합돌봄 성과공유회…민관협력 사례 공유",
+          "source": "피디언뉴스 · 관악구",
+          "time": "12/3·12/9 개최",
+          "summary": [
+            "관악구는 전체 가구의 64%가 1인가구인 만큼 21개 동의 ‘관악형 작은 1인가구지원센터’를 중심으로 교육·여가·관계망 프로그램을 운영해 왔습니다.",
+            "지난 3일과 9일 성과공유회를 열어 전월세 안심계약, 청년식당 ‘아토’, 방문재활·주거개선 등 우수사례를 나눴습니다."
+          ],
+          "url": "https://www.pedien.com/html/view.php?idx=1272754",
+          "icon": "🏡"
+        },
+        {
+          "cat": "culture",
+          "title": "주말 무료 실내…관악아트페어 12/27까지·12/12 COLOR MATCH",
+          "source": "관악문화재단",
+          "time": "12/12 프로그램",
+          "summary": [
+            "2026 관악아트페어 〈미술에 진심 3050〉 2부가 관악아트홀 전시실에서 27일까지 무료로 열립니다(수~일 10~18시, 월·화 휴관).",
+            "12일 오전 10시에는 퍼스널컬러로 작품을 감상하는 COLOR MATCH(40~50대 여성 10명·무료)가 열리며 사전접수는 10일 마감됐습니다."
+          ],
+          "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354",
+          "icon": "🖼️"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "관악문화재단"
+          ],
+          "title": "관악아트페어 〈미술에 진심 3050〉 12/27까지 무료",
+          "points": [
+            [
+              "관람",
+              "관악아트홀 전시실 · 수~일 10~18시"
+            ],
+            [
+              "작품",
+              "50만 원 이하 작품 감상·소장"
+            ]
+          ],
+          "source": "관악문화재단",
+          "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354",
+          "icon": "🎨"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "서울시립 남서울미술관"
+          ],
+          "title": "기획전 ‘적응의 역학’ 무료 관람 (2027/4/11까지)",
+          "points": [
+            [
+              "장소",
+              "서울시립 남서울미술관 (관악구 남부순환로)"
+            ],
+            [
+              "관람",
+              "무료 · 주말 실내 나들이"
+            ]
+          ],
+          "source": "이번 주말 · 관악구",
+          "url": "https://thisweekend.events/districts/%EA%B4%80%EC%95%85%EA%B5%AC",
+          "icon": "🖌️"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "관악문화재단"
+          ],
+          "title": "12/12 COLOR MATCH 퍼스널컬러 × 미술 감상",
+          "points": [
+            [
+              "일시",
+              "12/12 10:00~12:00 · 관악아트홀"
+            ],
+            [
+              "참고",
+              "사전접수 12/10 마감 · 무료"
+            ]
+          ],
+          "source": "관악문화재단",
+          "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356",
+          "icon": "🌈"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "label": "12/10(목)",
@@ -842,6 +974,27 @@
       "title": "COLOR MATCH 참가 신청 마감 (12/12 무료 프로그램)",
       "where": "관악아트홀",
       "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
+    },
+    {
+      "day": 12,
+      "tag": "COLOR MATCH",
+      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시, 접수 마감)",
+      "where": "관악아트홀",
+      "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
+    },
+    {
+      "day": 19,
+      "tag": "ART DATE",
+      "title": "미술관 소개팅 ART DATE (14~16시)",
+      "where": "관악아트홀 전시실",
+      "url": "https://gfac.or.kr/site/main/archive/post/art-date-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%86%8C%EA%B0%9C%ED%8C%85-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-12-14"
+    },
+    {
+      "day": 27,
+      "tag": "폐막",
+      "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
+      "where": "관악아트홀 전시실",
+      "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354"
     }
   ],
   "seasonal_spots": [
