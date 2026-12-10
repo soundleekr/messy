@@ -4,17 +4,17 @@
   "results": [
     {
       "region": "siheung",
-      "html_bytes": 213573,
+      "html_bytes": 213454,
       "ok": true,
       "issues": [],
       "json_bytes": 53036
     },
     {
       "region": "goyang",
-      "html_bytes": 203559,
+      "html_bytes": 203506,
       "ok": true,
       "issues": [],
-      "json_bytes": 47392
+      "json_bytes": 47339
     },
     {
       "region": "hwaseong",
