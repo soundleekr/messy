@@ -1,9 +1,141 @@
 {
   "region": "gwanak-sillim",
   "name": "관악구 신림",
-  "updated": "2026-12-11T07:50:00+09:00",
-  "days_count": 7,
+  "updated": "2026-12-12T07:40:00+09:00",
+  "days_count": 8,
   "days": [
+    {
+      "date": "2026-12-12",
+      "label": "12/12(토)",
+      "lede": "서울 관악은 <b>맑고 찬 토요일</b>입니다. 오늘 <b>관악구청 대강당에서 2027학년도 대입 정시 지원 전략설명회</b>, <b>관악아트홀 10시 ‘COLOR MATCH’(퍼스널컬러)</b>, <b>서울청년센터 관악 15시 가죽 키링 공예 클래스</b>가 열립니다(모두 사전 접수 마감). 무료 관람으로는 <b>관악아트페어 〈미술에 진심 3050〉</b>이 수~일 10~18시 이어집니다. 추위에는 한파 대피 목욕탕 안내를 챙기세요.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "life",
+          "title": "관악형 스마트경로당, 과기정통부 장관 표창…서울 자치구 중 유일",
+          "source": "뉴스핌 · 관악구",
+          "time": "12/11 보도",
+          "summary": [
+            "관악구는 10일 ‘제4회 스마트빌리지 우수사례 시상식’에서 부총리 겸 과학기술정보통신부 장관 표창을 받았습니다.",
+            "2023년 10곳에서 올해 58곳으로 스마트경로당을 늘려 헬스케어 키오스크·화상 건강강좌·AI 안전학교를 운영했고, 화상 프로그램 참여는 9,011명, 만족도는 94%였습니다."
+          ],
+          "url": "https://www.newspim.com/news/view/20261211000560",
+          "icon": "🏅"
+        },
+        {
+          "cat": "life",
+          "title": "1인가구 지원·365 통합돌봄 성과공유회…‘혼자 사는 이웃을 살피다’",
+          "source": "관악구 보도자료",
+          "time": "12/11 보도",
+          "summary": [
+            "관악구가 1인가구 지원 사업과 365 통합돌봄의 한 해 성과를 나누는 성과공유회를 열었습니다.",
+            "혼자 사는 이웃을 살피고 돌봄을 연결한 사례를 공유하고, 내년 운영 방향을 논의했습니다. 세부 사업은 동 주민센터와 복지정책과에서 안내합니다."
+          ],
+          "url": "https://www.gwanak.go.kr/site/gwanak/area/areaList.do?cateCont=Area01",
+          "icon": "🤍"
+        },
+        {
+          "cat": "culture",
+          "title": "관악아트페어 연계 ‘COLOR MATCH’ 오늘 10시…퍼스널컬러로 작품 감상",
+          "source": "관악문화재단",
+          "time": "12/12(토) 10:00~12:00",
+          "summary": [
+            "관악아트홀 전시실·멀티룸에서 퍼스널컬러 이론과 진단, 아트페어 작품 매칭을 묶은 프로그램이 열립니다.",
+            "미술과 컬러에 관심 있는 40~50대 여성 10명 대상으로 사전 접수가 끝났습니다. 관악아트페어 〈미술에 진심 3050〉은 12/27까지 무료입니다."
+          ],
+          "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356",
+          "icon": "🌈"
+        },
+        {
+          "cat": "culture",
+          "title": "서울청년센터 관악, 오늘 15시 가죽 키링 공예 클래스",
+          "source": "서울시 공공서비스예약",
+          "time": "12/12(토) 15:00~17:00",
+          "summary": [
+            "신림동쓰리룸 2층 교육실에서 천연 가죽으로 붕어빵 키링을 만드는 원데이 클래스가 열립니다. 참가비는 무료입니다.",
+            "19~39세 청년 30명 대상으로 12/9에 접수가 마감됐습니다. 결원이 생기면 센터가 선정 기준에 따라 순차 연락합니다."
+          ],
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202162825205313",
+          "icon": "🪡"
+        },
+        {
+          "cat": "safety",
+          "title": "한파 대피 목욕탕 동절기 운영…특보 시 18시~다음 날 12시",
+          "source": "연합뉴스 · 관악구",
+          "time": "동절기 운영",
+          "summary": [
+            "관악구는 한파특보가 내리면 지정 공중목욕탕 2곳을 한파 대피 공간으로 운영합니다.",
+            "아침 최저가 영하로 내려가는 날이 이어지니, 거동이 불편한 어르신·취약가구는 각 동 주민센터의 한파 대응 안내를 함께 확인하는 게 좋습니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261203039400004",
+          "icon": "🧖"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "관악구"
+          ],
+          "title": "관악아트페어 〈미술에 진심 3050〉 12/27까지 무료 (수~일)",
+          "points": [
+            [
+              "관람",
+              "10:00~18:00 · 월·화·공휴일 휴관"
+            ],
+            [
+              "장소",
+              "관악아트홀 전시실 (신림로3길 35)"
+            ]
+          ],
+          "source": "관악문화재단",
+          "url": "https://gfac.or.kr/site/main/performance/%EC%A0%84%EC%8B%9C/view/354",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "인스타그램 · 관악 야경"
+          ],
+          "title": "별빛내린천 1.1km 별빛내린숲길 야간경관",
+          "points": [
+            [
+              "구간",
+              "신림현대아파트~신대방역 수변 산책로"
+            ],
+            [
+              "팁",
+              "맑은 밤, 조명 켜진 수변 데크 산책"
+            ]
+          ],
+          "source": "관악구 미디어",
+          "url": "https://www.gwanak.go.kr/site/media/mediaVod.do?Idx=CID20261202082220840",
+          "icon": "✨"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "관악구 육아종합지원센터"
+          ],
+          "title": "관악미래꿈터 성현동점 시범운영 중…문화의집 무료",
+          "points": [
+            [
+              "키즈카페",
+              "이달 단체 시범운영 · 내년 1월 정식(3,000원)"
+            ],
+            [
+              "문화의집",
+              "8~24세 · VR 스포츠존·동아리실 무료"
+            ]
+          ],
+          "source": "서울신문 · 관악구",
+          "url": "https://m.seoul.co.kr/news/2026/12/08/20261208019001?cp=seoul",
+          "icon": "🧸"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "label": "12/11(금)",
@@ -995,6 +1127,41 @@
       "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
       "where": "관악아트홀 전시실",
       "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354"
+    },
+    {
+      "day": 12,
+      "tag": "COLOR MATCH",
+      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시, 접수 마감)",
+      "where": "관악아트홀 전시실",
+      "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
+    },
+    {
+      "day": 12,
+      "tag": "입시설명회",
+      "title": "2027학년도 대입 정시 지원 전략설명회",
+      "where": "관악구청 8층 대강당",
+      "url": "https://seoulzine.com/area/11620"
+    },
+    {
+      "day": 12,
+      "tag": "공예클래스",
+      "title": "가죽 키링 공예 클래스 (15~17시, 청년 30명)",
+      "where": "서울청년센터 관악 신림동쓰리룸",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202162825205313"
+    },
+    {
+      "day": 12,
+      "tag": "건강검진",
+      "title": "청년 1인가구 안심 건강검진",
+      "where": "관악구보건소 2층",
+      "url": "https://seoulzine.com/area/11620"
+    },
+    {
+      "day": 27,
+      "tag": "폐막",
+      "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
+      "where": "관악아트홀 전시실",
+      "url": "https://gfac.or.kr/site/main/performance/%EC%A0%84%EC%8B%9C/view/354"
     }
   ],
   "seasonal_spots": [
