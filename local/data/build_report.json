@@ -1,5 +1,5 @@
 {
-  "version": "20261212-1",
+  "version": "20261212-2",
   "max_html_days": 14,
   "results": [
     {
@@ -32,10 +32,10 @@
     },
     {
       "region": "boryeong",
-      "html_bytes": 222341,
+      "html_bytes": 222518,
       "ok": true,
       "issues": [],
-      "json_bytes": 53320
+      "json_bytes": 53414
     },
     {
       "region": "daegu-bangchon",
