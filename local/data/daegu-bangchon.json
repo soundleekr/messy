@@ -995,17 +995,17 @@
     },
     {
       "day": 12,
-      "tag": "소년합창",
-      "title": "파리나무십자가 소년합창단 특별초청공연(17시)",
+      "tag": "합창",
+      "title": "파리나무십자가 소년합창단 특별초청공연 (17:00, R 5만·S 3만)",
       "where": "아양아트센터 아양홀",
-      "url": "https://www.welfarehello.com/community/hometownNews/%EB%8C%80%EA%B5%AC-12%EC%9B%94-%EA%B3%B5%EC%97%B0-%EB%B0%8F-%EC%A0%84%EC%8B%9C-%EC%B6%94%EC%B2%9C-%EB%8F%99%EA%B5%AC-%EC%95%84%EC%96%91%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-12%EC%9B%94-%EB%AC%B8%ED%99%94%EC%9D%BC%EC%A0%95--cb28bd77-02aa-4954-915b-ed0be20c64c3"
+      "url": "https://thisweekend.events/events/kr%3Akopis%3APF304281"
     },
     {
       "day": 13,
       "tag": "작가만남",
-      "title": "신천도서관 김태일 작가와의 만남",
-      "where": "신천도서관 4층 강좌실",
-      "url": "https://daeguzine.com/area/27140"
+      "title": "신천도서관 김태일 작가와의 만남 (10~12시, 접수 마감)",
+      "where": "신천도서관 4층",
+      "url": "https://daeguzine.com/6601"
     },
     {
       "day": 20,
@@ -1019,7 +1019,7 @@
       "tag": "가습기체험",
       "title": "신암2동 작은도서관 크리스마스 가습기 만들기",
       "where": "신암2동 작은도서관",
-      "url": "https://daeguzine.com/area/27140"
+      "url": "https://daeguzine.com/events"
     },
     {
       "ym": "2026-09",
@@ -1098,38 +1098,10 @@
     },
     {
       "day": 12,
-      "tag": "합창",
-      "title": "파리나무십자가 소년합창단 특별초청공연 (17:00)",
-      "where": "아양아트센터 아양홀",
-      "url": "https://thisweekend.events/events/kr%3Akopis%3APF304281"
-    },
-    {
-      "day": 12,
       "tag": "가족체험",
       "title": "동구립도서관 ‘우리가족 빛나는 겨울’ A·B반 (접수 12/11 14시 마감)",
       "where": "동구립도서관",
       "url": "https://ibol.kr/w/%EB%8C%80%EA%B5%AC-%EB%8F%99%EA%B5%AC"
-    },
-    {
-      "day": 13,
-      "tag": "작가만남",
-      "title": "신천도서관 김태일 작가와의 만남 (10~12시, 접수 12/11 18시 마감)",
-      "where": "신천도서관 4층",
-      "url": "https://daeguzine.com/events"
-    },
-    {
-      "day": 23,
-      "tag": "가습기체험",
-      "title": "신암2동 작은도서관 크리스마스 가습기 만들기",
-      "where": "신암2동 작은도서관",
-      "url": "https://daeguzine.com/events"
-    },
-    {
-      "day": 12,
-      "tag": "합창",
-      "title": "파리나무십자가 소년합창단 특별초청공연 (17:00, R 5만·S 3만)",
-      "where": "아양아트센터 아양홀",
-      "url": "https://thisweekend.events/events/kr%3Akopis%3APF304281"
     },
     {
       "day": 12,
@@ -1137,13 +1109,6 @@
       "title": "아양갤러리 〈2027 정미년 양 그림 展〉 (무료·상시)",
       "where": "아양아트센터",
       "url": "https://www.ayangarts.or.kr/"
-    },
-    {
-      "day": 13,
-      "tag": "작가만남",
-      "title": "신천도서관 김태일 작가와의 만남 (10~12시, 접수 마감)",
-      "where": "신천도서관 4층",
-      "url": "https://daeguzine.com/6601"
     },
     {
       "day": 21,

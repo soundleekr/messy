@@ -1020,8 +1020,8 @@
     {
       "day": 12,
       "tag": "도서관",
-      "title": "배방도서관 마임동화 ‘구름치기’(14시) · 음봉도서관 〈해리포터〉(15시)",
-      "where": "배방도서관 · 음봉어울샘도서관",
+      "title": "배방도서관 마임동화 ‘구름치기’(14시) · 탕정온샘 백수린 작가(14시)",
+      "where": "배방도서관 · 탕정온샘도서관",
       "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
@@ -1034,15 +1034,15 @@
     {
       "day": 18,
       "tag": "합창단",
-      "title": "아산시립합창단 제43회 정기연주회 Gloria(무료 19:30) · 전시 마감",
-      "where": "아산아트홀 · 나와YOU 온양점",
+      "title": "아산시립합창단 제43회 정기연주회 Gloria (19:30·무료)",
+      "where": "아산아트홀",
       "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
       "day": 19,
       "tag": "지중해축제",
-      "title": "2026 지중해마을 크리스마스 축제 개막 · 가족뮤지컬 〈콧구멍을 후비면〉",
-      "where": "아산 지중해마을 · 도고아트홀",
+      "title": "2026 지중해마을 크리스마스 축제 (11~16시)",
+      "where": "지중해마을 화합의 광장",
       "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
@@ -1120,27 +1120,6 @@
       "url": "https://culture.asan.go.kr/_culture/new/developer/m_board/m_board.asp?genre=01&tb_nm=tbl_business_culture_art"
     },
     {
-      "day": 12,
-      "tag": "도서관",
-      "title": "배방도서관 송년행사 & 음봉어울샘 영화 상영(15시)",
-      "where": "배방·음봉도서관",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
-      "day": 18,
-      "tag": "합창단",
-      "title": "아산시립합창단 제43회 정기연주회 Gloria (19:30·무료)",
-      "where": "아산아트홀",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
-      "day": 19,
-      "tag": "지중해축제",
-      "title": "2026 지중해마을 크리스마스 축제 개막 (12/19~20)",
-      "where": "아산 지중해마을",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
       "day": 10,
       "tag": "도로개통",
       "title": "읍내리지내교차로 개통 (09시, 서부남로~온양순환로 직결)",
@@ -1156,16 +1135,9 @@
     },
     {
       "day": 12,
-      "tag": "도서관",
-      "title": "배방도서관 마임동화 ‘구름치기’(14시)·탕정온샘 백수린 작가(14시)·음봉어울샘 영화(15시)",
-      "where": "아산시립도서관 3곳",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
-      "day": 12,
       "tag": "트리숲",
       "title": "지중해마을 크리스마스 트리숲·포토존 개장 (~2027/1/31)",
-      "where": "아산 지중해마을",
+      "where": "아산 탕정 지중해마을",
       "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
@@ -1176,32 +1148,11 @@
       "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
-      "day": 19,
-      "tag": "지중해축제",
-      "title": "2026 지중해마을 크리스마스 축제 (11~16시)",
-      "where": "지중해마을 화합의 광장",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
       "day": 12,
       "tag": "착공식",
       "title": "충청권 메가프로젝트 착공식 (삼성 온양캠퍼스 5라인)",
       "where": "삼성전자 온양캠퍼스",
       "url": "https://www.asan.go.kr/media/"
-    },
-    {
-      "day": 12,
-      "tag": "트리숲",
-      "title": "지중해마을 크리스마스 트리숲·포토존 개장 (~2027/1/31)",
-      "where": "아산 탕정 지중해마을",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
-    },
-    {
-      "day": 12,
-      "tag": "도서관",
-      "title": "배방도서관 마임동화 ‘구름치기’(14시) · 탕정온샘 백수린 작가(14시)",
-      "where": "배방도서관 · 탕정온샘도서관",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
     },
     {
       "day": 12,

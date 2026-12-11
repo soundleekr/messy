@@ -1068,8 +1068,8 @@
     {
       "day": 12,
       "tag": "COLOR MATCH",
-      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시)",
-      "where": "관악아트홀",
+      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시, 접수 마감)",
+      "where": "관악아트홀 전시실",
       "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
     },
     {
@@ -1089,7 +1089,7 @@
     {
       "day": 27,
       "tag": "폐막",
-      "title": "관악아트페어 〈미술에 진심 3050〉 폐막",
+      "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
       "where": "관악아트홀 전시실",
       "url": "https://gfac.or.kr/site/main/performance/%EC%A0%84%EC%8B%9C/view/354"
     },
@@ -1105,34 +1105,6 @@
       "tag": "신청마감",
       "title": "COLOR MATCH 참가 신청 마감 (12/12 무료 프로그램)",
       "where": "관악아트홀",
-      "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
-    },
-    {
-      "day": 12,
-      "tag": "COLOR MATCH",
-      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시, 접수 마감)",
-      "where": "관악아트홀",
-      "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
-    },
-    {
-      "day": 19,
-      "tag": "ART DATE",
-      "title": "미술관 소개팅 ART DATE (14~16시)",
-      "where": "관악아트홀 전시실",
-      "url": "https://gfac.or.kr/site/main/archive/post/art-date-%EB%AF%B8%EC%88%A0%EA%B4%80-%EC%86%8C%EA%B0%9C%ED%8C%85-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-12-14"
-    },
-    {
-      "day": 27,
-      "tag": "폐막",
-      "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
-      "where": "관악아트홀 전시실",
-      "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354"
-    },
-    {
-      "day": 12,
-      "tag": "COLOR MATCH",
-      "title": "퍼스널컬러로 발견하는 나만의 작품 (10~12시, 접수 마감)",
-      "where": "관악아트홀 전시실",
       "url": "https://gfac.or.kr/site/main/performance/EVENT/view/356"
     },
     {
@@ -1155,13 +1127,6 @@
       "title": "청년 1인가구 안심 건강검진",
       "where": "관악구보건소 2층",
       "url": "https://seoulzine.com/area/11620"
-    },
-    {
-      "day": 27,
-      "tag": "폐막",
-      "title": "관악아트페어 〈미술에 진심 3050〉 폐막 (무료)",
-      "where": "관악아트홀 전시실",
-      "url": "https://gfac.or.kr/site/main/performance/%EC%A0%84%EC%8B%9C/view/354"
     }
   ],
   "seasonal_spots": [

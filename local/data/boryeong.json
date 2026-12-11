@@ -987,9 +987,9 @@
     {
       "day": 24,
       "tag": "바다축제",
-      "title": "대천겨울바다사랑축제 개막(무료) & 특별안전점검 종료",
+      "title": "대천겨울바다사랑축제 개막 (~12/27, 무료)",
       "where": "대천해수욕장 머드광장",
-      "url": "https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?cntntsNm=%EB%8C%80%EC%B2%9C%EA%B2%A8%EC%9A%B8%EB%B0%94%EB%8B%A4%EC%82%AC%EB%9E%91%EC%B6%95%EC%A0%9C&fstvlCntntsId=3e01f08f-0d81-473e-9e41-338253f60c6f"
+      "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090"
     },
     {
       "day": 25,
@@ -1067,74 +1067,11 @@
       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432125"
     },
     {
-      "day": 12,
-      "tag": "실용교육",
-      "title": "2027 새해농업인 실용교육 사전신청 접수",
-      "where": "보령시농업기술센터",
-      "url": "https://www.brcn.go.kr/kor.do"
-    },
-    {
-      "day": 24,
-      "tag": "바다축제",
-      "title": "대천겨울바다사랑축제 개막 (~12/27, 무료)",
-      "where": "대천해수욕장 머드광장",
-      "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090"
-    },
-    {
       "day": 13,
       "tag": "가족공연",
       "title": "신데렐라 공연 (사전 11,900원·현장 35,000원)",
       "where": "보령문화의전당 대강당",
       "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
-    },
-    {
-      "day": 13,
-      "tag": "가족공연",
-      "title": "신데렐라 공연 (사전 11,900원·현장 35,000원)",
-      "where": "보령문화의전당 대강당",
-      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
-    },
-    {
-      "day": 12,
-      "tag": "무료공연",
-      "title": "시립도서관 살롱뮤지컬 (14:00, 무료·접수 12/11 18시 마감)",
-      "where": "보령시립도서관 대강당",
-      "url": "https://www.brcn.go.kr/lib/front/index.php?g_page=event&m_page=event02&siteCode=ST01"
-    },
-    {
-      "day": 12,
-      "tag": "장날",
-      "title": "웅천시장 5일장",
-      "where": "보령 웅천읍 장터4길",
-      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
-    },
-    {
-      "day": 13,
-      "tag": "가족공연",
-      "title": "신데렐라 공연 (사전 11,900원·현장 35,000원)",
-      "where": "보령문화의전당 대강당",
-      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
-    },
-    {
-      "day": 13,
-      "tag": "장날",
-      "title": "동부시장·보령중앙시장 5일장",
-      "where": "보령 구상가길·중앙시장1길",
-      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
-    },
-    {
-      "day": 16,
-      "tag": "전시마감",
-      "title": "한·루마니아 국제현대미술교류전 마감 (무료)",
-      "where": "보령문화의전당 기획전시실",
-      "url": "https://thisweekend.events/weekend/chungnam"
-    },
-    {
-      "day": 12,
-      "tag": "무료공연",
-      "title": "시립도서관 살롱뮤지컬 ‘크리스마스 선물로 목걸이가…’ (14:00, 무료)",
-      "where": "보령시립도서관 대강당",
-      "url": "https://www.brcn.go.kr/lib/front/index.php?act=lecture_view&day=20261212&g_page=event&m_page=event02&leCode=1691&lgCode=27&siteCode=ST01"
     },
     {
       "day": 12,
@@ -1151,11 +1088,18 @@
       "url": "https://www.daecheon.net/calendar"
     },
     {
-      "day": 13,
-      "tag": "가족공연",
-      "title": "신데렐라 공연 (사전 11,900원·현장 35,000원)",
-      "where": "보령문화의전당 대강당",
-      "url": "https://mwohaji.com/%EB%B3%B4%EB%A0%B9/"
+      "day": 16,
+      "tag": "전시마감",
+      "title": "한·루마니아 국제현대미술교류전 마감 (무료)",
+      "where": "보령문화의전당 기획전시실",
+      "url": "https://thisweekend.events/weekend/chungnam"
+    },
+    {
+      "day": 12,
+      "tag": "무료공연",
+      "title": "시립도서관 살롱뮤지컬 ‘크리스마스 선물로 목걸이가…’ (14:00, 무료)",
+      "where": "보령시립도서관 대강당",
+      "url": "https://www.brcn.go.kr/lib/front/index.php?act=lecture_view&day=20261212&g_page=event&m_page=event02&leCode=1691&lgCode=27&siteCode=ST01"
     }
   ],
   "seasonal_spots": [

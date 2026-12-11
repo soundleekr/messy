@@ -1052,13 +1052,6 @@
     {
       "day": 9,
       "tag": "무료공연",
-      "title": "동탄남성합창단 정기연주회 (전석 초대)",
-      "where": "반석아트홀",
-      "url": "https://local.runmore.dev/hwaseong/events"
-    },
-    {
-      "day": 9,
-      "tag": "무료공연",
       "title": "만세구여성합창단 제1회 정기연주회 (전석 초대)",
       "where": "누림아트홀",
       "url": "https://local.runmore.dev/hwaseong/events"
@@ -1066,7 +1059,7 @@
     {
       "day": 12,
       "tag": "무료전시",
-      "title": "‘시선의 기록’ 전시 개막 (~12/18, 무료)",
+      "title": "‘시선의 기록’ 개막 (~12/18, 무료)",
       "where": "화성열린문화예술공간 제1전시실",
       "url": "http://has.hcf.or.kr/allexhibition/?idx=169"
     },
@@ -1097,20 +1090,6 @@
       "title": "화성레이스 (봉담2생태체육공원·주변 도로 혼잡)",
       "where": "화성 봉담2생태체육공원",
       "url": "https://haengsamaru.com/region/gyeonggi/hwaseong-si"
-    },
-    {
-      "day": 12,
-      "tag": "무료전시",
-      "title": "‘시선의 기록’ 개막 (~12/18, 무료)",
-      "where": "화성열린문화예술공간 제1전시실",
-      "url": "http://has.hcf.or.kr/allexhibition/?idx=169"
-    },
-    {
-      "day": 12,
-      "tag": "기획공연",
-      "title": "김대진 with Rising Artist II (17:00, 전석 3만 원)",
-      "where": "반석아트홀",
-      "url": "https://hdmc.hcf.or.kr/hdmc/215?action=read&action-value=41222&page=1"
     },
     {
       "day": 12,

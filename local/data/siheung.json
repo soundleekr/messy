@@ -1053,16 +1053,16 @@
     {
       "day": 11,
       "tag": "오페라",
-      "title": "시흥아트센터 국립오페라단 〈라트라비아타〉 (12/11~12)",
+      "title": "국립오페라단 〈라 트라비아타〉 1일차",
       "where": "시흥아트센터",
-      "url": "https://www.siheung.go.kr/sac/main.do"
+      "url": "https://ggzine.com/events?m=2026-12"
     },
     {
       "day": 12,
       "tag": "오페라",
-      "title": "시흥아트센터 국립오페라단 〈라트라비아타〉 2일차",
-      "where": "시흥아트센터",
-      "url": "https://www.siheung.go.kr/sac/main.do"
+      "title": "국립오페라단 〈라 트라비아타〉 2일차 (15:00)",
+      "where": "시흥아트센터 대공연장",
+      "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pRo=115&pSeq=78761"
     },
     {
       "day": 16,
@@ -1074,9 +1074,9 @@
     {
       "day": 18,
       "tag": "스케이트",
-      "title": "거북섬 야외 스케이트장·눈썰매장 개장 (59일간)",
-      "where": "거북섬 웨이브파크 앞 광장",
-      "url": "https://www.kyeonggi.com/article/20261125580410"
+      "title": "거북섬 야외 스케이트장·눈썰매장 개장 (~2027/2/14)",
+      "where": "거북섬 웨이브파크 앞",
+      "url": "https://local.runmore.dev/siheung/events"
     },
     {
       "day": 20,
@@ -1147,32 +1147,11 @@
       "url": "https://ggzine.com/17225"
     },
     {
-      "day": 11,
-      "tag": "오페라",
-      "title": "국립오페라단 〈라 트라비아타〉 1일차",
-      "where": "시흥아트센터",
-      "url": "https://ggzine.com/events?m=2026-12"
-    },
-    {
-      "day": 12,
-      "tag": "오페라",
-      "title": "〈라 트라비아타〉 2일차 & 솔내극장 매직쇼",
-      "where": "시흥아트센터·솔내아트센터",
-      "url": "https://ggzine.com/events?m=2026-12"
-    },
-    {
       "day": 16,
       "tag": "무료영화",
       "title": "솔내극장 <메리 포핀스 리턴즈>·<해피 피트>",
       "where": "솔내아트센터",
       "url": "https://ggzine.com/17225"
-    },
-    {
-      "day": 18,
-      "tag": "스케이트",
-      "title": "거북섬 스케이트장·눈썰매장 개장 (면적 41% 확대)",
-      "where": "거북섬 웨이브파크 앞",
-      "url": "https://www.shjn.co.kr/news/articleView.html?idxno=90315"
     },
     {
       "day": 29,
@@ -1212,16 +1191,9 @@
     {
       "day": 12,
       "tag": "무료영화",
-      "title": "솔내극장 〈폴라 익스프레스〉(17:00)·매직쇼(18:40) 무료",
+      "title": "솔내극장 〈폴라 익스프레스〉(17:00)·마술사 LK 매직쇼(18:40) 무료",
       "where": "솔내아트센터 솔내홀",
       "url": "https://ggzine.com/17225"
-    },
-    {
-      "day": 12,
-      "tag": "오페라",
-      "title": "국립오페라단 〈라 트라비아타〉 2일차 (15:00, 유료)",
-      "where": "시흥아트센터",
-      "url": "https://local.runmore.dev/siheung/events"
     },
     {
       "day": 16,
@@ -1229,27 +1201,6 @@
       "title": "시흥시립합창단 정기연주회(12/17 무료) 사전예약 마감",
       "where": "시흥시청 늠내홀",
       "url": "https://www.kyeonggi.com/article/20261210580441"
-    },
-    {
-      "day": 18,
-      "tag": "스케이트",
-      "title": "거북섬 야외 스케이트장·눈썰매장 개장 (~2027/2/14)",
-      "where": "거북섬 웨이브파크 앞",
-      "url": "https://local.runmore.dev/siheung/events"
-    },
-    {
-      "day": 12,
-      "tag": "무료영화",
-      "title": "솔내극장 〈폴라 익스프레스〉(17:00)·마술사 LK 매직쇼(18:40) 무료",
-      "where": "솔내아트센터 솔내홀",
-      "url": "https://ggzine.com/17225"
-    },
-    {
-      "day": 12,
-      "tag": "오페라",
-      "title": "국립오페라단 〈라 트라비아타〉 2일차 (15:00)",
-      "where": "시흥아트센터 대공연장",
-      "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pRo=115&pSeq=78761"
     },
     {
       "day": 12,
