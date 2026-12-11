@@ -1,5 +1,5 @@
 {
-  "version": "20261212-2",
+  "version": "20261212-3",
   "max_html_days": 14,
   "results": [
     {
@@ -25,10 +25,10 @@
     },
     {
       "region": "asan",
-      "html_bytes": 230120,
+      "html_bytes": 230104,
       "ok": true,
       "issues": [],
-      "json_bytes": 56930
+      "json_bytes": 56914
     },
     {
       "region": "boryeong",
