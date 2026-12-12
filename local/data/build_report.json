@@ -25,24 +25,24 @@
     },
     {
       "region": "asan",
-      "html_bytes": 251858,
+      "html_bytes": 251729,
       "ok": true,
       "issues": [],
-      "json_bytes": 61356
+      "json_bytes": 61342
     },
     {
       "region": "boryeong",
-      "html_bytes": 243750,
+      "html_bytes": 243929,
       "ok": true,
       "issues": [],
-      "json_bytes": 57208
+      "json_bytes": 57348
     },
     {
       "region": "daegu-bangchon",
-      "html_bytes": 243688,
+      "html_bytes": 243748,
       "ok": true,
       "issues": [],
-      "json_bytes": 56462
+      "json_bytes": 56502
     },
     {
       "region": "gwanak-sillim",
