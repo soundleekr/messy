@@ -1,9 +1,141 @@
 {
   "region": "goyang",
   "name": "고양시",
-  "updated": "2026-12-12T07:40:00+09:00",
-  "days_count": 8,
+  "updated": "2026-12-13T07:20:00+09:00",
+  "days_count": 9,
   "days": [
+    {
+      "date": "2026-12-13",
+      "label": "12/13(일)",
+      "lede": "고양도 <b>흐림, 1~8℃</b>로 비는 없고 미세먼지는 ‘좋음’입니다. 오늘 <b>고양아람누리 갤러리누리에서 〈어린이의 현대미술 실험〉이 개막(10~18시·무료, 월요일 휴관)</b>하고, <b>킨텍스 코믹월드 WINTER 2026은 오늘 마지막 날(11~17시 30분)</b>입니다. 일산호수공원 <b>해움의 키네틱 3인전은 일·월 휴관</b>이라 오늘은 쉬고 내일 다시 문을 엽니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "코믹월드 WINTER 2026 오늘 폐막…킨텍스 제1전시장",
+          "source": "한국관광공사 · 로컬",
+          "time": "12/13(일) 11:00~17:30",
+          "summary": [
+            "12일 개막한 동인 행사가 13일 오후 5시 30분까지 이어집니다.",
+            "사전예매 7,000원·현장 10,000원으로 전 연령이 관람할 수 있습니다. 주말 킨텍스는 주차가 혼잡해 대중교통이 편합니다."
+          ],
+          "url": "https://local.runmore.dev/goyang/events",
+          "icon": "🎪"
+        },
+        {
+          "cat": "culture",
+          "title": "갤러리누리 〈어린이의 현대미술 실험〉 오늘 개막…무료",
+          "source": "고양문화재단",
+          "time": "12/13~12/17 · 10:00~18:00",
+          "summary": [
+            "고양아람누리 갤러리누리 제5전시장에서 어린이의 시선으로 현대미술을 소개하는 전시가 열립니다.",
+            "관람료는 무료이고 월요일만 휴관해 주말과 평일 모두 볼 수 있습니다. 입장은 17시 30분까지입니다."
+          ],
+          "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "life",
+          "title": "‘고양고양이’ 우표·그림엽서 14일부터 사전 판매",
+          "source": "고양특례시",
+          "time": "12/14~12/31 사전 판매",
+          "summary": [
+            "중부대·경인지방우정청과 협력해 나만의 우표 1종과 컴백·신년 기념 그림엽서 2종을 만들었습니다.",
+            "우표·엽서 각 1,000매 한정으로 온라인 신청이나 고양일산우체국 방문으로 구매하며, 배송은 2027년 1월 18일부터입니다."
+          ],
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbs.do?q_bbsCode=1090&q_bbscttSn=20261210091658834",
+          "icon": "✉️"
+        },
+        {
+          "cat": "life",
+          "title": "고양시, 군집·수상드론 산업 육성 본격화",
+          "source": "고양특례시",
+          "time": "12/10 보도",
+          "summary": [
+            "시가 여러 대를 동시에 운용하는 군집드론과 수상드론 산업을 지역 미래산업으로 키웁니다.",
+            "미래산업과를 중심으로 실증과 기업 지원을 이어간다는 계획입니다."
+          ],
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090",
+          "icon": "🛸"
+        },
+        {
+          "cat": "life",
+          "title": "고양시의회, 31일 정례회 마무리…2027년 예산안 처리",
+          "source": "고양특례시의회",
+          "time": "12/10 본회의",
+          "summary": [
+            "10일 제4차 본회의로 제309회 제2차 정례회를 마치고 내년 예산안과 행정사무감사 결과보고서를 처리했습니다.",
+            "의회는 12월 15~18일 제310회 임시회를 열어 올해 의정활동을 마무리합니다."
+          ],
+          "url": "https://www.goyangcouncil.go.kr/kr/pressBBSview.do?uid=16149F51C000D21324083A2015364C63",
+          "icon": "🏛️"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "고양문화재단"
+          ],
+          "title": "갤러리누리 〈어린이의 현대미술 실험〉 오늘 개막 (무료)",
+          "points": [
+            [
+              "기간",
+              "12/13~12/17 · 10:00~18:00 (월 휴관)"
+            ],
+            [
+              "장소",
+              "고양아람누리 갤러리누리 제5전시장"
+            ]
+          ],
+          "source": "고양문화재단",
+          "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813",
+          "icon": "🎨"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "해움 · 새들"
+          ],
+          "title": "해움 《Re/Dis-sonance》는 일·월 휴관…화~토 10~17시",
+          "points": [
+            [
+              "기간",
+              "~12/19 · 무료 관람"
+            ],
+            [
+              "참고",
+              "오늘(일)은 휴관, 평일에 다시 관람 가능"
+            ]
+          ],
+          "source": "고양시 보도자료",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3072209",
+          "icon": "🎐"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-insta",
+            "킨텍스"
+          ],
+          "title": "코믹월드 오늘 마지막 날…17시 30분까지",
+          "points": [
+            [
+              "시간",
+              "12/13(일) 11:00~17:30"
+            ],
+            [
+              "팁",
+              "현장 구매 10,000원 · 대중교통 권장"
+            ]
+          ],
+          "source": "한국관광공사 · 로컬",
+          "url": "https://local.runmore.dev/goyang/events",
+          "icon": "🎪"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "label": "12/12(토)",
@@ -1142,10 +1274,10 @@
     },
     {
       "day": 13,
-      "tag": "전시개막",
-      "title": "‘어린이의 현대미술 실험’ 개막 (~12/17)",
-      "where": "갤러리누리",
-      "url": "https://www.artgy.or.kr/EH/EH0201L.ASPX"
+      "tag": "무료전시",
+      "title": "갤러리누리 〈어린이의 현대미술 실험〉 개막 (~12/17, 무료)",
+      "where": "고양아람누리 갤러리누리",
+      "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813"
     },
     {
       "day": 14,
@@ -1181,6 +1313,13 @@
       "title": "능곡 5일장 (매월 2·7·12·17·22·27일)",
       "where": "덕양구 능곡로 12-9 일대",
       "url": "https://mwohaji.com/%EA%B3%A0%EC%96%91/"
+    },
+    {
+      "day": 13,
+      "tag": "코믹월드",
+      "title": "코믹월드 WINTER 2026 마지막 날 (11:00~17:30)",
+      "where": "킨텍스 제1전시장",
+      "url": "https://local.runmore.dev/goyang/events"
     }
   ],
   "seasonal_spots": [

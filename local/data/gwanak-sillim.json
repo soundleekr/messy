@@ -1,9 +1,141 @@
 {
   "region": "gwanak-sillim",
   "name": "관악구 신림",
-  "updated": "2026-12-12T07:40:00+09:00",
-  "days_count": 8,
+  "updated": "2026-12-13T07:20:00+09:00",
+  "days_count": 9,
   "days": [
+    {
+      "date": "2026-12-13",
+      "label": "12/13(일)",
+      "lede": "서울 관악은 <b>흐림, 2~8℃</b>로 비는 없고 미세먼지는 ‘좋음’입니다. 오늘 <b>관악아트홀 관악아트페어 〈미술에 진심 3050〉(수~일 10~18시·무료·12/27까지)</b>과 <b>남서울미술관 《적응의 역학》(토·일 10~18시·무료)</b>이 문을 엽니다. 한낮 8℃로 걷기 무난해 <b>별빛내린천 산책</b>을 곁들이기 좋고, 관악산 숲 프로그램은 화~토 운영이라 오늘은 쉽니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "life",
+          "title": "신대방역 일대 복합 역세권 재편…주민 의견 17일까지",
+          "source": "연합뉴스 · 관악구",
+          "time": "12/3~12/17 열람공고",
+          "summary": [
+            "신림동 518-1 일대 5만6,000㎡를 상업·업무가 어우러진 역세권으로 바꾸는 지구단위계획안이 열람 중입니다.",
+            "특별계획가능구역 2곳, 물막이판 의무화, 신대방역~도림천 보행 연결이 담겼습니다. 의견은 17일까지 냅니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261206029200004",
+          "icon": "🏙️"
+        },
+        {
+          "cat": "culture",
+          "title": "남서울미술관 《적응의 역학》…주말에도 무료 관람",
+          "source": "서울시립미술관",
+          "time": "12/9~2027/4/11 · 토·일 10~18시",
+          "summary": [
+            "낯선 환경에 적응하며 변하는 ‘가소성’을 주제로 작가 9명(팀)의 작품 19점을 소개합니다.",
+            "관람료는 무료이고 월요일과 1월 1일만 휴관합니다. 입장은 마감 1시간 전까지입니다."
+          ],
+          "url": "https://tamtamnewsletter.com/issues/2026-12-11/gwanak",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "life",
+          "title": "관악S밸리, 3자 협력으로 창업기업 자금 부담 덜어",
+          "source": "관악구",
+          "time": "12/9~12/11 보도",
+          "summary": [
+            "구가 관악S밸리 성장 지원을 위해 선도적 3자 협력을 맺고 자금 부담을 낮추는 지원에 나섰습니다.",
+            "성과 공유와 공동사업까지 이어가며 창업 생태계를 넓힌다는 계획입니다."
+          ],
+          "url": "https://www.gwanak.go.kr/site/gwanak/area/areaList.do?cateCont=Area04",
+          "icon": "🚀"
+        },
+        {
+          "cat": "culture",
+          "title": "서울대 화요음악회, 15일 19시…전석 무료 선착순",
+          "source": "관악탐탐",
+          "time": "12/15(화) 19:00",
+          "summary": [
+            "서울대 음대 49동 콘서트홀에서 모차르트·슈베르트와 베르디 〈리골레토〉 장면을 들려줍니다.",
+            "전석 무료·예약 없이 당일 선착순 입장이며 공연 15분 전부터 들어갈 수 있습니다."
+          ],
+          "url": "https://tamtamnewsletter.com/issues/2026-12-11/gwanak",
+          "icon": "🎻"
+        },
+        {
+          "cat": "life",
+          "title": "관악구 시민환경대학 18기 마무리…누적 수료생 1천 명 육박",
+          "source": "관악구",
+          "time": "12/11 보도",
+          "summary": [
+            "구가 제18기 시민환경대학을 마치고 누적 수료생이 1,000명에 가까워졌다고 밝혔습니다.",
+            "기후·환경 교육을 주민에게 확산한 성과로 평가됩니다."
+          ],
+          "url": "https://www.gwanak.go.kr/site/gwanak/area/areaList.do?cateCont=Area04",
+          "icon": "🌱"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "관악문화재단"
+          ],
+          "title": "관악아트페어 〈미술에 진심 3050〉 오늘 관람 (무료)",
+          "points": [
+            [
+              "시간",
+              "수~일 10:00~18:00 · 월·화 휴관"
+            ],
+            [
+              "장소",
+              "관악아트홀 전시실 (신림로3길 35)"
+            ]
+          ],
+          "source": "관악문화재단",
+          "url": "https://gfac.or.kr/site/main/performance/EXHIBITION/view/354",
+          "icon": "🎨"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "서울시립미술관"
+          ],
+          "title": "남서울미술관 《적응의 역학》 주말 무료 (10~18시)",
+          "points": [
+            [
+              "기간",
+              "~2027.4.11 · 월요일 휴관"
+            ],
+            [
+              "위치",
+              "남부순환로 2076 (사당역 인근)"
+            ]
+          ],
+          "source": "서울시립미술관",
+          "url": "https://tamtamnewsletter.com/issues/2026-12-11/gwanak",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "관악산 산림여가"
+          ],
+          "title": "관악산 겨울 숲 산책·편백 족욕은 화~토…12/26까지",
+          "points": [
+            [
+              "참가",
+              "무료 · 서울시 공공서비스예약에서 신청"
+            ],
+            [
+              "참고",
+              "오늘(일)은 미운영, 평일·토요일 이용"
+            ]
+          ],
+          "source": "관악탐탐",
+          "url": "https://tamtamnewsletter.com/issues/2026-12-11/gwanak",
+          "icon": "🌲"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "label": "12/12(토)",
@@ -1127,6 +1259,13 @@
       "title": "청년 1인가구 안심 건강검진",
       "where": "관악구보건소 2층",
       "url": "https://seoulzine.com/area/11620"
+    },
+    {
+      "day": 13,
+      "tag": "무료전시",
+      "title": "남서울미술관 《적응의 역학》 주말 무료 관람 (10~18시)",
+      "where": "서울시립 남서울미술관 2층",
+      "url": "https://tamtamnewsletter.com/issues/2026-12-11/gwanak"
     }
   ],
   "seasonal_spots": [
