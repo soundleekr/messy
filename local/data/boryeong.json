@@ -1,9 +1,129 @@
 {
   "region": "boryeong",
   "name": "보령시",
-  "updated": "2026-12-13T07:20:00+09:00",
-  "days_count": 9,
+  "updated": "2026-12-14T07:20:00+09:00",
+  "days_count": 10,
   "days": [
+    {
+      "date": "2026-12-14",
+      "label": "12/14(월)",
+      "lede": "보령은 <b>이슬비, 5~8℃·강수확률 83%</b>로 하루 종일 우산이 필요합니다. 오늘은 <b>주산오일장이 서는 날</b>이지만 비를 피하려면 <b>보령시청 1층 로비 업사이클링 아트전(12/30까지·무료)</b>이 낫습니다. <b>보령문화의전당은 월요일 휴관</b>이고, 24일 대천겨울바다사랑축제 개막은 D-10입니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "비 오는 월요일엔 시청 로비 전시…업사이클링 아트전 30일까지 무료",
+          "source": "프레스뉴스 · 보령시",
+          "time": "12/7~12/30 · 무료",
+          "summary": [
+            "‘순환의 미학, 웰니스 도시를 세우다’를 주제로 폐자원 조형 작품 14점을 시청 1층 로비에서 무료로 봅니다.",
+            "보령문화의전당 기획전시실은 월요일 휴관이라 오늘은 시청 로비 쪽이 실내 코스로 맞습니다."
+          ],
+          "url": "https://pressna.com/news/newsview.php?ncode=1065572348579773",
+          "icon": "♻️"
+        },
+        {
+          "cat": "shop",
+          "title": "오늘(14일)은 주산장…보령 오일장 장날 안내",
+          "source": "대천넷",
+          "time": "12/14(월)",
+          "summary": [
+            "날짜 끝자리로 서는 오일장은 14일 주산장, 16일 오천장, 17일 웅천장, 18일 대천장 순서로 이어집니다.",
+            "오늘은 이슬비 예보(강수확률 86%)라 장보러 갈 때 우산과 미끄럼에 유의하세요."
+          ],
+          "url": "https://www.daecheon.net/oiljang",
+          "icon": "🧺"
+        },
+        {
+          "cat": "life",
+          "title": "보령시·대천1동 등 12월 셋째주 주간행사계획(12/14~20) 공개",
+          "source": "보령시 · 대천1동",
+          "time": "12/14~12/20",
+          "summary": [
+            "보령시와 읍면동이 12월 셋째 주 주간행사계획을 게시했습니다.",
+            "대천1동은 11일 게시한 주간행사계획(12.14~12.20) 파일로 세부 일정을 안내하고 있습니다."
+          ],
+          "url": "https://www.brcn.go.kr/mobile/news/BBSMSTR_000000000263/sub03_01/selectArticle.do?bbsId=BBSMSTR_000000000318&nttId=199802",
+          "icon": "🗓️"
+        },
+        {
+          "cat": "culture",
+          "title": "대천겨울바다사랑축제 24일 개막…겨울바다 조명은 1/10까지",
+          "source": "문화체육관광부",
+          "time": "12/24~12/27 · 무료",
+          "summary": [
+            "대천해수욕장 머드광장에서 크리스마스 전야에 맞춰 겨울바다축제가 열리고 입장은 무료입니다.",
+            "야간 경관조명은 축제가 끝난 뒤에도 내년 1월 10일까지 이어집니다."
+          ],
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090",
+          "icon": "🌊"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "보령시"
+          ],
+          "title": "오늘 같은 비 오는 날 무료 실내 전시",
+          "points": [
+            [
+              "시청",
+              "업사이클링 아트전 · 12/30까지 · 무료"
+            ],
+            [
+              "휴관",
+              "보령문화의전당은 월요일 휴관"
+            ]
+          ],
+          "source": "보령시 · 프레스뉴스",
+          "url": "https://pressna.com/news/newsview.php?ncode=1065572348579773",
+          "icon": "♻️"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "대천넷"
+          ],
+          "title": "12/14 주산오일장, 5일장 흐름",
+          "points": [
+            [
+              "오늘",
+              "주산장 (12/14)"
+            ],
+            [
+              "이어서",
+              "16일 오천장 · 17일 웅천장 · 18일 대천장"
+            ]
+          ],
+          "source": "대천넷",
+          "url": "https://www.daecheon.net/calendar",
+          "icon": "🧺"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "보령시"
+          ],
+          "title": "대천겨울바다사랑축제 D-10 (12/24~27)",
+          "points": [
+            [
+              "장소",
+              "대천해수욕장 머드광장"
+            ],
+            [
+              "참고",
+              "야간 경관조명은 2027.1.10까지"
+            ]
+          ],
+          "source": "문화체육관광부",
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090",
+          "icon": "🌊"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "label": "12/13(일)",
@@ -1232,6 +1352,20 @@
       "title": "시립도서관 살롱뮤지컬 ‘크리스마스 선물로 목걸이가…’ (14:00, 무료)",
       "where": "보령시립도서관 대강당",
       "url": "https://www.brcn.go.kr/lib/front/index.php?act=lecture_view&day=20261212&g_page=event&m_page=event02&leCode=1691&lgCode=27&siteCode=ST01"
+    },
+    {
+      "day": 14,
+      "tag": "오일장",
+      "title": "주산오일장 장날 (이슬비 5~8℃)",
+      "where": "보령 주산면",
+      "url": "https://www.daecheon.net/oiljang"
+    },
+    {
+      "day": 14,
+      "tag": "무료전시",
+      "title": "보령시청 1층 로비 업사이클링 아트전 (12/30까지·무료)",
+      "where": "보령시청 로비",
+      "url": "https://pressna.com/news/newsview.php?ncode=1065572348579773"
     }
   ],
   "seasonal_spots": [
