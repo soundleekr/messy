@@ -1,9 +1,120 @@
 {
   "region": "boryeong",
   "name": "보령시",
-  "updated": "2026-12-14T07:20:00+09:00",
-  "days_count": 10,
+  "updated": "2026-12-15T07:50:00+09:00",
+  "days_count": 11,
   "days": [
+    {
+      "date": "2026-12-15",
+      "label": "12/15(화)",
+      "lede": "보령은 <b>흐리고 약한 비, 4~8℃·강수확률 60%</b>로 7개 지역 중 비 가능성이 가장 높습니다. 실내 위주로 <b>보령문화의전당 한·루마니아 국제현대미술교류전(09~18시·무료·16일까지)</b>과 <b>시립도서관 화요일 프로그램</b>이 오늘 열립니다. <b>12/24 개막 대천겨울바다사랑축제는 D-9</b>입니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "보령서 한·루마니아 현대미술 75점…16일까지, 무료",
+          "source": "트래블아이 · 보령시",
+          "time": "12/3~12/16 · 09:00~18:00",
+          "summary": [
+            "제11회 대한민국·루마니아 국제현대미술교류전이 보령문화의전당 기획전시실에서 열리고 있습니다.",
+            "양국 작가 75점을 선보이며 관람료는 무료, 매주 월요일만 휴관이라 오늘(화) 관람할 수 있습니다. 전시 마지막 주입니다."
+          ],
+          "url": "https://traveli.net/traveli/article-1796343199202-8b1f2b6f",
+          "icon": "🗿"
+        },
+        {
+          "cat": "culture",
+          "title": "시립도서관 화요일엔 ‘그림책 여행’과 ‘퇴근 후 책수다’",
+          "source": "보령시도서관",
+          "time": "12/15(화) 프로그램 운영일",
+          "summary": [
+            "보령시립도서관 12월 행사일정에 15일은 ‘그림책 여행’과 ‘퇴근 후 책수다’가 잡혀 있습니다.",
+            "두 강좌는 12월에 종강을 앞두고 있습니다. 도서관 휴관일은 12/18(금)·12/25(금)이며 화요일은 정상 운영입니다."
+          ],
+          "url": "https://www.brcn.go.kr/lib/front/index.php?day=15&g_page=event&m_page=event01&month=12&year=2026",
+          "icon": "📖"
+        },
+        {
+          "cat": "life",
+          "title": "2027 섬비엔날레 지역상생 임대부스 운영자 모집, 오늘 마감",
+          "source": "충남진 · 보령시",
+          "time": "12/1~12/15 접수",
+          "summary": [
+            "원산도해수욕장 주차장 일원에서 열리는 2027 제1회 섬비엔날레의 체험·판매 부스 운영자를 오늘까지 모집합니다.",
+            "체험 부스 월 100만 원, 판매 부스 월 80만 원 조건입니다. 마감일이 오늘이라 관심이 있다면 서둘러야 합니다."
+          ],
+          "url": "https://chungnamzine.com/events",
+          "icon": "🏝️"
+        },
+        {
+          "cat": "safety",
+          "title": "보령시보건소, 한파 취약계층 방문건강관리 2월까지 강화",
+          "source": "데일리한국",
+          "time": "2026.12~2027.2",
+          "summary": [
+            "전문 인력 30명이 취약계층 3,000명과 경로당 413개소를 대상으로 기초검사와 건강상태 점검을 진행합니다.",
+            "한랭질환·낙상 예방교육과 함께 한파 특보 시 고위험군 안부 전화·모니터링도 병행합니다."
+          ],
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434987",
+          "icon": "🧣"
+        },
+        {
+          "cat": "culture",
+          "title": "대천겨울바다 사랑축제 24일 개막…4일간 공연·불꽃쇼",
+          "source": "보령머드축제 · 문화체육관광부",
+          "time": "12/24~12/27 · 입장 무료(일부 유료)",
+          "summary": [
+            "24일 ‘솔로다방’(19시)을 시작으로 25일 박기영의 ‘러블리투어’, 26일 김광진의 ‘패블리투어’와 21시 불꽃쇼, 27일 ‘키즈데이’가 이어집니다.",
+            "체험·먹거리 행사는 24~26일 13~20시, 27일 10~15시 운영하며 체험 일부는 유료입니다. 공연은 선착순 무료 입장입니다."
+          ],
+          "url": "https://mudfestival.or.kr/festival/schedule/view?level=2&menuNo=11",
+          "icon": "🎆"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "보령축제관광재단"
+          ],
+          "title": "야간경관 ‘빛의 로맨스’ 24일 점등…1월 10일까지",
+          "points": [
+            [
+              "기간",
+              "2026.12.24~2027.1.10 · 머드광장·보령머드테마파크 일원"
+            ],
+            [
+              "점등",
+              "18:00~05:00 · 24일 17:40 점등식"
+            ]
+          ],
+          "source": "보령머드축제",
+          "url": "https://mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
+          "icon": "✨"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "보령시"
+          ],
+          "title": "보령시립합창단, 대천애육원 찾아가는 음악회",
+          "points": [
+            [
+              "일시",
+              "12/11 대천애육원 · 소프라노 노하희 특별출연"
+            ],
+            [
+              "나눔",
+              "제30회 정기연주회 기부 라면 전달"
+            ]
+          ],
+          "source": "데일리한국",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434987",
+          "icon": "🎶"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "12/14(월)",
@@ -1238,10 +1349,10 @@
     },
     {
       "day": 24,
-      "tag": "바다축제",
-      "title": "대천겨울바다사랑축제 개막 (~12/27, 무료)",
-      "where": "대천해수욕장 머드광장",
-      "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=8&pSeq=12090"
+      "tag": "겨울축제",
+      "title": "2026 대천겨울바다 사랑축제 개막 (~12/27)",
+      "where": "보령머드테마파크·머드광장",
+      "url": "https://mudfestival.or.kr/festival/schedule/view?level=2&menuNo=11"
     },
     {
       "day": 25,
@@ -1366,6 +1477,20 @@
       "title": "보령시청 1층 로비 업사이클링 아트전 (12/30까지·무료)",
       "where": "보령시청 로비",
       "url": "https://pressna.com/news/newsview.php?ncode=1065572348579773"
+    },
+    {
+      "day": 15,
+      "tag": "무료전시",
+      "title": "한·루마니아 국제현대미술교류전 (09~18시·무료·12/16까지)",
+      "where": "보령문화의전당 기획전시실",
+      "url": "https://traveli.net/traveli/article-1796343199202-8b1f2b6f"
+    },
+    {
+      "day": 15,
+      "tag": "모집마감",
+      "title": "2027 제1회 섬비엔날레 지역상생 임대부스 운영자 모집 마감",
+      "where": "원산도해수욕장 일원",
+      "url": "https://chungnamzine.com/events"
     }
   ],
   "seasonal_spots": [

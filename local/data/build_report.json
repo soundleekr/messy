@@ -1,55 +1,55 @@
 {
-  "version": "20261214-1",
+  "version": "20261215-1",
   "max_html_days": 14,
   "results": [
     {
       "region": "siheung",
-      "html_bytes": 288721,
+      "html_bytes": 315376,
       "ok": true,
       "issues": [],
-      "json_bytes": 74236
+      "json_bytes": 82663
     },
     {
       "region": "goyang",
-      "html_bytes": 273142,
+      "html_bytes": 298032,
       "ok": true,
       "issues": [],
-      "json_bytes": 66740
+      "json_bytes": 74042
     },
     {
       "region": "hwaseong",
-      "html_bytes": 269169,
+      "html_bytes": 293358,
       "ok": true,
       "issues": [],
-      "json_bytes": 64927
+      "json_bytes": 71687
     },
     {
       "region": "asan",
-      "html_bytes": 273069,
+      "html_bytes": 298053,
       "ok": true,
       "issues": [],
-      "json_bytes": 67060
+      "json_bytes": 74371
     },
     {
       "region": "boryeong",
-      "html_bytes": 264908,
+      "html_bytes": 287413,
       "ok": true,
       "issues": [],
-      "json_bytes": 62879
+      "json_bytes": 68967
     },
     {
       "region": "daegu-bangchon",
-      "html_bytes": 264363,
+      "html_bytes": 286975,
       "ok": true,
       "issues": [],
-      "json_bytes": 61877
+      "json_bytes": 68313
     },
     {
       "region": "gwanak-sillim",
-      "html_bytes": 268361,
+      "html_bytes": 292477,
       "ok": true,
       "issues": [],
-      "json_bytes": 63615
+      "json_bytes": 70083
     }
   ],
   "failed": []

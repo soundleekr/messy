@@ -1,9 +1,141 @@
 {
   "region": "goyang",
   "name": "고양시",
-  "updated": "2026-12-14T07:20:00+09:00",
-  "days_count": 10,
+  "updated": "2026-12-15T07:50:00+09:00",
+  "days_count": 11,
   "days": [
+    {
+      "date": "2026-12-15",
+      "label": "12/15(화)",
+      "lede": "고양은 <b>흐림에 낮 한때 약한 비, 3~8℃·강수확률 41%</b>, 미세먼지 ‘좋음’입니다. 오늘은 <b>갤러리누리 〈어린이의 현대미술 실험〉(10~18시·무료)</b>, <b>어울림미술관 〈작은 허락, 긴 호흡〉(16일까지)</b>, <b>일산호수공원 해움·새들 《Re/Dis-sonance》(화~토 10~17시)</b> 세 전시가 모두 화요일에 문을 엽니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "갤러리누리 〈어린이의 현대미술 실험〉, 17일까지 무료 관람",
+          "source": "고양문화재단",
+          "time": "12/13~12/17 · 10:00~18:00",
+          "summary": [
+            "고양아람누리 갤러리누리 제5전시장에서 어린이의 현대미술 작업을 소개하는 기획전이 무료로 열립니다.",
+            "매주 월요일만 휴관이라 오늘(화)은 관람할 수 있습니다. 전시 종료가 17일(목)이라 남은 관람일이 사흘뿐입니다."
+          ],
+          "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813",
+          "icon": "🎨"
+        },
+        {
+          "cat": "culture",
+          "title": "어울림미술관 〈작은 허락, 긴 호흡〉 내일(16일)까지",
+          "source": "고양문화재단 · 런모어 로컬",
+          "time": "12/10~12/16",
+          "summary": [
+            "고양어울림누리 어울림미술관에서 열리는 단체전으로, 마지막 날을 하루 앞두고 있습니다.",
+            "관람 시간은 공식 안내에서 확인이 필요하며(확인 필요), 월요일 휴관이라 오늘은 정상 운영일입니다."
+          ],
+          "url": "https://local.runmore.dev/goyang/events",
+          "icon": "🖌️"
+        },
+        {
+          "cat": "culture",
+          "title": "일산호수공원 해움·새들 《Re/Dis-sonance》 — 화~토만 여는 무료 전시",
+          "source": "경기문화재단 지지씨 · 경기진",
+          "time": "12/4~12/19 · 화수목금토 10:00~17:00",
+          "summary": [
+            "고양시 예술창작공간 해움 윈도우갤러리에서 양정은 작가의 입주작가 프로젝트 전시가 무료로 열립니다.",
+            "일요일·월요일 휴관이라 오늘(화)과 내일 모두 관람 가능하며, 19일(토)에 끝납니다."
+          ],
+          "url": "https://ggzine.com/17642",
+          "icon": "🔊"
+        },
+        {
+          "cat": "culture",
+          "title": "킨텍스 옆 현대 모터스튜디오 고양, ‘Winter Town Drive’ 겨울마을로 변신",
+          "source": "경기진",
+          "time": "12월 운영 · 실내 전시",
+          "summary": [
+            "현대 모터스튜디오 고양이 자동차·로봇·어린이 체험을 한자리에서 만나는 실내 겨울 나들이 공간으로 꾸며졌습니다.",
+            "1층은 ‘Winter Town Drive’ 전시, 2층과 지하 주차장에서는 고성능차와 추억의 차량을 볼 수 있습니다. 운영 시간·휴관일·입장료는 공식 안내 확인이 필요합니다(확인 필요)."
+          ],
+          "url": "https://ggzine.com/area/41280",
+          "icon": "🚗"
+        },
+        {
+          "cat": "life",
+          "title": "아람미술관 스페인 거장전, 내년 2월 21일까지 계속",
+          "source": "고양문화재단 전시일정",
+          "time": "2026.10.21~2027.2.21",
+          "summary": [
+            "피카소·미로·달리의 그래픽 아트를 모은 기획전이 고양시립 아람미술관에서 열리고 있습니다.",
+            "같은 미술관의 〈상상공작소〉(12/30까지·참가비 1만 원)와 〈작품탐구생활〉(12/27까지)도 함께 운영 중입니다. 관람료·운영 시간은 공식 안내를 확인하세요(확인 필요)."
+          ],
+          "url": "https://m.artgy.or.kr/Ticket/Exhibition/IndexMonthly",
+          "icon": "🖼️"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "고양문화재단"
+          ],
+          "title": "내일(16일) 아람음악당 ‘콘서트 오페라 카르멘’",
+          "points": [
+            [
+              "공연",
+              "12/16(수) 고양아람누리 아람음악당 · 초등학생 이상"
+            ],
+            [
+              "요금",
+              "R석 12만 원 / S석 9만 원 / A석 7만 원 / B석 4만 원"
+            ]
+          ],
+          "source": "고양문화재단",
+          "url": "https://local.runmore.dev/goyang/events",
+          "icon": "🎭"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "고양시립 화정도서관"
+          ],
+          "title": "19일 독서동아리 축제 ‘책은 핑계고’ (13:30)",
+          "points": [
+            [
+              "프로그램",
+              "독서토론 · 김애란 작가 북토크 · 음악회 · 인생책 교환"
+            ],
+            [
+              "장소",
+              "고양시립 화정도서관 1층·지하1층"
+            ]
+          ],
+          "source": "언론 보도 · 고양시",
+          "url": "https://ggzine.com/area/41280",
+          "icon": "📚"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "킨텍스"
+          ],
+          "title": "18~20일 킨텍스 대형 행사 3건…주말 주변 혼잡",
+          "points": [
+            [
+              "일정",
+              "던파 페스티벌(제2전시장 10홀) · 이찬원 콘서트(제1전시장 5홀)"
+            ],
+            [
+              "참고",
+              "19~20일 문구전 2026 겨울도 제2전시장에서 함께 열립니다"
+            ]
+          ],
+          "source": "언론 보도 · 킨텍스",
+          "url": "https://local.runmore.dev/goyang/events",
+          "icon": "🎪"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "label": "12/14(월)",
@@ -1454,6 +1586,34 @@
       "title": "갤러리누리 〈어린이의 현대미술 실험〉 월요일 휴관 (15일 재개)",
       "where": "고양아람누리",
       "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813"
+    },
+    {
+      "day": 15,
+      "tag": "무료전시",
+      "title": "갤러리누리 〈어린이의 현대미술 실험〉 (10~18시·무료·12/17까지)",
+      "where": "고양아람누리 갤러리누리",
+      "url": "https://m.artgy.or.kr/Ticket/Performance/Details?performanceId=10813"
+    },
+    {
+      "day": 15,
+      "tag": "무료전시",
+      "title": "해움·새들 《Re/Dis-sonance》 (화~토 10~17시·무료)",
+      "where": "고양시 예술창작공간 해움",
+      "url": "https://ggzine.com/17642"
+    },
+    {
+      "day": 16,
+      "tag": "오페라",
+      "title": "고양월드클래식 콘서트 오페라 〈카르멘〉 (아람음악당)",
+      "where": "고양아람누리 아람음악당",
+      "url": "https://local.runmore.dev/goyang/events"
+    },
+    {
+      "day": 19,
+      "tag": "독서축제",
+      "title": "2026 고양 독서동아리 축제 〈책은 핑계고〉 (13:30)",
+      "where": "고양시립 화정도서관",
+      "url": "https://local.runmore.dev/goyang/events"
     }
   ],
   "seasonal_spots": [
