@@ -1,9 +1,153 @@
 {
   "region": "hwaseong",
   "name": "화성시",
-  "updated": "2026-12-15T07:20:00+09:00",
-  "days_count": 11,
+  "updated": "2026-12-16T07:25:00+09:00",
+  "days_count": 12,
   "days": [
+    {
+      "date": "2026-12-16",
+      "label": "12/16(수)",
+      "lede": "화성은 <b>비, 4~6℃·강수확률 100%</b>, 미세먼지 ‘좋음’입니다. 오늘 <b>화성열린문화예술공간 〈낯선 기도〉가 개막</b>해 〈시선의 기록〉과 함께 볼 수 있고, <b>매향리 평화기념관 기획전은 오늘 마지막 날</b>입니다. 낮에는 <b>홍성수 교수 인권 토크콘서트(13:30·무료)</b>가 열립니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "화성열린문화예술공간 〈낯선 기도〉 오늘 개막 — 23일까지",
+          "source": "화성시문화관광재단 문화캘린더",
+          "time": "12/16~12/23 · 제2전시실",
+          "summary": [
+            "화성열린문화예술공간 제2전시실에서 〈낯선 기도〉가 오늘 개막해 23일까지 이어집니다.",
+            "같은 공간 제1전시실에서는 〈시선의 기록〉이 18일까지 함께 열려 두 전시를 한 번에 볼 수 있습니다. 관람 시간·휴관일은 재단 안내 확인이 필요합니다(확인 필요)."
+          ],
+          "url": "https://local.runmore.dev/hwaseong/events",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "culture",
+          "title": "매향리 평화기념관 〈점과 선에서 공간으로〉 오늘 마지막 날",
+          "source": "화성시문화관광재단",
+          "time": "11/18~12/16",
+          "summary": [
+            "매향리 평화기념관 1층 다목적실에서 열린 기획전시가 오늘(16일)로 끝납니다.",
+            "비 오는 수요일 실내 관람지로, 관람료와 운영 시간은 기념관 안내에서 확인해야 합니다(확인 필요)."
+          ],
+          "url": "https://local.runmore.dev/hwaseong/events",
+          "icon": "🕊️"
+        },
+        {
+          "cat": "culture",
+          "title": "인권×민주시민 토크콘서트 — 오늘 13:30, 홍성수 교수",
+          "source": "화성특례시 보도자료",
+          "time": "12/16(수) 13:30 · 무료",
+          "summary": [
+            "화성시민대학에서 ‘차별하지 않는다는 착각’을 주제로 홍성수 교수 강연과 대담·질의응답이 열립니다. 대상은 화성시민 30명으로 선착순 모집이었습니다.",
+            "정원이 30명으로 작아 사전 접수가 마감됐을 수 있습니다(잔여석 확인 필요)."
+          ],
+          "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261211090338030",
+          "icon": "⚖️"
+        },
+        {
+          "cat": "life",
+          "title": "‘특정건축물 정리 특별조치법’ 내일(17일) 시행 — 18개월 한시",
+          "source": "화성특례시 보도자료",
+          "time": "2026.12.17~2028.6.16",
+          "summary": [
+            "2023년 말 기준 완공된 다세대·단독·다가구주택 등 주거용 위반건축물에 사용승인 기회가 주어집니다. 신청은 관할 구청 도시건축과와 만세구 현장민원실에서 받습니다.",
+            "시는 건축과에 ‘특정건축물 지원센터’를 열고 대상·절차를 안내합니다. 과태료 부과기준은 향후 조례 개정 사항을 확인해야 합니다."
+          ],
+          "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261215083245622",
+          "icon": "🏠"
+        },
+        {
+          "cat": "life",
+          "title": "동탄트램 1단계 실시설계 착수 — 2027년 하반기 본공사 목표",
+          "source": "화성특례시 보도자료 · 아시아타임즈",
+          "time": "12/15 착수보고회",
+          "summary": [
+            "화성특례시가 동탄트램 1단계 실시설계 착수보고회를 열고 2027년 하반기 본공사 착공 목표를 밝혔습니다.",
+            "같은 날 청년·창업 분야 정책간담회 ‘더 큰 화성, 내일을 말하다’가 열렸고, 18일 돌봄·복지, 22일 소상공인 간담회가 예정돼 있습니다."
+          ],
+          "url": "https://www.asiatime.co.kr/article/20261215500249",
+          "icon": "🚋"
+        },
+        {
+          "cat": "culture",
+          "title": "동탄 한음 청소년오케스트라 창단연주회 — 내일(17일) 전석 무료",
+          "source": "화성시문화관광재단",
+          "time": "12/17(목) 누림아트홀 · 전석 무료",
+          "summary": [
+            "‘음악으로 잇다, 마음으로 닿다’를 주제로 동탄 한음 청소년오케스트라 창단연주회가 누림아트홀에서 열립니다.",
+            "전석 무료로 안내되며 좌석 확보 방법은 재단 안내 확인이 필요합니다(확인 필요)."
+          ],
+          "url": "https://local.runmore.dev/hwaseong/events",
+          "icon": "🎻"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "화성시문화관광재단"
+          ],
+          "title": "오늘 개막 〈낯선 기도〉 + 〈시선의 기록〉",
+          "points": [
+            [
+              "기간",
+              "〈낯선 기도〉 12/16~12/23 · 〈시선의 기록〉 12/12~12/18"
+            ],
+            [
+              "장소",
+              "화성열린문화예술공간 제1·2전시실"
+            ]
+          ],
+          "source": "화성시문화관광재단",
+          "url": "https://local.runmore.dev/hwaseong/events",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "화성특례시"
+          ],
+          "title": "청년 생활체육 ‘화성인의 생존운동’ 28일까지 모집",
+          "points": [
+            [
+              "대상",
+              "19~39세 청년 · 참가비 전액 무료"
+            ],
+            [
+              "신청",
+              "12/15~12/28 · 종목별 무작위 추첨"
+            ]
+          ],
+          "source": "화성특례시 보도자료",
+          "url": "https://www.asiatime.co.kr/article/20261215500249",
+          "icon": "🏃"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-insta",
+            "화성 아이랑"
+          ],
+          "title": "비 오는 날 아이와 실내 — 어린이문화센터·전시장",
+          "points": [
+            [
+              "실내",
+              "화성시 어린이문화센터(봉담)"
+            ],
+            [
+              "전시",
+              "〈계절이 잠드는 시간-달의 잔상〉 12/31까지"
+            ]
+          ],
+          "source": "런모어 로컬 · 화성시",
+          "url": "https://local.runmore.dev/hwaseong/events",
+          "icon": "🧒"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "12/15(화)",
@@ -1534,9 +1678,44 @@
     {
       "day": 22,
       "tag": "무료전시",
-      "title": "화성 청년작가전 〈MARSLOOK〉 (~12/31·무료)",
-      "where": "동탄아트스페이스·아트스퀘어",
+      "title": "화성 청년작가전 〈MARSLOOK〉 (~12/31)",
+      "where": "동탄아트스페이스·동탄아트스퀘어",
       "url": "https://local.runmore.dev/hwaseong/events"
+    },
+    {
+      "day": 16,
+      "tag": "무료강연",
+      "title": "인권×민주시민 토크콘서트 홍성수 교수 (13:30·무료·30명)",
+      "where": "화성시민대학",
+      "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261211090338030"
+    },
+    {
+      "day": 16,
+      "tag": "마감전시",
+      "title": "매향리 평화기념관 〈점과 선에서 공간으로〉 마지막 날",
+      "where": "매향리 평화기념관 1층",
+      "url": "https://local.runmore.dev/hwaseong/events"
+    },
+    {
+      "day": 17,
+      "tag": "무료공연",
+      "title": "동탄 한음 청소년오케스트라 창단연주회 (전석 무료)",
+      "where": "누림아트홀",
+      "url": "https://local.runmore.dev/hwaseong/events"
+    },
+    {
+      "day": 17,
+      "tag": "시행",
+      "title": "특정건축물 정리 특별조치법 시행 (~2028.6.16)",
+      "where": "화성특례시 관할 구청",
+      "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261215083245622"
+    },
+    {
+      "day": 19,
+      "tag": "북토크",
+      "title": "차미경 작가 북토크 ‘기울어진 스크린’ (11:00·무료)",
+      "where": "화성시민대학 계단강의실",
+      "url": "https://www.hscity.go.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1051&q_bbscttSn=20261210094239415"
     }
   ],
   "seasonal_spots": [

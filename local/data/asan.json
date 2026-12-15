@@ -1,9 +1,153 @@
 {
   "region": "asan",
   "name": "아산시",
-  "updated": "2026-12-15T07:20:00+09:00",
-  "days_count": 11,
+  "updated": "2026-12-16T07:25:00+09:00",
+  "days_count": 12,
   "days": [
+    {
+      "date": "2026-12-16",
+      "label": "12/16(수)",
+      "lede": "아산은 <b>비, 4~6℃·강수확률 100%</b>, 미세먼지 ‘좋음’입니다. 오늘은 <b>온마루 결과전 《존재의 기록》(화~토 10~18시·무료)</b>이 열리는 회차이고, <b>여해나루 〈우리 안의 이순신〉 미디어아트(동절기 10~18시)</b>와 <b>모나밸리 무료 전시 2종(10~22시·10~18시)</b>도 실내 관람이 가능합니다. 비를 피해 카페와 전시를 함께 도는 하루가 좋겠습니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "온마루 《존재의 기록》 오늘 관람 가능 — 19일까지",
+          "source": "아산문화재단 · 아산에서 뭐하지?",
+          "time": "12/2~12/19 · 화~토 10:00~18:00 · 무료",
+          "summary": [
+            "장애예술창작공간 온마루 결과전이 송곡 은행나무 창작마루 1층 전시실에서 열립니다. 오늘이 운영 회차에 들어 있고 무료입니다.",
+            "일·월 휴관이라 오늘과 17·18·19일에 관람할 수 있습니다."
+          ],
+          "url": "https://asanwhat.kr/content/program/culture-411",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "culture",
+          "title": "여해나루 〈우리 안의 이순신〉 — 동절기 10~18시 미디어아트",
+          "source": "이순신관광체험센터 여해나루",
+          "time": "12/31까지 · 화~일 10:00~18:00",
+          "summary": [
+            "이순신관광체험센터 여해나루 1층 미디어아트홀에서 상설 미디어아트가 운영됩니다. 12~3월 동절기에는 18시까지 단축 운영하고 월요일 휴관입니다.",
+            "비 오는 날 실내 관람지로 적합하며 관람료는 공식 안내 확인이 필요합니다(확인 필요)."
+          ],
+          "url": "https://yeohaenaru.asan.go.kr/main/index.php?m_id=39&board=notice&act=view&id=72",
+          "icon": "⚓"
+        },
+        {
+          "cat": "culture",
+          "title": "모나밸리 무료 전시 2종 — 오근표 개인전(10~22시)·이철진 초대개인전(10~18시)",
+          "source": "모나밸리 · 아산에서 뭐하지?",
+          "time": "12월~2027년 1월 · 무료",
+          "summary": [
+            "모나밸리 갤러리 카페에서 오근표 개인전이 1월 31일까지 10~22시, 갤러리 홀 2·3·4층에서 이철진 초대개인전이 1월 17일까지 10~18시 열립니다.",
+            "두 전시 모두 실내 관람으로 안내돼 비 오는 날 카페와 함께 들르기 좋습니다."
+          ],
+          "url": "https://www.monavalley.co.kr/Board/bbs/board.JERY.php?bbsPage=exhibition&state=current&wr_id=89",
+          "icon": "🎨"
+        },
+        {
+          "cat": "life",
+          "title": "배방 도시침수 대응사업 4년 만에 준공 — 시간당 81.1mm 대응",
+          "source": "연합뉴스 · 아산시",
+          "time": "12/15 준공 발표",
+          "summary": [
+            "2017~2018년 집중호우로 침수 피해가 났던 배방읍 구령리·공수리·북수리 일대에 국비 등 482억 원을 투입해 배수시설을 확충했습니다.",
+            "이제 시간당 81.1mm(50년 빈도) 강우에 대응하는 배수체계를 갖췄고, 시는 하수관로 정비와 빗물받이 점검을 이어갑니다."
+          ],
+          "url": "https://www.yna.co.kr/view/AKR20261215043300063",
+          "icon": "🌊"
+        },
+        {
+          "cat": "life",
+          "title": "한들물빛 복합체육문화센터 건립 본격화 — 2030년 준공 목표",
+          "source": "아산시 미디어",
+          "time": "12/11 캠코 위탁협약 · 사업비 490억 원",
+          "summary": [
+            "탕정면 매곡리 일원에 수영장·다목적체육관·작은도서관·키즈앤맘센터를 갖춘 연면적 7,700㎡ 규모 복합센터를 짓습니다.",
+            "아산시가 한국자산관리공사와 공유재산 위탁개발 계약을 맺어 사업계획부터 설계·공사까지 추진합니다."
+          ],
+          "url": "https://asan.go.kr/media/",
+          "icon": "🏗️"
+        },
+        {
+          "cat": "culture",
+          "title": "지중해마을 크리스마스 트리숲·포토존 — 점등 시간은 확인 필요",
+          "source": "아산시 관광 · 아산에서 뭐하지?",
+          "time": "12월 상설 · 점등 시간 미표기",
+          "summary": [
+            "탕정 지중해마을에 크리스마스 트리숲과 포토존이 조성돼 있습니다.",
+            "점등·소등 시간이 공식 안내에 없어 방문 전 확인이 필요합니다(확인 필요). 비가 그친 뒤 저녁 산책 코스로 무난합니다."
+          ],
+          "url": "https://asanwhat.kr/content/program/asan-tour-jijunghae-tree-forest-20261212",
+          "icon": "🎄"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "아산문화재단"
+          ],
+          "title": "비 오는 수요일, 온마루 전시 마지막 주",
+          "points": [
+            [
+              "기간",
+              "12/2~12/19 · 화~토 10~18시"
+            ],
+            [
+              "비용",
+              "무료 · 일·월 휴관"
+            ]
+          ],
+          "source": "아산문화재단",
+          "url": "https://asanwhat.kr/content/program/culture-411",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "아산 핫플"
+          ],
+          "title": "12월 아산 실내 무료 코스 — 모나밸리 → 여해나루",
+          "points": [
+            [
+              "모나밸리",
+              "전시 2종 10~18시 · 갤러리 카페 22시까지"
+            ],
+            [
+              "여해나루",
+              "동절기 10~18시 · 월 휴관"
+            ]
+          ],
+          "source": "아산에서 뭐하지?",
+          "url": "https://asanwhat.kr/asan-events/2026-12/calendar",
+          "icon": "🎨"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "아산시 관광"
+          ],
+          "title": "지중해마을 트리숲·포토존, 연말 사진 명소",
+          "points": [
+            [
+              "장소",
+              "아산 탕정면 지중해마을"
+            ],
+            [
+              "참고",
+              "점등 시간 미표기 · 방문 전 확인 필요"
+            ]
+          ],
+          "source": "아산시 관광",
+          "url": "https://asanwhat.kr/content/program/asan-tour-jijunghae-tree-forest-20261212",
+          "icon": "🎄"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "12/15(화)",
@@ -1600,6 +1744,41 @@
       "title": "온마루 결과전시 《존재의 기록》 (화~토 10~18시·12/19까지)",
       "where": "송곡 은행나무 창작마루 1층",
       "url": "https://culture.asan.go.kr/_performance/developer/m_culture_set/m_index.asp?PageNo=1&category=&idx=411&m_mode=view&req_year=1"
+    },
+    {
+      "day": 16,
+      "tag": "무료전시",
+      "title": "온마루 결과전 《존재의 기록》 (화~토 10~18시·12/19까지)",
+      "where": "송곡 은행나무 창작마루 1층",
+      "url": "https://asanwhat.kr/content/program/culture-411"
+    },
+    {
+      "day": 16,
+      "tag": "미디어아트",
+      "title": "〈우리 안의 이순신〉 동절기 운영 (10~18시·월 휴관)",
+      "where": "이순신관광체험센터 여해나루",
+      "url": "https://yeohaenaru.asan.go.kr/main/index.php?m_id=39&board=notice&act=view&id=72"
+    },
+    {
+      "day": 16,
+      "tag": "무료전시",
+      "title": "모나밸리 오근표·이철진 개인전 (10~22시·10~18시)",
+      "where": "모나밸리 갤러리",
+      "url": "https://www.monavalley.co.kr/Board/bbs/board.JERY.php?bbsPage=exhibition&state=current&wr_id=90"
+    },
+    {
+      "day": 19,
+      "tag": "공연",
+      "title": "도고아트홀 12월 공연 (12/19·20·25 13:30·15:30)",
+      "where": "도고아트홀 공연장",
+      "url": "https://www.dogoarthall.co.kr/ko/020102/show/view/49/"
+    },
+    {
+      "day": 19,
+      "tag": "소장품전",
+      "title": "영인산산림박물관 소장품 공개전 《기억 記憶》 (~2027.3.31)",
+      "where": "영인산산림박물관 기획전시실",
+      "url": "https://museum.asanfmc.or.kr/museum/index.php?edu_id=47&m_cd=136"
     }
   ],
   "seasonal_spots": [
