@@ -1,9 +1,153 @@
 {
   "region": "boryeong",
   "name": "보령시",
-  "updated": "2026-12-16T07:25:00+09:00",
-  "days_count": 12,
+  "updated": "2026-12-17T07:35:00+09:00",
+  "days_count": 13,
   "days": [
+    {
+      "date": "2026-12-17",
+      "label": "12/17(목)",
+      "lede": "보령은 <b>이슬비 뒤 흐림, 4~6℃</b>, 미세먼지 ‘좋음’입니다. 어제 <b>한·루마니아 국제현대미술교류전이 폐막</b>해, 오늘 실내는 <b>보령시립도서관 ‘이문구 문학 이야기방’(월~목 9~22시)</b>과 <b>겨울 북큐레이션·원화전</b>이 대안입니다. <b>대천겨울바다 사랑축제는 24일 개막(D-7)</b>, <b>머드축제 포스터 공모는 내일 마감</b>입니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "보령시립도서관 오늘 ‘이문구 문학 이야기방’ — 금요일은 휴관",
+          "source": "보령시도서관",
+          "time": "12/17(목) · 월~목 09:00~22:00",
+          "summary": [
+            "보령시립도서관이 오늘 ‘이문구 문학 이야기방’ 프로그램을 운영합니다. 같은 기간 밀리의 서재 구독권 이벤트도 함께 진행 중입니다.",
+            "도서관은 월~목 오전 9시~밤 10시, 토·일 오전 9시~오후 6시에 문을 열고 매주 금요일과 공휴일은 휴관합니다. 비 오는 날 실내에서 시간을 보내기 좋습니다."
+          ],
+          "url": "https://www.brcn.go.kr/lib/front/index.php?day=17&g_page=event&m_page=event01&month=12&year=2026",
+          "icon": "📚"
+        },
+        {
+          "cat": "culture",
+          "title": "한·루마니아 국제현대미술교류전 폐막 — 75명 76점, 내년 불가리아로",
+          "source": "충남진",
+          "time": "12/3~12/16 · 보령문화의전당 기획전시실 1관",
+          "summary": [
+            "한국 작가 42명과 루마니아 작가 33명의 작품 76점을 모은 제11회 교류전이 어제(16일) 막을 내렸습니다. 루마니아 작품을 먼저 보고 한국 작품으로 이어지는 동선으로 꾸며졌습니다.",
+            "보령 지역 작가와 석재 조각 작품도 함께 소개됐고, 국제 교류는 2027년 10월 불가리아로 넓어질 예정입니다."
+          ],
+          "url": "https://chungnamzine.com/13866",
+          "icon": "🗿"
+        },
+        {
+          "cat": "culture",
+          "title": "대천겨울바다 사랑축제 24일 개막 · 야간경관 ‘빛의 로맨스’ D-7",
+          "source": "보령머드축제 조직위 · 충남진",
+          "time": "12/24~12/27 · 경관조명 2027.1.10까지",
+          "summary": [
+            "대천해수욕장 머드광장과 머드테마파크 일원에서 2026 대천겨울바다 사랑축제가 24일 시작해 27일까지 이어집니다.",
+            "같은 기간 야간경관시설 ‘빛의 로맨스’가 2027년 1월 10일까지 운영됩니다. 세부 프로그램과 입장 방식은 축제 공식 안내를 확인해야 합니다(확인 필요)."
+          ],
+          "url": "https://mudfestival.or.kr/festival/schedule/view?level=2&menuNo=11",
+          "icon": "🎇"
+        },
+        {
+          "cat": "life",
+          "title": "제30회 보령머드축제 포스터 디자인 공모 — 내일(18일) 마감",
+          "source": "충남진",
+          "time": "11/18~12/18 접수 · 12/23 발표",
+          "summary": [
+            "내년 30회를 맞는 보령머드축제의 포스터 디자인 공모 접수가 18일 마감됩니다.",
+            "응모 요강과 시상 내역은 충남진 행사 안내에서 확인할 수 있습니다."
+          ],
+          "url": "https://chungnamzine.com/area/44180",
+          "icon": "🎨"
+        },
+        {
+          "cat": "culture",
+          "title": "보령도서관 12월 원화전 「나와 티라노와 크리스마스」",
+          "source": "충청남도교육청통합도서관",
+          "time": "12/1~12/31 · 도서관 1층 복도",
+          "summary": [
+            "충청남도보령교육지원청보령도서관이 1층 복도에서 경혜원 작가의 그림책 원화를 전시합니다. 도서관 이용자 누구나 볼 수 있습니다.",
+            "같은 기간 보령시립도서관 어린이책마루에서는 ‘겨울아, 너를 기다렸어’ 북큐레이션이 함께 열립니다."
+          ],
+          "url": "https://lib.cne.go.kr/cop/bbs/commonBoardArticle.do?bbsGroupCode=BBSGROUP_001&bbsId=BBSMSTR_000000000015&menuId=&nttNo=783556&pageIndex=2",
+          "icon": "🦖"
+        },
+        {
+          "cat": "life",
+          "title": "소상공인 경영안정 바우처 신청·사용기한 연장",
+          "source": "보령시 시정소식",
+          "time": "12/15 안내",
+          "summary": [
+            "보령시가 소상공인 경영안정 바우처 지원사업의 신청 및 사용기한을 연장한다고 안내했습니다.",
+            "지원 대상은 2025년 연 매출 기준을 충족하는 관내 소상공인입니다. 세부 요건과 신청 방법은 시 누리집 공지에서 확인해야 합니다."
+          ],
+          "url": "https://www.brcn.go.kr/kor.do",
+          "icon": "🏪"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "보령시도서관"
+          ],
+          "title": "비 오는 목요일 도서관 프로그램",
+          "points": [
+            [
+              "오늘",
+              "‘이문구 문학 이야기방’ · 월~목 9~22시"
+            ],
+            [
+              "휴관",
+              "매주 금요일·공휴일"
+            ]
+          ],
+          "source": "보령시도서관",
+          "url": "https://www.brcn.go.kr/lib/front/index.php?day=17&g_page=event&m_page=event01&month=12&year=2026",
+          "icon": "📚"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "보령시"
+          ],
+          "title": "머드축제 포스터 공모 내일 마감",
+          "points": [
+            [
+              "접수",
+              "~12/18 · 결과발표 12/23"
+            ],
+            [
+              "주제",
+              "제30회 보령머드축제 포스터"
+            ]
+          ],
+          "source": "충남진",
+          "url": "https://chungnamzine.com/area/44180",
+          "icon": "🎨"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-insta",
+            "보령 여행"
+          ],
+          "title": "겨울 보령 미리보기 — 24일 대천겨울바다축제",
+          "points": [
+            [
+              "개막",
+              "12/24~12/27 · 머드광장"
+            ],
+            [
+              "경관조명",
+              "‘빛의 로맨스’ ~2027.1.10"
+            ]
+          ],
+          "source": "보령머드축제 · 충남진",
+          "url": "https://mudfestival.or.kr/festival/schedule/view?level=2&menuNo=11",
+          "icon": "🌊"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "label": "12/16(수)",
@@ -1648,6 +1792,20 @@
       "tag": "모집마감",
       "title": "제30회 보령머드축제 포스터 디자인 공모 마감",
       "where": "보령시 · 충남진",
+      "url": "https://chungnamzine.com/area/44180"
+    },
+    {
+      "day": 17,
+      "tag": "도서관",
+      "title": "보령시립도서관 ‘이문구 문학 이야기방’ 운영 (월~목 9~22시)",
+      "where": "보령시립도서관",
+      "url": "https://www.brcn.go.kr/lib/front/index.php?day=17&g_page=event&m_page=event01&month=12&year=2026"
+    },
+    {
+      "day": 24,
+      "tag": "경관조명",
+      "title": "야간경관시설 ‘빛의 로맨스’ 점등 (~2027.1.10)",
+      "where": "대천해수욕장 일원",
       "url": "https://chungnamzine.com/area/44180"
     }
   ],

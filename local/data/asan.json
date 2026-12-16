@@ -1,9 +1,165 @@
 {
   "region": "asan",
   "name": "아산시",
-  "updated": "2026-12-16T07:25:00+09:00",
-  "days_count": 12,
+  "updated": "2026-12-17T07:35:00+09:00",
+  "days_count": 13,
   "days": [
+    {
+      "date": "2026-12-17",
+      "label": "12/17(목)",
+      "lede": "아산은 <b>이슬비 뒤 흐림, 4~6℃</b>, 미세먼지 ‘좋음’입니다. 오늘은 <b>온마루 결과전 《존재의 기록》(화~토 10~18시·무료)</b> 회차이고, <b>여해나루 〈우리 안의 이순신〉(동절기 10~18시)</b>과 <b>모나밸리 무료 전시 2종</b>도 실내 관람이 가능합니다. 내일 <b>19:30 아산시립합창단 정기연주회 ‘Gloria’</b>가 이어집니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "culture",
+          "title": "온마루 《존재의 기록》 오늘 관람 가능 — 19일까지",
+          "source": "아산문화재단 · 아산에서 뭐하지?",
+          "time": "12/2~12/19 · 화~토 10:00~18:00 · 무료",
+          "summary": [
+            "장애예술창작공간 온마루 결과전이 송곡 은행나무 창작마루 1층 전시실(송곡남길 82-4)에서 열립니다. 오늘이 확인된 운영 회차에 들어 있고 관람료는 없습니다.",
+            "12월 회차는 15~19일이 마지막입니다. 일요일과 월요일은 휴관입니다."
+          ],
+          "url": "https://asanwhat.kr/content/program/culture-411",
+          "icon": "🖼️"
+        },
+        {
+          "cat": "culture",
+          "title": "여해나루 〈우리 안의 이순신〉 — 동절기 10~18시 미디어아트",
+          "source": "이순신관광체험센터 여해나루",
+          "time": "12/31까지 · 화~일 10:00~18:00 · 월 휴관",
+          "summary": [
+            "이순신관광체험센터 여해나루 1층 미디어아트홀에서 상설 미디어아트가 운영됩니다. 12~3월 동절기에는 오후 6시까지 단축 운영하고 월요일은 쉽니다.",
+            "비 오는 날 실내 관람지로 적합합니다. 관람료는 공식 안내에서 확인해야 합니다(확인 필요)."
+          ],
+          "url": "https://yeohaenaru.asan.go.kr/main/index.php?m_id=39&board=notice&act=view&id=72",
+          "icon": "⚓"
+        },
+        {
+          "cat": "culture",
+          "title": "모나밸리 무료 전시 2종 — 오근표(10~22시)·이철진(10~18시)",
+          "source": "모나밸리 · 아산에서 뭐하지?",
+          "time": "12월~2027년 1월 · 무료",
+          "summary": [
+            "모나밸리 갤러리 카페에서 오근표 개인전이 2027년 1월 31일까지 오전 10시~밤 10시, 갤러리 홀 2·3·4층에서 이철진 초대개인전이 1월 17일까지 오전 10시~오후 6시 열립니다.",
+            "두 전시 모두 실내 무료 관람으로 안내돼 카페와 함께 들르기 좋습니다."
+          ],
+          "url": "https://www.monavalley.co.kr/Board/bbs/board.JERY.php?bbsPage=exhibition&state=current&wr_id=89",
+          "icon": "🎨"
+        },
+        {
+          "cat": "culture",
+          "title": "청년아지트 나와YOU ‘시선이 머문 순간, 우리의 기록’ — 18일까지",
+          "source": "아산시 청년아지트 나와YOU",
+          "time": "12/1~12/18 · 온양점",
+          "summary": [
+            "청년아지트 나와YOU 온양점에서 청년들의 기록 작업을 모은 전시가 18일까지 이어집니다.",
+            "실내 무료 관람으로 안내돼 있으며, 운영 시간은 공식 안내를 확인해야 합니다(확인 필요)."
+          ],
+          "url": "https://asanwhat.kr/content/program/nawayou-exhibition-2026112821353157031",
+          "icon": "📷"
+        },
+        {
+          "cat": "life",
+          "title": "아산시, 지역먹거리 지수 2년 연속 최우수상",
+          "source": "뉴데일리 · 아산시",
+          "time": "12/16 발표 · 5년 연속 우수 지자체",
+          "summary": [
+            "농림축산식품부와 한국농수산식품유통공사가 주관한 2026년 지역먹거리 지수 평가에서 아산시가 2년 연속 최우수상을 받았습니다.",
+            "먹거리통합지원센터 기능 강화와 공공급식 활성화, 지역먹거리 직매장 운영이 높은 평가를 받았습니다."
+          ],
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/16/2026121650086.html",
+          "icon": "🥬"
+        },
+        {
+          "cat": "life",
+          "title": "아산시 종합청렴도 2등급·특별교부세 41억·읍내리지내교차로 개통",
+          "source": "아산시 미디어",
+          "time": "12/16 보도",
+          "summary": [
+            "아산시가 올해 종합청렴도 평가에서 지난해보다 두 단계 오른 2등급을 받았고, 하반기 특별교부세 41억 원도 확보했습니다.",
+            "같은 날 서부권 교통 개선을 위한 읍내리지내교차로 개통 소식과 아산페이 만족도 조사(10명 중 9명 만족) 결과도 함께 발표됐습니다."
+          ],
+          "url": "https://asan.go.kr/media/",
+          "icon": "📈"
+        },
+        {
+          "cat": "culture",
+          "title": "아산시립합창단 제43회 정기연주회 ‘Gloria’ — 내일 19:30",
+          "source": "아산에서 뭐하지? · 아산문화재단",
+          "time": "12/18(금) 19:30 · 아산아트홀",
+          "summary": [
+            "아산시평생학습관 1층 아산아트홀에서 시립합창단 제43회 정기연주회가 열립니다. 연말을 맞아 ‘Gloria’를 주제로 한 합창 무대가 준비됐습니다.",
+            "관람료와 좌석 확보 방법은 아산문화재단 안내를 확인해야 합니다(확인 필요)."
+          ],
+          "url": "https://asanwhat.kr/asan-events/2026-12/calendar",
+          "icon": "🎼"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "아산문화재단"
+          ],
+          "title": "비 오는 목요일, 온마루 전시 마지막 주",
+          "points": [
+            [
+              "기간",
+              "12/2~12/19 · 화~토 10~18시"
+            ],
+            [
+              "비용",
+              "무료 · 일·월 휴관"
+            ]
+          ],
+          "source": "아산문화재단",
+          "url": "https://asanwhat.kr/content/program/culture-411",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-insta",
+            "아산 실내 데이트"
+          ],
+          "title": "모나밸리 → 여해나루 실내 무료 코스",
+          "points": [
+            [
+              "모나밸리",
+              "전시 2종 · 갤러리 카페 22시까지"
+            ],
+            [
+              "여해나루",
+              "동절기 10~18시 · 월 휴관"
+            ]
+          ],
+          "source": "아산에서 뭐하지?",
+          "url": "https://asanwhat.kr/asan-events/2026-12/calendar",
+          "icon": "🎨"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "아산 문화"
+          ],
+          "title": "내일 저녁 시립합창단 ‘Gloria’",
+          "points": [
+            [
+              "일시",
+              "12/18 19:30 · 아산아트홀"
+            ],
+            [
+              "확인",
+              "관람료·좌석 방식은 재단 안내 필요"
+            ]
+          ],
+          "source": "아산문화재단",
+          "url": "https://asanwhat.kr/asan-events/2026-12/calendar",
+          "icon": "🎶"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "label": "12/16(수)",
@@ -1561,10 +1717,10 @@
     },
     {
       "day": 18,
-      "tag": "합창단",
-      "title": "아산시립합창단 제43회 정기연주회 Gloria (19:30·무료)",
-      "where": "아산아트홀",
-      "url": "https://asanwhat.kr/asan-events/2026-12"
+      "tag": "공연",
+      "title": "아산시립합창단 제43회 정기연주회 Gloria (19:30)",
+      "where": "아산아트홀(평생학습관 1층)",
+      "url": "https://asanwhat.kr/asan-events/2026-12/calendar"
     },
     {
       "day": 19,
@@ -1779,6 +1935,34 @@
       "title": "영인산산림박물관 소장품 공개전 《기억 記憶》 (~2027.3.31)",
       "where": "영인산산림박물관 기획전시실",
       "url": "https://museum.asanfmc.or.kr/museum/index.php?edu_id=47&m_cd=136"
+    },
+    {
+      "day": 17,
+      "tag": "무료전시",
+      "title": "온마루 결과전 《존재의 기록》 (화~토 10~18시·12/19까지)",
+      "where": "송곡 은행나무 창작마루 1층",
+      "url": "https://asanwhat.kr/content/program/culture-411"
+    },
+    {
+      "day": 17,
+      "tag": "미디어아트",
+      "title": "〈우리 안의 이순신〉 동절기 운영 (10~18시·월 휴관)",
+      "where": "이순신관광체험센터 여해나루",
+      "url": "https://yeohaenaru.asan.go.kr/main/index.php?m_id=39&board=notice&act=view&id=72"
+    },
+    {
+      "day": 17,
+      "tag": "무료전시",
+      "title": "모나밸리 오근표·이철진 개인전 (10~22시·10~18시)",
+      "where": "모나밸리 갤러리",
+      "url": "https://www.monavalley.co.kr/Board/bbs/board.JERY.php?bbsPage=exhibition&state=current&wr_id=89"
+    },
+    {
+      "day": 18,
+      "tag": "마감전시",
+      "title": "청년아지트 나와YOU ‘시선이 머문 순간, 우리의 기록’ 마지막 날",
+      "where": "청년아지트 나와YOU 온양점",
+      "url": "https://asanwhat.kr/content/program/nawayou-exhibition-2026112821353157031"
     }
   ],
   "seasonal_spots": [
