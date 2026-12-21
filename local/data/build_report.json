@@ -4,17 +4,17 @@
   "results": [
     {
       "region": "siheung",
-      "html_bytes": 458596,
+      "html_bytes": 458542,
       "ok": true,
       "issues": [],
-      "json_bytes": 157487
+      "json_bytes": 157460
     },
     {
       "region": "goyang",
-      "html_bytes": 427816,
+      "html_bytes": 427566,
       "ok": true,
       "issues": [],
-      "json_bytes": 139028
+      "json_bytes": 139018
     },
     {
       "region": "hwaseong",
@@ -39,10 +39,10 @@
     },
     {
       "region": "daegu-bangchon",
-      "html_bytes": 419843,
+      "html_bytes": 419719,
       "ok": true,
       "issues": [],
-      "json_bytes": 128211
+      "json_bytes": 128203
     },
     {
       "region": "gwanak-sillim",
