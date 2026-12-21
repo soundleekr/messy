@@ -1,9 +1,165 @@
 {
   "region": "daegu-bangchon",
   "name": "대구 방촌",
-  "updated": "2026-12-21T07:28:59+09:00",
-  "days_count": 17,
+  "updated": "2026-12-22T07:26:00+09:00",
+  "days_count": 18,
   "days": [
+    {
+      "date": "2026-12-22",
+      "label": "12/22(화)",
+      "lede": "화요일 대구는 <b>아침 -1℃, 낮 최고 7℃, 강수확률 0%</b>, 미세먼지는 ‘좋음’(신암동 PM10 25·PM2.5 18)입니다. 오늘 <b>권정호미술관 《Sincheon Christmas Art Festival》</b>이 개막(오프닝 17:00·무료)하고, <b>소요 갤러리 《무한 좌표》</b>와 <b>루나아틀리에 왕영미전</b>도 관람할 수 있습니다. 동구는 <b>자율적 내부통제 행안부 장관 표창</b>과 <b>지역사회보장계획 평가 우수기관</b> 소식을 전했습니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "life",
+          "title": "대구 동구, 자율적 내부통제 운영 행안부 장관 표창…자체감사 3년 연속 A등급",
+          "source": "대구 동구청 · 뉴시스",
+          "time": "12/21",
+          "summary": [
+            "대구 동구는 행정안전부가 주관하는 ‘2026년 공직기강 확립 자율적 내부통제 운영’ 분야에서 장관 표창을 받았습니다.",
+            "동구는 청백-e, 자기진단, 청렴마일리지 등 내부통제 시스템을 활성화해 행정 오류와 비리를 예방한 공로를 인정받았으며, 감사원 자체감사활동 심사에서도 3년 연속 A등급을 받았습니다."
+          ],
+          "url": "https://dong.daegu.kr/portal/saeol/news/view.do?mid=0201070000&newsEpctNo=11154",
+          "icon": "🏅"
+        },
+        {
+          "cat": "life",
+          "title": "대구 동구, 지역사회보장계획 시행 결과 평가 우수기관…대구시장상 수상",
+          "source": "대구 동구청",
+          "time": "12/21",
+          "summary": [
+            "대구 동구가 ‘2026년 지역복지사업평가(지역사회보장계획 시행결과 부문)’에서 우수기관으로 선정돼 대구시장상을 받았습니다.",
+            "제5기 지역사회보장계획의 8대 추진전략과 45개 세부사업을 민관 협력으로 추진한 성과를 인정받았습니다."
+          ],
+          "url": "https://dong.daegu.kr/portal/saeol/news/view.do?mid=0201070000&newsEpctNo=11153",
+          "icon": "🤝"
+        },
+        {
+          "cat": "life",
+          "title": "대구 동구, 시행 첫해 통합돌봄 성과공유회…방문운동·퇴원환자·영양식사 돌봄 사례 공유",
+          "source": "대구 동구청",
+          "time": "12/18 개최 · 12/21 보도",
+          "summary": [
+            "대구 동구가 지난 18일 구청 4층 대회의실에서 ‘함께 잇는, 동구 제대로 돌봄’을 주제로 2026년 통합돌봄 성과공유회를 열었습니다.",
+            "방문운동사업, 퇴원환자 단기집중사업, 영양식사돌봄사업 우수사례와 행정복지센터 대상자 발굴 사례를 공유하고 내년에는 의료기관 연계를 강화합니다."
+          ],
+          "url": "https://dong.daegu.kr/portal/saeol/news/view.do?mid=0201070000&newsEpctNo=11152",
+          "icon": "🩺"
+        },
+        {
+          "cat": "culture",
+          "title": "권정호미술관 《Sincheon Christmas Art Festival》 오늘 개막…92명 참여·무료",
+          "source": "권정호미술관",
+          "time": "12/22~2027.1.23 · 화~토 · 무료",
+          "summary": [
+            "권정호미술관이 오늘부터 내년 1월 23일까지 제1·2전시실에서 KAM 아카데미 연계 전시 《Sincheon Christmas Art Festival》을 엽니다.",
+            "지역 작가 90여 명과 KAM 아카데미 수료생 100여 명이 회화와 조각을 선보이며, 오늘 16:30 전시 특강과 17:00 오프닝이 열립니다. 일·월·12/25·1/1 휴관, 무료."
+          ],
+          "url": "https://kwonjunghoartmuseum.or.kr/~currently/view?article_id=6310&p=1",
+          "icon": "🎄"
+        },
+        {
+          "cat": "life",
+          "title": "대구 동구, 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업 모집",
+          "source": "대구 동구청",
+          "time": "12/21 공고",
+          "summary": [
+            "대구 동구가 중소기업 청년근로자의 주거비 부담을 덜기 위한 기숙사 임차비 지원사업 참여기업을 21일부터 모집합니다.",
+            "신청 자격과 지원 금액·기간은 동구청 보도자료와 사업 공고에서 확인할 수 있습니다."
+          ],
+          "url": "https://www.dong.daegu.kr/portal/saeol/news/list.do?mid=0201070000",
+          "icon": "🏠"
+        },
+        {
+          "cat": "safety",
+          "title": "대구 동구, 안심2동·안심4동 일대 ‘안심귀갓길’ 확대 조성",
+          "source": "대구 동구청",
+          "time": "12/21 보도자료",
+          "summary": [
+            "대구 동구가 안심2동·안심4동 일대에 안심귀갓길을 확대 조성했다고 21일 발표했습니다.",
+            "설치 구간과 조도 개선·CCTV 연계 등 세부 내용은 동구청 보도자료에서 확인할 수 있습니다(확인 필요)."
+          ],
+          "url": "https://www.dong.daegu.kr/portal/saeol/news/list.do?mid=0201070000",
+          "icon": "💡"
+        },
+        {
+          "cat": "life",
+          "title": "신암5동 말씀사랑교회 성탄박스 20상자·봉무동 손한의원 생필품 기탁…연말 나눔",
+          "source": "대구 동구청",
+          "time": "12/21",
+          "summary": [
+            "신암5동 말씀사랑교회가 이웃사랑 ‘성탄박스’ 20상자를 기탁했고, 봉무동 손한의원은 취약계층에 생필품을 전했습니다.",
+            "같은 날 동구는 2026년 원어민과 함께하는 영어체험학습을 성황리에 마쳤다고 전했습니다."
+          ],
+          "url": "https://www.dong.daegu.kr/portal/saeol/news/list.do?mid=0201070000",
+          "icon": "🎁"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-insta",
+            "인스타그램 · 대구 전시"
+          ],
+          "title": "오늘 개막 권정호미술관 《Sincheon Christmas Art Festival》 — 12/22~2027.1.23, 무료",
+          "points": [
+            [
+              "관람",
+              "화~토 · 일·월·12/25·1/1 휴관 · 무료"
+            ],
+            [
+              "오늘",
+              "전시 특강 16:30 · 오프닝 17:00 (5층)"
+            ]
+          ],
+          "source": "권정호미술관",
+          "url": "https://kwonjunghoartmuseum.or.kr/~currently/view?article_id=6310&p=1",
+          "icon": "🎄"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "아양아트센터"
+          ],
+          "title": "내일(23일) 개막 ‘정미년 새해맞이 양(羊) 그림전’ — 지역 작가 140여 명, 무료",
+          "points": [
+            [
+              "기간",
+              "12/23(수)~2027.1/10 · 10:00~19:00 · 무료"
+            ],
+            [
+              "장소",
+              "아양아트센터 아양갤러리 · 민화·연하장 무료 체험"
+            ]
+          ],
+          "source": "파이낸셜뉴스 · 뉴시스",
+          "url": "https://www.fnnews.com/news/202612171218320875",
+          "icon": "🐑"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "대구 동구 도서관"
+          ],
+          "title": "오늘 무료 전시 2곳 — 소요 갤러리 《무한 좌표》·루나아틀리에 《Sunflower Codes》",
+          "points": [
+            [
+              "소요 갤러리",
+              "《INFINITE COORDINATE》 12/15~29 · 무료"
+            ],
+            [
+              "루나아틀리에",
+              "왕영미 개인전 7/1~12/31 · 무료"
+            ]
+          ],
+          "source": "놀날 · 이번 주말",
+          "url": "https://nolnal.seotory.com/p/daegu/2026-12/",
+          "icon": "🖼️"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "12/21(월)",
@@ -2487,9 +2643,9 @@
     {
       "day": 23,
       "tag": "무료전시",
-      "title": "정미년 새해맞이 양(羊) 그림전 (~2027.1.10·10~19시·무료)",
+      "title": "정미년 새해맞이 양(羊) 그림전 개막 (12/23~2027.1.10·10~19시·무료)",
       "where": "아양아트센터 아양갤러리",
-      "url": "https://www.newsis.com/view/NISX20261217_0003913119"
+      "url": "https://www.fnnews.com/news/202612171218320875"
     },
     {
       "day": 20,
@@ -2546,6 +2702,13 @@
       "title": "최고다 호기심딱지 시즌4 ‘피사총사’ (12/25~26·아양홀)",
       "where": "아양아트센터 아양홀",
       "url": "https://mwohaji.com/%EB%8C%80%EA%B5%AC%EB%8F%99%EA%B5%AC/"
+    },
+    {
+      "day": 22,
+      "tag": "무료전시",
+      "title": "권정호미술관 《Sincheon Christmas Art Festival》 개막 (12/22~2027.1.23·무료·화~토)",
+      "where": "권정호미술관 제1·2전시실",
+      "url": "https://kwonjunghoartmuseum.or.kr/~currently/view?article_id=6310&p=1"
     }
   ],
   "seasonal_spots": [
