@@ -4,10 +4,10 @@
   "results": [
     {
       "region": "siheung",
-      "html_bytes": 466075,
+      "html_bytes": 466067,
       "ok": true,
       "issues": [],
-      "json_bytes": 168047
+      "json_bytes": 168039
     },
     {
       "region": "goyang",
