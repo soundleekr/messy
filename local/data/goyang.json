@@ -1,9 +1,207 @@
 {
   "region": "goyang",
   "name": "고양시",
-  "updated": "2026-12-31T16:20:00+09:00",
-  "days_count": 27,
+  "updated": "2027-01-01T06:20:00+09:00",
+  "days_count": 28,
   "days": [
+    {
+      "date": "2027-01-01",
+      "label": "1/1(금)",
+      "lede": "새해 첫날(금) 오전 6시 고양은 <b>-13℃(체감 -24℃)</b> 맑음이고 미세먼지는 ‘보통/좋음’(주엽동 PM10 50·PM2.5 8㎍/㎥)입니다(일출 07:47). <b>한파주의보</b>가 이어지며 낮 최고도 -6℃, 바람이 강해 체감온도는 -20℃ 안팎입니다. 눈·결빙으로 <b>행주산성 해맞이 행사는 취소돼 오늘 입장이 불가</b>하고, <b>고봉산 정상 전망대(A·B)도 1/3까지 출입이 통제</b>됩니다. <b>고양시립 아람미술관</b>은 오늘(1/1) 휴관하며, 오늘부터 <b>공동주택 종이팩 분리배출 의무화</b>가 시행됩니다. 1/4에는 민선 9기 조직개편이 이뤄집니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "news": [
+        {
+          "cat": "safety",
+          "title": "새해 첫날 한파주의보…고양 아침 -13℃(체감 -24℃), 낮 최고 -6℃·강한 바람",
+          "source": "기상청 · Apple Weather",
+          "time": "2027-01-01 06:10 기준",
+          "summary": [
+            "기상청은 1일 오전 6시 기준 경기도 전역에 한파주의보를 유지합니다. 고양은 오전 6시 -13℃(체감 -24℃)로 매우 춥고 낮 최고도 -6℃에 머뭅니다.",
+            "강풍주의보는 경기 서해안(안산·시흥·김포·평택·화성)에만 내려졌지만 서울·경기 내륙에도 순간풍속 55㎞/h의 바람이 불겠습니다. 미세먼지는 PM10 50·PM2.5 8㎍/㎥ ‘보통/좋음’(주엽동 05시)입니다."
+          ],
+          "url": "https://www.weather.go.kr/w/wnuri-fct/weather/today-warning.do",
+          "icon": "🥶"
+        },
+        {
+          "cat": "safety",
+          "title": "고양시, 고봉산 정상 전망대 1/3까지 임시 폐쇄…일출 감상 불가",
+          "source": "고양특례시",
+          "time": "12/31~1/3 통제",
+          "summary": [
+            "고양특례시가 기온 저하에 따른 결빙과 안전사고 예방을 위해 12월 31일부터 1월 3일까지 고봉산 정상 A·B 전망대 출입을 통제합니다. 통제 기간에는 새해 일출을 볼 수 없습니다.",
+            "전날 내린 눈과 한파로 산길이 얼어 있어 무리한 새벽 산행은 삼가야 합니다."
+          ],
+          "url": "https://pf.kakao.com/_ivYWT/posts",
+          "icon": "⛰️"
+        },
+        {
+          "cat": "safety",
+          "title": "행주산성 해맞이 취소에 오늘 입장 불가…시 공식 공지로 안내",
+          "source": "고양특례시 행주산성",
+          "time": "12/31 13:38 공지",
+          "summary": [
+            "고양특례시가 ‘2027년 행주산성 해맞이 행사 취소 안내’를 통해 12월 31일 강설로 안전사고 우려가 커 행사를 취소했다고 밝혔습니다. 공지에는 행주산성 입장 불가도 함께 적혀 있습니다.",
+            "사전 공연과 새해 인사, 소원성취 북치기 등 프로그램은 모두 열리지 않습니다. 방문을 계획했다면 발길을 돌려야 합니다."
+          ],
+          "url": "https://www.goyang.go.kr/haengju/user/bbs/BD_selectBbs.do?q_bbsCode=1091&q_bbscttSn=20261231133824845",
+          "icon": "🌄"
+        },
+        {
+          "cat": "life",
+          "title": "오늘부터 공동주택 종이팩 분리배출 의무화…일반 폐지와 분리해 전용 수거함으로",
+          "source": "고양특례시",
+          "time": "1/1 시행",
+          "summary": [
+            "고양특례시가 2027년 1월 1일부터 의무관리대상 공동주택을 대상으로 종이팩 별도 분리배출 제도를 시행합니다. 종이팩은 일반 폐지와 분리해 전용 수거함으로 배출해야 합니다.",
+            "시는 새 제도가 현장에 자리 잡도록 시민들의 적극적인 참여를 당부했습니다."
+          ],
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All",
+          "icon": "♻️"
+        },
+        {
+          "cat": "life",
+          "title": "고양시 일산서구보건소, 해외여행 전 중점검역관리지역·해외감염병 예방 확인 당부",
+          "source": "고양특례시",
+          "time": "12/31 보도자료",
+          "summary": [
+            "고양시 일산서구보건소가 새해 여행을 떠나는 시민에게 중점검역관리지역 여부와 해외감염병 예방수칙을 미리 확인해 달라고 당부했습니다.",
+            "보도자료는 새해 달라지는 중점검역관리지역을 확인하고 목적지별 감염병 예방에 유의할 것을 강조했습니다."
+          ],
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All",
+          "icon": "✈️"
+        },
+        {
+          "cat": "life",
+          "title": "㈜1.2.3 골프클럽, 고양시에 사랑의 성금 5,000만 원 기탁",
+          "source": "고양특례시",
+          "time": "12/31 보도자료",
+          "summary": [
+            "고양특례시 보도자료에 따르면 ㈜1.2.3 골프클럽이 지난 12월 31일 사랑의 성금 5,000만 원을 고양시에 기탁했습니다. 담당 부서는 복지정책과입니다.",
+            "시는 같은 날 공공기관 새내기·베테랑 소통 콘서트, 덕이동 민간임대주택 사업 관련 지구단위계획 제안 미수용 등도 보도자료로 알렸습니다."
+          ],
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All",
+          "icon": "💝"
+        },
+        {
+          "cat": "culture",
+          "title": "고양시립 아람미술관은 오늘(1/1) 휴관…《스페인 미술 거장전》은 2/21까지",
+          "source": "고양문화재단 · 문화포털",
+          "time": "1/1 휴관",
+          "summary": [
+            "고양시립 아람미술관이 1월 1일 휴관합니다. 피카소·미로·달리의 그래픽 작품을 모은 《스페인 미술 거장전》은 2월 21일까지 계속되므로 1월 2일부터 다시 관람할 수 있습니다.",
+            "관람료는 성인 2만 원·청소년 1만 6,000원·어린이 1만 2,000원이고 매주 월요일도 휴관합니다(2/7 휴관)."
+          ],
+          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406392",
+          "icon": "🖼️"
+        }
+      ],
+      "sns": [
+        {
+          "rank": "1",
+          "platform": [
+            "pf-comm",
+            "고양특례시 · 행주산성"
+          ],
+          "title": "오늘 행주산성 해맞이 취소·입장 불가 — 고봉산 전망대도 1/3까지 폐쇄",
+          "points": [
+            [
+              "행주산성",
+              "12/31 강설·결빙으로 해맞이 취소 · 오늘 입장 불가"
+            ],
+            [
+              "고봉산",
+              "정상 A·B 전망대 12/31~1/3 출입 통제 · 일출 감상 불가"
+            ]
+          ],
+          "source": "고양특례시",
+          "url": "https://www.goyang.go.kr/haengju/user/bbs/BD_selectBbs.do?q_bbsCode=1091&q_bbscttSn=20261231133824845",
+          "icon": "🌄"
+        },
+        {
+          "rank": "2",
+          "platform": [
+            "pf-comm",
+            "고양문화재단 · 아람미술관"
+          ],
+          "title": "오늘 아람미술관 휴관 — 《스페인 미술 거장전》 1/2부터, 2/21까지 (성인 2만 원)",
+          "points": [
+            [
+              "휴관",
+              "1/1(금) · 매주 월요일 · 2/7"
+            ],
+            [
+              "관람",
+              "화~일 10:00~18:00(입장 마감 17:00) · 청소년 1.6만·어린이 1.2만 원"
+            ]
+          ],
+          "source": "고양문화재단 · 문화포털",
+          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=406392",
+          "icon": "🖼️"
+        },
+        {
+          "rank": "3",
+          "platform": [
+            "pf-comm",
+            "고양특례시"
+          ],
+          "title": "오늘부터 공동주택 종이팩 분리배출 의무화 · 1/4 민선 9기 조직개편",
+          "points": [
+            [
+              "오늘",
+              "의무관리대상 공동주택 종이팩 별도 분리배출 시행"
+            ],
+            [
+              "1/4",
+              "AI전략담당관·안전건설국·통합돌봄과 신설 등 조직개편"
+            ]
+          ],
+          "source": "고양특례시 · 프레시안",
+          "url": "https://www.pressian.com/pages/articles/2026123110083784333",
+          "icon": "♻️"
+        },
+        {
+          "rank": "4",
+          "platform": [
+            "pf-comm",
+            "고양특례시"
+          ],
+          "title": "해외여행 전 확인 — 중점검역관리지역·해외감염병 예방 당부",
+          "points": [
+            [
+              "안내",
+              "일산서구보건소 · 출국 전 목적지 검역 정보 확인"
+            ],
+            [
+              "대상",
+              "새해 해외여행을 떠나는 시민"
+            ]
+          ],
+          "source": "고양특례시",
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All",
+          "icon": "✈️"
+        },
+        {
+          "rank": "5",
+          "platform": [
+            "pf-comm",
+            "고양특례시"
+          ],
+          "title": "㈜1.2.3 골프클럽, 고양시에 사랑의 성금 5,000만 원 기탁",
+          "points": [
+            [
+              "기탁",
+              "12/31 · 사랑의 성금 5,000만 원"
+            ],
+            [
+              "부서",
+              "복지정책과"
+            ]
+          ],
+          "source": "고양특례시",
+          "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All",
+          "icon": "💝"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "label": "12/31(목)",
@@ -4083,9 +4281,9 @@
       "ym": "2027-01",
       "day": 1,
       "tag": "신년행사",
-      "title": "행주산성 신년 해맞이 행사 취소(눈·결빙 우려) · 원마운트 겨울 시즌 운영",
-      "where": "행주산성·원마운트",
-      "url": "https://www.yna.co.kr/view/AKR20261231107300060"
+      "title": "행주산성 해맞이 취소·입장 불가 & 고봉산 정상 전망대 폐쇄(~1/3)",
+      "where": "고양 행주산성 · 고봉산",
+      "url": "https://www.goyang.go.kr/haengju/user/bbs/BD_selectBbs.do?q_bbsCode=1091&q_bbscttSn=20261231133824845"
     },
     {
       "day": 7,
@@ -4599,6 +4797,22 @@
       "title": "GH 2027년 기존주택 전세임대 1차 자료제출 (고양시 450호·1/25~2/5)",
       "where": "고양시 · 경기주택도시공사",
       "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1030"
+    },
+    {
+      "ym": "2027-01",
+      "day": 1,
+      "tag": "분리배출",
+      "title": "공동주택 종이팩 분리배출 의무화 시행",
+      "where": "고양시 의무관리대상 공동주택",
+      "url": "https://www.goyang.go.kr/news/user/bbs/BD_selectBbsList.do?q_bbsCode=1090&q_estnColumn1=All"
+    },
+    {
+      "ym": "2027-01",
+      "day": 4,
+      "tag": "조직개편",
+      "title": "민선 9기 조직개편 시행 (AI전략담당관·안전건설국·통합돌봄과 신설)",
+      "where": "고양특례시",
+      "url": "https://www.pressian.com/pages/articles/2026123110083784333"
     }
   ],
   "seasonal_spots": [
@@ -4607,7 +4821,7 @@
       "tag": "야경·핫플",
       "name": "라페스타 & 일산 호수공원 겨울빛",
       "area": "일산동구 장항동",
-      "why": "크리스마스 마켓·야간 조명과 호수 산책을 한 번에 즐기는 연말 코스",
+      "why": "겨울 호수 산책과 라페스타 야간 경관을 함께 즐기기 좋은 코스",
       "q": "일산 호수공원"
     },
     {
