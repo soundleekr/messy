@@ -1,13 +1,13 @@
 {
   "region": "gwanak-sillim",
   "name": "관악구 신림",
-  "updated": "2027-01-02T06:30:00+09:00",
+  "updated": "2027-01-02T16:00:00+09:00",
   "days_count": 29,
   "days": [
     {
       "date": "2027-01-02",
       "label": "1/2(토)",
-      "lede": "2일(토) 오전 6시 관악은 <b>-8℃(체감 -9℃)</b> 맑고 미세먼지 PM10 15㎍/㎥ ‘좋음’(관악구 05시)입니다. <b>서울 한파주의보</b>가 주말까지 이어지고 오늘 낮 최고 -3℃, 눈은 오지 않습니다. 내일(3일)은 -1/-11℃이고 저녁부터 모레 새벽 사이 서울·경기에 2~7cm 눈이 예상됩니다. 어제 오후 6시까지였던 <b>신림동 긴급누수복구 공사 차로 통제는 종료</b>됐습니다. 오늘부터 <b>관악구 통합도서관 ‘소소두배’</b>(~1/31·정회원 현장 대출 두 배)와 <b>낙성대공원도서관 타로 북큐레이션 ‘나의 다음 페이지’</b>(~2/28·화~일 9~18시·무료)가 시작합니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span>",
+      "lede": "2일(토) 오전 6시 관악은 <b>-8℃(체감 -9℃)</b> 맑고 미세먼지 PM10 15㎍/㎥ ‘좋음’(관악구 05시)입니다. <b>서울 한파주의보</b>가 주말까지 이어지고 오늘 낮 최고 -3℃, 눈은 오지 않습니다. 내일(3일)은 -1/-11℃이고 저녁부터 모레 새벽 사이 서울·경기에 2~7cm 눈이 예상됩니다. 어제 오후 6시까지였던 <b>신림동 긴급누수복구 공사 차로 통제는 종료</b>됐습니다. 오늘부터 <b>관악구 통합도서관 ‘소소두배’</b>(~1/31·정회원 현장 대출 두 배)와 <b>낙성대공원도서관 타로 북큐레이션 ‘나의 다음 페이지’</b>(~2/28·화~일 9~18시·무료)가 시작합니다.<br><span class=\"wx-attr\">날씨 <a href=\"https://developer.apple.com/weatherkit/data-source-attribution/\" target=\"_blank\" rel=\"noopener\">&#xF8FF; Weather</a></span> 오후에 <b>서울특별시 - 나무위키</b>, <b>삶의 질 특별시 서울 | 서울특별시</b> 소식을 더했습니다.",
       "news": [
         {
           "cat": "safety",
@@ -56,6 +56,79 @@
           ],
           "url": "https://www.fnnews.com/news/202701012314297821",
           "icon": "🚰"
+        },
+        {
+          "cat": "life",
+          "title": "서울특별시 - 나무위키",
+          "source": "namu.wiki",
+          "time": "1/2(토)",
+          "summary": [
+            "일상적으로 '서울'이라고 하면 지명인 '서울특별시'를 가리키는 경우가 대부분이기 때문이다. 사실상 고유명사가 된 일반명사 의 …"
+          ],
+          "needs_check": false,
+          "url": "https://namu.wiki/w/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+          "icon": "🏛️"
+        },
+        {
+          "cat": "culture",
+          "title": "삶의 질 특별시 서울 | 서울특별시",
+          "source": "seoul.go.kr",
+          "time": "1/2(토)",
+          "summary": [
+            "삶의 질 특별시 서울, 서울특별시 공식 누리집입니다. 서울시 주요 정책과 8개 분야 생활정보, 시정 소식과 문화행사를 소개하고 …"
+          ],
+          "needs_check": false,
+          "url": "https://www.seoul.go.kr/",
+          "icon": "🎭"
+        },
+        {
+          "cat": "shop",
+          "title": "서울관광의 모든 것, Visit Seoul | 서울 공식 관광정보 웹사이트",
+          "source": "korean.visitseoul.net",
+          "time": "1/2(토)",
+          "summary": [
+            "다양한 서울 여행 정보를 만나보세요. 서울의 명소, 맛집, 카페, 호텔, 축제, 공연, 에디터 추천 여행 등 서울의 놀거리. 교통, 가이드북, …"
+          ],
+          "needs_check": false,
+          "url": "https://korean.visitseoul.net/",
+          "icon": "🛍️"
+        },
+        {
+          "cat": "culture",
+          "title": "서울 가볼만한 관광 명소 | 서울 공식 관광정보 웹사이트 - Seoul",
+          "source": "korean.visitseoul.net",
+          "time": "1/2(토)",
+          "summary": [
+            "서울 관광 명소. 놓칠 수 없는 서울의 숨은 명소! 랜드마크, 고궁, 역사적 장소, 오래된 가게들 (오래가게), 미술관 & 박물관 모아보기. …"
+          ],
+          "needs_check": false,
+          "url": "https://korean.visitseoul.net/attractions",
+          "icon": "🎭"
+        },
+        {
+          "cat": "life",
+          "title": "서울특별시 - 위키백과, 우리 모두의 백과사전",
+          "source": "ko.wikipedia.org",
+          "time": "1/2(토)",
+          "summary": [
+            "4일 전 · 서울 은 여기로 연결됩니다. 다른 뜻에 대해서는 서울 (동음이의) 문서를 참고하십시오. ... 서울특별시 (-特別市)는 대한민국 …",
+            "날짜에 월이 없어 원문 게시일 2027-01-02 기준 1월 4일로 보입니다 (확인 필요)"
+          ],
+          "needs_check": true,
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C",
+          "icon": "🏛️"
+        },
+        {
+          "cat": "safety",
+          "title": "[관악포커스] 관악 도시농업축제 개최 / 관악산 안전관리 강화 / 대학동·서림동 무료 임시주차장 운영",
+          "source": "cp.news.search.daum.net",
+          "time": "1/2(토)",
+          "summary": [
+            "등 문화공연도 펼쳐져 축제의 즐거움을 더할 예정입니다. 최종현: 체험 프로그램에 참여하려면 미리 예약해야 하나요? 전은송: 네...관악산에서 가을의 정취를 느껴보시면 좋겠습니다. 소식 2: 관악구, 가을철 관악산 안전관리 강화…인근 상권 최대 10% 할인 ▶지난..."
+          ],
+          "needs_check": false,
+          "url": "https://cp.news.search.daum.net/p/183472207",
+          "icon": "🚧"
         }
       ],
       "sns": [
